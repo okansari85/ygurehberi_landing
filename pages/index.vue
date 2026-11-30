@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Ana sayfa: design/ana-sayfa.jpeg (bölüm sırası ve metinler birebir).
 import {
-  SITE, ON_KAYIT, HERO_ETIKETLER, HERO_KART_MADDELER, HIZLI_KARTLAR, SUREC, CALISMA_ALANLARI, ANA_CALISMA,
+  SITE, ON_KAYIT, HERO_ETIKETLER, HERO_KART, HERO_SERIT, HIZLI_KARTLAR, SUREC, CALISMA_ALANLARI, ANA_CALISMA,
   YGU_YOLU, ANA_YGU_NEDIR, ANA_GOREVLER, ANA_SERBEST, KONTROL_SURELERI, KONTROL_ARACI, VAKALAR, REHBERLER, YGU_NEDIR, NASIL_OLUNUR
 } from '~/data/icerik'
 import { ANA_EGITIM, EGITIM_REHBERI } from '~/data/egitim'
@@ -68,24 +68,26 @@ onBeforeUnmount(() => window.removeEventListener('resize', uclariGuncelle))
     <div class="wrap hero-ic">
       <div class="hero-sol">
         <h1 id="hero-baslik"><span class="h1-ust">Yangın Güvenlik Uzmanı (YGU) Rehberi</span> Yangın Güvenliğinde <span class="vurgu">Tek ve Güvenilir Rehber</span></h1>
-        <p>YGU'nun görevleri, yetki sınırları, mevzuat, çalışma alanları, eğitim ve belgelendirme süreçleri ile gerçek yangın vakalarına dayalı teknik içeriklere tek bir yerden ulaşın.</p>
+        <p>YGU'nun görevleri, yetki sınırları, mevzuat, çalışma alanları, eğitim ve belgelendirme süreçleri ile yangın güvenliği vakalarına dayalı teknik içeriklere tek bir yerden ulaşın.</p>
         <SiteArama buyuk />
         <ul class="hero-etiket">
           <li v-for="e in HERO_ETIKETLER" :key="e.ad"><NuxtLink :to="e.to"><Ikon :ad="e.ikon" />{{ e.ad }}</NuxtLink></li>
+        </ul>
+        <ul class="hero-serit">
+          <li v-for="m in HERO_SERIT" :key="m.metin"><Ikon :ad="m.ikon" /><span><strong v-if="m.buyuk">{{ m.buyuk }}</strong>{{ m.metin }}</span></li>
         </ul>
       </div>
       <aside class="hero-kart" aria-labelledby="hero-kart-baslik">
         <div class="hero-kart-ust">
           <span class="hero-kart-alev"><Ikon ad="alev" /></span>
-          <div>
-            <h2 id="hero-kart-baslik">YGU ile Güvenli Yapılar</h2>
-            <p>Tasarımdan kullanıma, yangın güvenliğinin tüm aşamalarında rehberiniz.</p>
-          </div>
+          <h2 id="hero-kart-baslik">{{ HERO_KART.baslik }} <span>{{ HERO_KART.vurgu }}</span></h2>
         </div>
         <ul>
-          <li v-for="m in HERO_KART_MADDELER" :key="m.metin"><Ikon :ad="m.ikon" />{{ m.metin }}</li>
+          <li v-for="m in HERO_KART.satirlar" :key="m">{{ m }}</li>
         </ul>
-        <NuxtLink :to="ON_KAYIT.to" class="btn btn-amber hero-kart-btn">{{ ON_KAYIT.ad }} <Ikon ad="ok" /></NuxtLink>
+        <p class="hero-kart-rozet">{{ HERO_KART.rozet }}</p>
+        <p class="hero-kart-metin">{{ HERO_KART.metin }}</p>
+        <NuxtLink :to="ON_KAYIT.to" class="btn btn-amber hero-kart-btn"><Ikon ad="kullanici" /> {{ HERO_KART.dugme }} <Ikon ad="ok" /></NuxtLink>
       </aside>
     </div>
   </section>
@@ -373,15 +375,21 @@ onBeforeUnmount(() => window.removeEventListener('resize', uclariGuncelle))
 .hero-etiket a .ikon{font-size:24px;color:var(--amber)}
 .hero-etiket a:hover{border-color:var(--amber);background:rgba(14,14,14,.85)}
 @media (max-width:560px){.hero-etiket{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.hero-kart{background:rgba(14,14,14,.88);border:1px solid var(--line-d);border-radius:14px;padding:22px 20px;backdrop-filter:blur(6px)}
-.hero-kart-ust{display:flex;gap:14px;align-items:flex-start}
-.hero-kart-alev{font-size:46px;color:var(--amber);display:flex}
-.hero-kart h2{font-size:22px}
-.hero-kart-ust p{margin:6px 0 0;font-size:13.5px;color:var(--muted-d)}
+.hero h1 .vurgu::after{content:"";display:block;width:60%;height:4px;margin-top:6px;border-radius:4px;background:#E3262B;transform:rotate(-1deg)}
+.hero-serit{list-style:none;display:flex;flex-wrap:wrap;gap:12px 0;margin:22px 0 0;padding:14px 8px;border:1px solid rgba(255,194,14,.45);border-radius:12px;background:rgba(14,14,14,.55)}
+.hero-serit li{flex:1 1 160px;display:flex;align-items:center;gap:12px;padding:0 14px;font-size:13px;line-height:1.3}
+.hero-serit li + li{border-left:1px solid rgba(255,255,255,.18)}
+.hero-serit .ikon{font-size:30px;color:var(--amber);flex:none}
+.hero-serit strong{display:block;font-size:22px;color:var(--amber)}
+.hero-kart{background:rgba(14,14,14,.88);border:1px solid var(--amber);border-radius:14px;padding:24px 20px;backdrop-filter:blur(6px);text-align:center;box-shadow:0 0 28px -6px rgba(255,194,14,.55)}
+.hero-kart-ust{display:flex;gap:14px;align-items:center;justify-content:center;text-align:left}
+.hero-kart-alev{font-size:52px;color:var(--amber);display:flex}
+.hero-kart h2{font-size:26px;line-height:1.1}
+.hero-kart h2 span{display:block;color:var(--amber);font-size:32px}
+.hero-kart ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;font-size:16px;font-weight:600}
+.hero-kart-rozet{margin:18px 0 0;padding:10px 12px;border-radius:999px;background:var(--amber);color:#111;font-size:18px;font-weight:800}
+.hero-kart-metin{margin:14px 0 0;font-size:14px;color:#E4E0D9}
 .hero-kart-btn{width:100%;margin:18px 0 0}
-.hero-kart ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px;font-size:13px;color:#E4E0D9}
-.hero-kart li{display:flex;gap:12px;align-items:center}
-.hero-kart li .ikon{font-size:22px;color:var(--amber)}
 /* Geniş ekranda fotoğraf sola kayar: uzman, sağdaki kartın arkasında kalmaz (tasarımdaki gibi). */
 @media (min-width:961px){.hero-ic{min-height:clamp(560px,36vw,720px)}.hero-bg{left:-18%;right:auto;width:118%;max-width:none;object-position:50% 42%}}
 @media (max-width:960px){.hero-ic{grid-template-columns:1fr;min-height:0}.hero::before{background:linear-gradient(180deg,rgba(14,14,14,.86),rgba(14,14,14,.92))}}

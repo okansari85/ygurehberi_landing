@@ -101,10 +101,19 @@ export const HERO_ETIKETLER: { ad: string; ikon: Ikon; to: string }[] = [
   { ad: 'Vakalarla Öğren', ikon: 'katman', to: '/vakalarla-ogren' }
 ]
 
-export const HERO_KART_MADDELER: { ikon: Ikon; metin: string }[] = [
-  { ikon: 'kalkan', metin: 'Güncel mevzuat ve uygulama bilgileri' },
-  { ikon: 'disli', metin: 'Sahaya yönelik teknik rehberler ve kontrol listeleri' },
-  { ikon: 'grafik', metin: 'Gerçek yangın vakalarıyla uygulamaya dönük dersler' }
+// Hero sağ kartı ve alt şerit: Oğuz'un 30 Kasım 2026 tasarımından.
+export const HERO_KART = {
+  baslik: 'YGU Olmak', vurgu: 'İstiyorum',
+  satirlar: ['Yeni Bir Meslek, Yeni Bir Dönem', 'Sınırlı Uzman, Yoğun Talep', 'Mesleki Geleceğinize Bugünden Hazırlanın'],
+  rozet: 'İLK EĞİTİMİ KAÇIRMA!',
+  metin: 'Ön kayıt yaptır, eğitim duyurularından öncelikli haberdar ol.',
+  dugme: 'Hemen Ön Kayıt Ol'
+}
+
+export const HERO_SERIT: { ikon: 'bina' | 'takvimOnay' | 'laptop'; buyuk?: string; metin: string }[] = [
+  { ikon: 'bina', buyuk: '100.000+', metin: 'Kapsama Giren Bina' },
+  { ikon: 'takvimOnay', metin: 'Periyodik Kontrol Zorunluluğu' },
+  { ikon: 'laptop', metin: 'Online Eğitim İmkanı' }
 ]
 
 // Ana sayfadaki kayan kutular (slider). İlk 6 kartın metni ve görseli Oğuz'un 1 Kasım 2026 tasarımından (design/ana-sayfa-kartlar.jpeg);

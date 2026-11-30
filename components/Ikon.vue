@@ -2,7 +2,7 @@
 // Tasarımdaki ince çizgili (amber) ikonlar; 24×24, stroke = currentColor.
 import type { Ikon } from '~/data/icerik'
 
-defineProps<{ ad: Ikon | 'ok' | 'ara' | 'sag' | 'evIcon' | 'pdf' | 'konum' | 'takvimOnay' | 'eposta' | 'telefon' | 'kilit' | 'disLink' | 'asagi' | 'gonder' | 'megafon' | 'oynat' | 'soru' | 'hesap' }>()
+defineProps<{ ad: Ikon | 'ok' | 'ara' | 'sag' | 'evIcon' | 'pdf' | 'konum' | 'takvimOnay' | 'eposta' | 'telefon' | 'kilit' | 'disLink' | 'asagi' | 'gonder' | 'megafon' | 'oynat' | 'soru' | 'hesap' | 'laptop' }>()
 
 const YOLLAR: Record<string, string[]> = {
   elSikisma: ['M11 17l2 2a1.5 1.5 0 0 0 2.1-2.1', 'M14 15l2.5 2.5a1.5 1.5 0 0 0 2.1-2.1L14.7 11.500', 'M3 5l4 1 3-1 2 1', 'M21 5l-4 1-3.300-1a2 2 0 0 0-2.200.5L9 8.500a1.500 1.500 0 0 0 2.100 2.100l2-1.600 5 5', 'M3 5v9l2 1 5 5a1.500 1.500 0 0 0 2-2', 'M21 5v9h-2'],
@@ -43,6 +43,7 @@ const YOLLAR: Record<string, string[]> = {
   sag: ['M9 6l6 6-6 6'],
   ara: ['M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z', 'M21 21l-5-5'],
   evIcon: ['M3 11l9-7 9 7', 'M5 10v11h14V10'],
+  laptop: ['M5 5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v10H5z', 'M2 18h20l-1.5 2h-17z'],
   takvimOnay: ['M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z', 'M3 10h18', 'M8 2v4', 'M16 2v4', 'M8 15.5l2.8 2.8L16.5 13'],
   zil: ['M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9', 'M10.3 21a1.9 1.9 0 0 0 3.4 0'],
   pusula: ['M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z', 'M16.2 7.8l-2.1 6.3-6.3 2.1 2.1-6.3z'],
