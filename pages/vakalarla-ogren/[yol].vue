@@ -9,7 +9,10 @@ const { data } = await useAsyncData(`vaka:${yolAdi}`, async () => {
   const { VAKA_ICERIK } = await import('~/data/vakaIcerik')
   const vaka = VAKA_SAYFA.liste.find((v) => v.yol === yolAdi)
   const icerik = vaka && VAKA_ICERIK[vaka.no]
-  return icerik ? { vaka, ...icerik, okuma: makaleOkumaSuresi({ ozet: vaka.ozet, ...icerik }) } : null
+  if (!vaka || !icerik) return null
+  // KonuBloklar kalın etiketten sonraki boşluğu basmıyor; boşluk etiketin içinde verilir.
+  const bloklar = icerik.bloklar.map((b) => (b.tip === 'p' && b.vurgu ? { ...b, vurgu: `${b.vurgu} ` } : b))
+  return { vaka, ...icerik, bloklar, okuma: makaleOkumaSuresi({ ozet: vaka.ozet, ...icerik }) }
 })
 if (!data.value) throw createError({ statusCode: 404, statusMessage: 'Vaka bulunamadı', fatal: true })
 const { vaka, bloklar, kaynaklar, not, okuma } = data.value
