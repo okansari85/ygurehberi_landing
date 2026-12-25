@@ -1,0 +1,1146 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Yangın alarmı denendi. Karşılaştırılacak onaylı proje yoktu."
+    },
+    {
+      "tip": "p",
+      "metin": "Miami-Dade’de bir ibadethane ve otoparkının yangın alarmı test edildi. Kayda geçen test yalnız çalışma testiydi. Revize edilmiş ve onaylanmış proje takımı ortada değildi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/007-1.webp",
+      "aciklama": "Test edilen: panele bağlı üç cihaz onay işaretli. Bulunamayan: kesik çizgili, soru işaretli proje paftası. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 714
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Çalışıyor mu?",
+          "metin": "Çalışma testi bu soruya cevap arar."
+        },
+        {
+          "baslik": "Doğru mu?",
+          "metin": "Hangi cihazın nerede olması gerektiği bilinmiyor."
+        },
+        {
+          "baslik": "Tam mı?",
+          "metin": "Eksik cihaz varsa kimse fark etmiyor."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Yangın alarm sistemi çalışıyorsa, onaylı projesi olmadan da “uygun” denebilir mi?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "The Shul, Miami-Dade (ABD). İbadethane ve otopark içeren bir yapı. Yangın güvenliği muayenelerini ilçe itfaiyesi (Miami-Dade Fire Rescue) yürütüyor. İzin numarası 2015033676."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Çalışma testi: Alarm yalnız işlev yönünden deneniyor",
+          "metin": "Cihazlar çalıştırılıyor. Karşılaştırma yapılacak revize ve onaylı plan seti bulunmuyor. Tam doğrulama yapılamıyor."
+        },
+        {
+          "baslik": "11 Ocak 2023: Geçici kullanım muayenesi",
+          "metin": "Kayda, muayenenin itfaiye onayı taşıyan revize proje takımı olmadan yapıldığı yazılıyor."
+        },
+        {
+          "baslik": "Aynı izin dosyası: Gaz dedektörlerinde farklar",
+          "metin": "Karbonmonoksit, azot dioksit ve metan dedektörlerinin montaj yüksekliği, cihaz numarası ve kontrol ünitesi bilgisi birbirini tutmuyor. Metan dedektörü yangın alarm paneline haber vermiyor."
+        },
+        {
+          "baslik": "11 Aralık 2025: Alarm alt izni onaylı görünüyor",
+          "metin": "Kayıtta yangın alarmı alt izninin onaylandığı, binanın ise geçici kullanımla sürdüğü yer alıyor."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Geçici kullanım muayenesi nedir?"
+    },
+    {
+      "tip": "p",
+      "metin": "“TCO” ABD’de verilen geçici kullanım iznidir. Türkiye’de birebir karşılığı yoktur ve bizdeki yapı kullanma izniyle karıştırılmamalıdır. Olay kendi ülkesinin süreciyle anlatılıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tarih notu",
+      "metin": "Çalışma testinin tarihi elimizdeki kayıtta ayrıca belirtilmiyor. Bu nedenle tarihsiz verildi; 11 Ocak 2023 notuyla aynı güne ait olduğu varsayılmadı."
+    },
+    {
+      "tip": "h2",
+      "id": "olculemeyen-fark",
+      "metin": "Proje–saha farkı: ölçülemeyen fark"
+    },
+    {
+      "tip": "p",
+      "metin": "Çoğu vakada proje ile saha yan yana konur, fark görülür. Burada farklı bir sorun var: karşılaştırmanın bir tarafı eksik."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Saha tek başına ne verir?",
+        "Proje olmayınca"
+      ],
+      "satirlar": [
+        [
+          "Cihaz sayısı",
+          "Sahadaki sayılabilir",
+          "Olması gereken sayı bilinmiyor"
+        ],
+        [
+          "Cihaz yeri",
+          "Sahada görülebilir",
+          "Doğru yer olup olmadığı bilinmiyor"
+        ],
+        [
+          "Cihaz numarası",
+          "Etiketten okunabilir",
+          "Projedeki numarayla eşleşmiyor veya doğrulanamıyor"
+        ],
+        [
+          "Senaryo",
+          "Ne olduğu izlenebilir",
+          "Ne olması gerektiği bilinmiyor"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Fark yok mu, görülemiyor mu?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Proje yok” cümlesi “uyumsuzluk yok” anlamına gelmez. Fark saptanamamıştır. Ölçü aleti olmadan ölçüm sonucu yazılamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Aynı dosyada görülebilen farklar"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Gaz dedektörlerinde",
+        "Kayda geçen fark"
+      ],
+      "satirlar": [
+        [
+          "Montaj yüksekliği",
+          "Gaz dedektörlerinin takıldığı yükseklik belgedekiyle aynı değil"
+        ],
+        [
+          "Cihaz numarası",
+          "Sahadaki numara ile kayıttaki numara farklı"
+        ],
+        [
+          "Kontrol ünitesi",
+          "Belgede yazan ünite bilgisi sahadakini tutmuyor"
+        ],
+        [
+          "Panel bağlantısı",
+          "Metan dedektörünün sinyali yangın alarm paneline ulaşmıyor"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İki bulgu birbirine bağlı",
+      "metin": "Bu farklar, güncel projenin neden gerekli olduğunu gösteriyor. Hangisinin hata, hangisinin sonradan onaylanmış değişiklik olduğuna yalnız güncel onaylı proje cevap verir."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Proje takımının bulunmaması büyük bir eksiktir. Ama sistemin bozuk olduğunu kanıtlamaz. Bu ayrım vakanın merkezindedir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazan"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yalnız çalışma testi yapıldı",
+        "Revize ve onaylı plan yok",
+        "Gaz dedektörü bilgileri farklı",
+        "Metan dedektörü panele haber vermiyor"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Test, çalışan cihazı gösterir",
+        "Eksik cihazı göstermez",
+        "Doğru senaryo projeden okunur"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Önce geçerli proje aranır",
+        "Bulunamazsa eksik yazılır",
+        "Test raporu proje yerine geçmez"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yer almayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projenin neden sahada bulunmadığı: hazırlanmamış mı, onay mı bekliyor, yalnız getirilmemiş mi?",
+        "Kaç cihazın denendiği ve her birinin sonucu",
+        "Hangi revizyonun son onaylı revizyon olduğu",
+        "Metan dedektörünün panele bağlanmasının projede istenip istenmediği"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Cümleyi doğru kurmak",
+      "metin": "“Projesiz çalışıyorlardı” veya “sistem yetersizdi” cümleleri kayıtta yok. Doğru ifade şudur: muayene sırasında revize ve onaylı proje takımı gösterilemedi, bu yüzden tam doğrulama yapılamadı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaynak sınırı",
+      "metin": "Olay bilgileri YGU Rehberi vaka arşivinde birincil kaynak olarak doğrulanmış kayda dayanıyor. 2023 ve 2025 notları internet dizinindeki resmî kayıt metninden okundu."
+    },
+    {
+      "tip": "h2",
+      "id": "calisma-testi-neyi-kacirir",
+      "metin": "Çalışma testi neyi kaçırır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı kat, aynı test, aynı sonuç: yedi cihazın yedisi çalışıyor. Farkı ancak onaylı proje üst üste konunca görürsün."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/007-2.webp",
+      "aciklama": "Aynı kat planı: solda projesiz bakışta yedi çalışan cihaz, sağda onaylı projeyle bakışta eksik üç cihaz. Temsilî teknik çizim. Kesik kırmızı işaretler: projede var, sahada yok. The Shul’a ait plan değildir.",
+      "genislik": 1600,
+      "yukseklik": 640
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "“7 cihaz, 7 başarılı”",
+          "metin": "Test eden kişi gördüğü cihazı dener. Olmayan cihaz alarm vermez, arıza da vermez. Rapor kusursuz görünür."
+        },
+        {
+          "baslik": "“10 cihaz olmalı, 3’ü yok”",
+          "metin": "Proje açılınca iki dedektörün ve bir sirenin eksik olduğu ortaya çıkar. Test sonucu değişmedi, anlamı değişti."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kusur",
+        "Çalışma testi",
+        "Neden?"
+      ],
+      "satirlar": [
+        [
+          "Bozuk siren",
+          "Yakalar",
+          "Ses gelmez"
+        ],
+        [
+          "Kopuk kablo",
+          "Yakalar",
+          "Panel arıza gösterir"
+        ],
+        [
+          "Hiç takılmamış dedektör",
+          "Kaçırır",
+          "Panel onu tanımaz"
+        ],
+        [
+          "Yanlış odaya takılmış cihaz",
+          "Kaçırır",
+          "Cihaz çalışır, yer yanlıştır"
+        ],
+        [
+          "Yanlış yazılmış senaryo",
+          "Kaçırır",
+          "Bir şey olur, doğrusu bilinmez"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Akılda kalsın",
+      "metin": "Çalışma testi var olanı dener. Onaylı proje olması gerekeni söyler. Biri ötekinin yerine geçmez."
+    },
+    {
+      "tip": "h2",
+      "id": "alarm-projesinin-icinde-ne-var",
+      "metin": "Alarm projesinin içinde ne var?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Proje” tek bir çizim değildir. Her pafta başka bir soruya cevap verir. Biri eksikse o soru cevapsız kalır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/007-3.webp",
+      "aciklama": "Alarm projesinin üç paftası: yerleşim planı, kolon şeması, neden–sonuç tablosu. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 488
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Parça",
+        "Cevapladığı soru",
+        "Yoksa ne olur?"
+      ],
+      "satirlar": [
+        [
+          "Yerleşim planı",
+          "Hangi cihaz hangi odada, kaç tane?",
+          "Eksik veya yanlış yerdeki cihaz görülmez"
+        ],
+        [
+          "Kolon şeması",
+          "Cihazlar panele hangi hat üzerinden bağlı?",
+          "Yanlış hatta takılan cihaz fark edilmez"
+        ],
+        [
+          "Cihaz listesi",
+          "Tip, adres ve açıklama nedir?",
+          "Panelde görünen oda adı doğrulanamaz"
+        ],
+        [
+          "Neden–sonuç tablosu",
+          "Hangi sinyal gelince ne çalışır, ne durur?",
+          "Test sonucu doğru mu bilinmez"
+        ],
+        [
+          "Onay ve revizyon",
+          "Hangi sürüm geçerli, kim ne zaman onayladı?",
+          "Eski proje güncel sanılır"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Onaysız çizim ne işe yarar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Çizim odasında duran, herkesin kullandığı ama onay taşımayan pafta karşılaştırma ölçüsü olamaz. YGU önce onaya, sonra revizyon numarasına, en son çizime bakar."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "The Shul kaydındaki eksik tam bu satırdadır: revize edilmiş proje takımı itfaiye onayını taşımıyor veya sahada gösterilemiyor."
+    },
+    {
+      "tip": "h2",
+      "id": "senaryo-testi",
+      "metin": "Senaryo testi projesiz tamamlanamaz"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektör uyarı verince asansör iniyor, fan duruyor, kapı açılıyor olabilir. Doğru olup olmadığını yalnız neden–sonuç tablosu söyler."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sinyal",
+        "Siren",
+        "Asansör",
+        "Fan",
+        "Kapı kilidi",
+        "İtfaiyeye bildirim"
+      ],
+      "satirlar": [
+        [
+          "Duman dedektörü",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●"
+        ],
+        [
+          "Yangın butonu",
+          "●",
+          "–",
+          "–",
+          "●",
+          "●"
+        ],
+        [
+          "Yağmurlama akışı",
+          "●",
+          "●",
+          "●",
+          "●",
+          "●"
+        ],
+        [
+          "Metan dedektörü",
+          "?",
+          "?",
+          "?",
+          "?",
+          "?"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Örnek neden–sonuç tablosu. Eğitim amaçlıdır, The Shul’un projesine ait değildir. ● çalışır, – çalışmaz, ? projede aranır."
+    },
+    {
+      "tip": "not",
+      "etiket": "The Shul’daki soru işareti",
+      "metin": "Kayda göre metan dedektörü yangın alarm paneline haber vermiyor. Bu bir hata olabilir. Projede ayrı bir gaz algılama ünitesine bağlanması istenmiş de olabilir. Onaylı proje açılmadan ikisi ayırt edilemez."
+    },
+    {
+      "tip": "h3",
+      "metin": "Test sırasında yazılması gereken üç sütun"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Projede beklenen",
+        "Sahada gerçekleşen",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "Fan durur",
+          "Fan durdu",
+          "Uygun"
+        ],
+        [
+          "Kapı kilidi açılır",
+          "Kilit açılmadı",
+          "Uygun değil"
+        ],
+        [
+          "Bilinmiyor (proje yok)",
+          "Asansör indi",
+          "Doğrulanamadı"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Üçüncü satıra dikkat",
+      "metin": "asansörün inmesi iyi görünüyor. Beklenen yazılmadığı için uygun denemez."
+    },
+    {
+      "tip": "h2",
+      "id": "gaz-dedektorunun-yuksekligi",
+      "metin": "Gaz dedektörünün yüksekliği neden önemli?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektörün yerini duvarın boş yeri değil, aranan gazın davranışı belirler. The Shul kaydındaki yükseklik farkı bu yüzden küçük bir ayrıntı değildir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/007-4.webp",
+      "aciklama": "Otopark kesiti: metan dedektörü tavan altında, CO ve NO₂ dedektörleri solunum yüksekliğinde. Temsilî teknik çizim. The Shul otoparkına ait değildir.",
+      "genislik": 1600,
+      "yukseklik": 617
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Gaz",
+        "Yoğunluk",
+        "Yerleşim"
+      ],
+      "satirlar": [
+        [
+          "Metan",
+          "Havadan hafif",
+          "Tavanda birikir. Üretici kılavuzları tavana yakın yerleşim verir."
+        ],
+        [
+          "Karbonmonoksit",
+          "Havaya yakın yoğunlukta",
+          "Ortama karışır. Çoğu kılavuz solunum yüksekliğini esas alır."
+        ],
+        [
+          "Azot dioksit",
+          "Havadan ağır",
+          "Kılavuzlar ayrışıyor: alçak, solunum yüksekliğinde veya yüksek yerleşim öneren üreticiler var."
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kural nereden okunur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Tek doğru yükseklik yok. Doğru yükseklik, cihazın üreticisinin istediği ve projede onaylanmış olandır. YGU metreyi kendi bilgisine göre değil, projeye göre kontrol eder."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Yanlış yükseklikte ne olur?",
+          "metin": "Gaz geç algılanır veya algılanmaz. Cihaz test gazıyla denendiğinde yine çalışır; test yer hatasını göstermez."
+        },
+        {
+          "baslik": "Numara neden aynı olmalı?",
+          "metin": "Panelde “GD-03” yazdığında ekip doğru yere gitmelidir. Etiket ile proje farklıysa ekip yanlış kolona koşar."
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’deki onaylı plan seti ile bizdeki onaylı proje aynı işlem değildir. Bizde sorunun karşılığı, tasarımın onayı ve periyodik kontrolün projeye dayanmasıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hk. Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Alarm projesi",
+          "Algılama ve uyarı sisteminin tasarımı ve uygulaması ruhsat veren idarenin kontrol ve onayına tabidir",
+          "Onaylı proje, yapının kontrolünde esas belge olmaya devam eder"
+        ],
+        [
+          "Alarmın bağlantıları",
+          "Hatlar kopukluk, kısa devre ve toprak kaçağına karşı sürekli denetlenir",
+          "Panel elle kısmen veya tamamen kapatılamaz"
+        ],
+        [
+          "Bakım ve test",
+          "Sistem, ilgili standartta belirtilen periyodik kontrol, test ve bakıma tabidir. Sorumlu: yapı sahibi veya yönetici",
+          "Yapı için periyodik kontrol ve yangın güvenlik raporu gelir"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Onaylı proje bulunamazsa",
+      "metin": "Periyodik kontrol için hazırlanan düzenlemeye göre, gerekli yangın tedbirlerini gösteren onaylı proje ilgili idareden temin edilemezse kontrol aşaması uygulanmaz. Durum raporlama aşamasında eksiklik olarak ilgili idareye bildirilir. Projeyi hazırlatıp onaya sunmak yapı sahibinin işidir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Periyodik kontrol formu (EK-6) ne istiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektörler, butonlar, sesli ve ışıklı uyarı cihazları onaylı algılama projesine uygun olarak yerinde mevcut mu diye kontrol edilir. Proje yoksa bu satır doldurulamaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "not",
+      "etiket": "YGU projeyi yargılamaz",
+      "metin": "Projenin mevzuata uygunluğu periyodik kontrolün kapsamı dışındadır. YGU projeyi onaylamaz, düzeltmez; projeyi ölçü olarak kullanır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "The Shul gibi bir dosyada YGU’nun ilk işi dedektöre bakmak değildir. Hangi projeyle kontrol edeceğini bulmaktır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeyi iste",
+          "metin": "İlgili idaredeki onaylı algılama projesi mahalli itfaiye üzerinden istenir. Yöneticideki fotokopiyle yetinme."
+        },
+        {
+          "baslik": "Onayı kontrol et",
+          "metin": "Onay kaşesi, tarih ve revizyon numarası okunuyor mu? Onaysız revizyonu ayrı not al."
+        },
+        {
+          "baslik": "Güncelliği sına",
+          "metin": "Projenin tarihinden sonra tadilat, kullanım değişikliği veya cihaz eklemesi olmuş mu? Test raporundaki cihaz sayısını projeyle karşılaştır."
+        },
+        {
+          "baslik": "Yolu seç",
+          "metin": "Proje varsa kontrole geç. Yoksa kontrol aşamasını uygulama, eksikliği bildir. “Nasılsa çalışıyor” diye sahaya inme."
+        },
+        {
+          "baslik": "Yaz",
+          "metin": "Hangi belgenin istendiğini, kimden istendiğini ve cevabı yaz. Belge talebinin tarihi kanıttır."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Üç durum, üç yol"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Onaylı ve güncel",
+          "metin": "Kontrol aşaması uygulanır. Saha projeyle karşılaştırılır."
+        },
+        {
+          "baslik": "Onaylı ama eski",
+          "metin": "Saha onaylı projeyle karşılaştırılır, farklar uygunsuzluk yazılır."
+        },
+        {
+          "baslik": "Onaylı proje yok",
+          "metin": "Kontrol aşaması uygulanmaz. Eksiklik ilgili idareye bildirilir."
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "test-raporunun-kapsami",
+      "metin": "Test raporunun kapsamı nasıl okunur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Raporun başlığında “yangın alarm sistemi testi” yazabilir. İçinde neyin denendiğini ise tek bir sözcük değiştirir: işlev, kapsam veya senaryo."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Rapor türü",
+        "Kanıtladığı",
+        "Kanıtlamadığı"
+      ],
+      "satirlar": [
+        [
+          "Çalışma testi",
+          "Denenen cihaz sinyal veriyor",
+          "Cihazların tam ve doğru yerde olduğu"
+        ],
+        [
+          "Kapsam kontrolü",
+          "Projedeki her cihaz sahada var",
+          "Her cihazın çalıştığı"
+        ],
+        [
+          "Senaryo testi",
+          "Sinyal doğru sonucu doğuruyor",
+          "Bütün odaların kapsandığı"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Rapora altı soru"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Soru",
+        "The Shul dosyasında"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Raporda hangi proje ve revizyon numarası yazıyor?",
+          "Onaylı takım yok"
+        ],
+        [
+          "2",
+          "Denenen cihazların listesi var mı?",
+          "Bilinmiyor"
+        ],
+        [
+          "3",
+          "Listedeki sayı projedeki sayıya eşit mi?",
+          "Karşılaştırılamıyor"
+        ],
+        [
+          "4",
+          "Denenmeyen cihaz ve nedeni yazılmış mı?",
+          "Bilinmiyor"
+        ],
+        [
+          "5",
+          "Beklenen sonuç ile gerçekleşen sonuç yan yana mı?",
+          "Beklenen belirsiz"
+        ],
+        [
+          "6",
+          "Gaz algılama gibi bağlı sistemler dâhil mi?",
+          "Panele haber vermeyen cihaz var"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Önce birinci satır",
+      "metin": "İlk satırı boş olan test raporu, neyin ölçüsünü aldığı yazılmamış bir ölçüm gibidir. Proje ve revizyon numarası raporun kimliğidir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Eksik bilgi nasıl tamamlanır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene kuruluşu projeyi görmeden test yaptıysa bunu rapora yazması gerekir. YGU bu notu arar. Not yoksa kuruluşa sorar."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "Projenin bulunmaması ile projeye uymayan cihaz iki ayrı kayıttır. İlki kontrolü durdurur, ikincisi kontrolün sonucudur."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Onaylı proje temin edilemedi (Eksiklik)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yapıya ait onaylı yangın algılama ve uyarı projesi ilgili idareden istendi. Cevap yazısında projenin arşivde bulunmadığı bildirildi.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksiklik. Kontrol aşaması uygulanmadı",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yöneticinin verdiği çizimde onay bilgisi yok. Karşılaştırma ölçüsü olarak kullanılamadı.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün onaylı projeye göre yapılması ilkesi",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Talep yazısı, idarenin cevabı, onaysız çizimin fotoğrafı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Proje var, cihaz farklı (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı projede GD-03 numaralı metan dedektörü tavanda gösterilmiş. Sahada aynı numaralı cihaz 1,50 m yükseklikte.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Cihazın yeri onaylı projeden farklı. Farkı açıklayan onaylı revizyon gösterilmedi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı algılama projesi, otopark paftası. EK-6: cihazların projeye uygunluğu.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Pafta kesiti, cihazın etiketli fotoğrafı, yüksekliği gösteren genel fotoğraf",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İlk örnekte “sistem uygun değil” yazılmaz. Sistem hakkında karar verilemedi. Yazılacak olan, karar vermeyi engelleyen eksikliktir."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amaçlıdır. Cihaz numarası ve yükseklik kurgusaldır, The Shul’a ait değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "once-olcu-sonra-kontrol",
+      "metin": "Sonraki süreç: önce ölçü, sonra kontrol"
+    },
+    {
+      "tip": "p",
+      "metin": "Projesi olmayan sistemde yeni cihaz takmak sorunu çözmez. Önce sistemin onaylı tanımı oluşturulur."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Eksikliği bildir",
+          "metin": "Onaylı proje bulunamadı"
+        },
+        {
+          "baslik": "Mevcudu çıkar",
+          "metin": "Projeci sahadaki sistemi ölçer ve çizer"
+        },
+        {
+          "baslik": "Projelendir",
+          "metin": "Eksikler ve değişiklikler çözülür"
+        },
+        {
+          "baslik": "Onaya sun",
+          "metin": "İlgili idare inceler ve onaylar"
+        },
+        {
+          "baslik": "Kontrol et",
+          "metin": "Saha onaylı projeyle karşılaştırılır"
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "“Mevcudu çizelim, bitsin” neden yetmez?"
+    },
+    {
+      "tip": "p",
+      "metin": "Sahadaki hâli aynen çizmek as-built (yapıldığı gibi) paftadır. Yapılanı gösterir, doğru yapıldığını göstermez. Onay almadıkça kontrol ölçüsü olamaz."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kim?",
+        "Ne yapar?"
+      ],
+      "satirlar": [
+        [
+          "Yapı sahibi veya yönetici",
+          "Projeyi hazırlatır, onaya sunar, belgeleri saklar"
+        ],
+        [
+          "Projeci",
+          "Tasarımı yapar, eksik cihazı ve senaryoyu belirler"
+        ],
+        [
+          "İlgili idare",
+          "Onay verir; eksiklik için süre tanır"
+        ],
+        [
+          "Muayene kuruluşu",
+          "Sistemi onaylı projeye göre test eder"
+        ],
+        [
+          "YGU",
+          "Proje, saha ve test raporunun birbirini tuttuğunu kontrol eder"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen yol"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici düzeltir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-hangi-pafta",
+      "metin": "Sen YGU olsaydın? Hangi pafta ölçüdür?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yönetici önüne dört algılama paftası koydu. Kontrolde hangisini esas alırsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Pafta",
+        "Tarih",
+        "Üzerinde"
+      ],
+      "satirlar": [
+        [
+          "A",
+          "Rev. 3",
+          "12.05.2026",
+          "Onay kaşesi yok. “Uygulama için” yazıyor."
+        ],
+        [
+          "B",
+          "Rev. 2",
+          "10.02.2026",
+          "İlgili idarenin onay kaşesi ve sayısı var."
+        ],
+        [
+          "C",
+          "Rev. 1",
+          "04.09.2024",
+          "Onaylı. Üzerinde kalemle düzeltmeler var."
+        ],
+        [
+          "D",
+          "As-built",
+          "20.06.2026",
+          "Yüklenici imzalı. İdare onayı yok."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Rev. 3. En yeni revizyon numarası odur.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Rev. 2. Onay taşıyan son revizyon odur; Rev. 3 ile farkı ayrıca yazarım.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Rev. 1. Kalemle güncellenmiş, sahaya en yakın çizimdir.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "As-built. En son tarihli belgedir ve gerçek durumu gösterir.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "p",
+      "metin": "Yeni olması onaylı olduğunu göstermez. Belki idare değişiklik isteyecek.",
+      "vurgu": "A neden değil?"
+    },
+    {
+      "tip": "p",
+      "metin": "Onay kaleme değil, ilk çizime aittir. El yazısı değişiklik onay taşımaz.",
+      "vurgu": "C neden değil?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yapılanı gösterir. Yapılanın onaylandığını göstermez.",
+      "vurgu": "D neden değil?"
+    },
+    {
+      "tip": "p",
+      "metin": "Onay ile revizyon aynı belgede. A’daki değişiklikler sahada yapılmışsa bunlar onaysız değişiklik olarak yazılır.",
+      "vurgu": "B neden güçlü?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Tarihe değil, onayın hangi revizyona ait olduğuna bak. (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-42-42",
+      "metin": "Sen YGU olsaydın? “42/42 başarılı”"
+    },
+    {
+      "tip": "p",
+      "metin": "Test raporunun son satırı: “42 cihaz denendi, 42 cihaz başarılı.” Onaylı projeyi açtın ve cihazları saydın."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Cihaz",
+        "Projede",
+        "Raporda denenen",
+        "Fark"
+      ],
+      "satirlar": [
+        [
+          "Duman dedektörü",
+          "24",
+          "24",
+          "0"
+        ],
+        [
+          "Yangın butonu",
+          "6",
+          "6",
+          "0"
+        ],
+        [
+          "Siren",
+          "10",
+          "10",
+          "0"
+        ],
+        [
+          "Gaz dedektörü",
+          "5",
+          "2",
+          "3"
+        ],
+        [
+          "Toplam",
+          "45",
+          "42",
+          "3"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor geçerli. Denenen cihazların tamamı başarılı.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Üç gaz dedektörü arızalı.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor projenin tamamını kapsamıyor. Üç gaz dedektörünün durumu bilinmiyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Proje hatalı. Sahada 42 cihaz varsa doğru sayı 42’dir.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "p",
+      "metin": "Yüzde 100, denenen 42 cihazın oranıdır. Projedeki 45 cihazın oranı yüzde 93’tür.",
+      "vurgu": "A neden zayıf?"
+    },
+    {
+      "tip": "p",
+      "metin": "Denenmemiş cihaza “arızalı” denemez. Takılmamış, sökülmüş veya yalnız atlanmış olabilir.",
+      "vurgu": "B neden zayıf?"
+    },
+    {
+      "tip": "p",
+      "metin": "Saha projeyi düzeltmez. Sayı değiştiyse bunun onaylı revizyonu olmalıdır.",
+      "vurgu": "D neden zayıf?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilineni ve bilinmeyeni ayırır. Sonraki adım bellidir: üç cihazı sahada ara, sonra test kaydını iste.",
+      "vurgu": "C neden güçlü?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Başarı oranını görünce paydayı sor: neyin yüzde yüzü?"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır. Sayılar The Shul’a ait değildir. Gaz dedektörü seçimi vakadaki bulgudan esinlenmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Doğru sistem olduğunu onaylı proje söyler.",
+      "vurgu": "Test, sistemin çalıştığını söyler."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kontrole geçerli onaylı projeyi bulmakla başla.",
+        "Revizyon numarasına değil, onaylı revizyona bak.",
+        "Test raporundaki sayıyı projedeki sayıyla karşılaştır.",
+        "Gaz dedektöründe yükseklik ve bağlantı da projeden okunur.",
+        "Proje yoksa “uygun” da “uygun değil” de deme; eksikliği yaz."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Birincil kaynak: Miami-Dade Fire Rescue, Inspection Result Comments, Permit 2015033676 (The Shul) (olay bilgisi YGU Rehberi vaka arşivi kayıt 147 ve 189’dan).",
+      "url": "https://bldgadmin.miamidade.gov/mdfr/CommentRptPrint.asp?Permit=2015033676"
+    },
+    {
+      "metin": "Gaz dedektörü yerleşimi: S&P 6002 gaz algılama kılavuzu ve Stromquist “ACI Sensor Heights” yazısı (özet metin okundu)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 67, 74, 84."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 78, 133. Yürürlük: 01.01.2028."
+    }
+  ],
+  "not": "Vaka, resmî kayıtlardan eğitim amacıyla hazırlandı. Kişi ve kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara erişim: 25.12.2026."
+}

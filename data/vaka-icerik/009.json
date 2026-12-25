@@ -1,0 +1,1213 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Altı sprinkler sistemi vardı. Akış anahtarı testi yalnız ikisini kapsıyordu."
+    },
+    {
+      "tip": "p",
+      "metin": "Miami Uluslararası Havalimanı’ndaki bir hangar binasında altı sprinkler sistemi vardı. Akış anahtarı testi yalnız ilk ikisinde yapılmıştı. Dört sistem ile tehlikeli madde konteynerinin anahtarı test dışında kaldı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/009-1.webp",
+      "aciklama": "Altı sprinkler kolonu ve konteyner: Sistem 1 ve 2 onay işaretli, diğer dört sistem ile konteyner soru işaretli. Temsilî teknik çizim. Sistemlerin gerçek yerleşimi değildir.",
+      "genislik": 1600,
+      "yukseklik": 654
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "2 test edilen akış anahtarı",
+        "4 test dışı kalan sistem",
+        "+1 test dışı kalan konteyner"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "“Akış anahtarları test edildi” cümlesi, hangi anahtarların test edildiği yazılmadan bir binanın tamamını kanıtlar mı?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "LATAM Building 709, Miami Uluslararası Havalimanı (ABD). Hangar binası. Muayeneleri ilçe itfaiyesi (Miami-Dade Fire Rescue) yürütüyor. İzin numarası 2026008184."
+    },
+    {
+      "tip": "h3",
+      "metin": "Testin kapsamı"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bölüm",
+        "Kayıttaki durum",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "Sistem 1 ve 2",
+          "Akış anahtarı test edildi",
+          "Kanıt var"
+        ],
+        [
+          "Diğer dört sistem",
+          "Akış anahtarı test edilmedi",
+          "Kanıt yok"
+        ],
+        [
+          "Tehlikeli madde konteyneri",
+          "Akış anahtarı test edilmedi",
+          "Kanıt yok"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Aynı dosyadaki diğer açık bulgular"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Kayda geçen durum"
+      ],
+      "satirlar": [
+        [
+          "Sprinkler kesme vanası",
+          "Sahada var, yangın alarm sistemi konumunu izlemiyor"
+        ],
+        [
+          "Pompa test başlığı vanası",
+          "İzleme sinyali ters mantıkla çalışıyor"
+        ],
+        [
+          "Yardımcı güç paneli",
+          "Şebeke elektriği kesildiğinde ana panele arıza bildirmiyor; akü tarihleri de doğrulanacak"
+        ],
+        [
+          "Uyarı cihazları",
+          "Birbiriyle eş zamanlı çalışmıyor; saçak altındaki bazı cihazlar çalışmıyor"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kendi ülkesinin süreci",
+      "metin": "Bulgular, binanın geçici kullanım süreci devam ederken açık durumdaydı. Bu süreç ABD’ye özgüdür; Türkiye’deki yapı kullanma izniyle aynı değildir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Odak",
+      "metin": "Bu PDF’nin konusu test kapsamıdır. Diğer bulgular, kapsamı eksik testin neleri gizleyebileceğini göstermek için kullanılıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kapsam-haritasi",
+      "metin": "Proje–saha farkı: kapsam haritası"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vakada fark boru veya vana arasında değil. Projedeki sistem sayısı ile raporun kapsadığı sistem sayısı arasında."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Akış anahtarı",
+        "Binada var",
+        "Test kaydı var"
+      ],
+      "satirlar": [
+        [
+          "Sistem 1",
+          "✓",
+          "✓"
+        ],
+        [
+          "Sistem 2",
+          "✓",
+          "✓"
+        ],
+        [
+          "Sistem 3",
+          "✓",
+          "✗"
+        ],
+        [
+          "Sistem 4",
+          "✓",
+          "✗"
+        ],
+        [
+          "Sistem 5",
+          "✓",
+          "✗"
+        ],
+        [
+          "Sistem 6",
+          "✓",
+          "✗"
+        ],
+        [
+          "Tehlikeli madde konteyneri",
+          "✓",
+          "✗"
+        ],
+        [
+          "Toplam",
+          "7",
+          "2 (yüzde 29)"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapsam oranını hesapla",
+      "metin": "2 ÷ 7 = yüzde 29. Test edilen anahtarların tamamı çalışmış olsa bile binadaki anahtarların yüzde 71’i hakkında kanıt yoktur."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Rapor ne diyor?",
+          "metin": "Sistem 1 ve 2’nin akış anahtarları denendi. Bu ifade doğru ve değerlidir."
+        },
+        {
+          "baslik": "Rapor ne demiyor?",
+          "metin": "Diğer beş anahtarın çalışıp çalışmadığını. Sessizlik olumlu cevap değildir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Listeyi rapordan değil projeden kur",
+      "metin": "Bir proje, altı sistem gösteriyorsa altı sonuç beklenir. YGU önce projeden liste çıkarır, sonra raporu o listeye işaretler. Tersinden başlarsa raporda olmayan sistemi hiç aramaz."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Test edilmemiş” ile “çalışmıyor” arasında büyük fark var. Kayıt birincisini söylüyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazan"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İlk iki sistemin anahtarı denendi",
+        "Dört sistem test dışında",
+        "Konteyner anahtarı test dışında",
+        "Kesme vanası panelden izlenmiyor"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Her anahtar ayrı bir cihazdır",
+        "Birinin sonucu ötekine taşınmaz",
+        "İzlenmeyen vana sessizce kapalı kalabilir"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapsam projeden sayılır",
+        "Eksik kapsam adıyla yazılır",
+        "Açık bulgu kapanış kaydı ister"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Elimizdeki kayıtta yer almayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dört sistemin ve konteynerin neden test edilmediği",
+        "Testlerin yapıldığı tarih ve kimin yaptığı",
+        "İlk iki sistemde ölçülen alarm süresi",
+        "Test edilmeyen anahtarlarda bir kusur bulunup bulunmadığı",
+        "Bulguların sonradan kapanıp kapanmadığı"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "En kolay yapılan yanlış",
+      "metin": "“Dört sprinkler sistemi çalışmıyordu” denemez. Sprinkler başlığı ısıyla açılır ve suyu akıtır; bunun için akış anahtarı gerekmez. Kanıtı eksik olan, akışın alarma dönüşmesidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaynak",
+      "metin": "Olay bilgileri YGU Rehberi vaka arşivinde birincil kaynak olarak doğrulanmış kayıtlara dayanıyor (159, 160, 165, 188, 211 ve 212 numaralı kayıtlar; hepsi aynı izin dosyası)."
+    },
+    {
+      "tip": "h2",
+      "id": "akis-anahtari-nasil-calisir",
+      "metin": "Akış anahtarı nasıl çalışır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Borunun içinde ince bir palet durur. Başlık açılıp su yürüyünce palet itilir, kutudaki kontak kapanır, panel alarm verir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/009-2.webp",
+      "aciklama": "Solda su duruyor, palet dik ve kontak açık; sağda başlık açılmış, su akıyor, palet itilmiş ve kontak kapalı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 531
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Isı",
+          "metin": "Başlığın ısıya duyarlı parçası açılır"
+        },
+        {
+          "baslik": "Akış",
+          "metin": "Boruda su yürür"
+        },
+        {
+          "baslik": "Palet",
+          "metin": "Su paleti iter"
+        },
+        {
+          "baslik": "Kontak",
+          "metin": "Kutudaki kontak kapanır"
+        },
+        {
+          "baslik": "Alarm",
+          "metin": "Panel zonu gösterir, uyarı başlar"
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Neden hemen çalmaz?"
+    },
+    {
+      "tip": "p",
+      "metin": "Anahtarda kısa bir gecikme ayarı bulunur. Şebekedeki basınç dalgası paleti oynatıp boş yere alarm vermesin diye konur. ABD’deki NFPA 72, tek başlığın akışında cihazın en geç 90 saniyede devreye girmesini ister."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kusur",
+        "Yangında sonuç"
+      ],
+      "satirlar": [
+        [
+          "Palet kırılmış veya kopmuş",
+          "Su akar, kontak kapanmaz. Alarm gelmez."
+        ],
+        [
+          "Gecikme çok uzun ayarlanmış",
+          "Alarm geç gelir."
+        ],
+        [
+          "Kablo bağlı değil",
+          "Kontak kapanır, panel görmez."
+        ],
+        [
+          "Adres yanlış tanımlanmış",
+          "Alarm gelir ama yanlış bölge adıyla."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu kusurların hiçbiri LATAM kaydında test dışı anahtarlar için bildirilmedi. Tablo, testin neyi aradığını gösterir."
+    },
+    {
+      "tip": "h2",
+      "id": "bir-anahtarin-sonucu",
+      "metin": "Bir anahtarın sonucu ötekini kanıtlamaz"
+    },
+    {
+      "tip": "p",
+      "metin": "Altı sistem aynı marka olabilir, aynı gün takılmış olabilir. Yine de her birinin kendi paleti, kendi kablosu ve kendi adresi vardır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Halka",
+        "Ortak mı, ayrı mı?",
+        "Nasıl kanıtlanır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Palet",
+          "Anahtara özel",
+          "Yalnız o borudaki akışla"
+        ],
+        [
+          "2",
+          "Gecikme ayarı",
+          "Anahtara özel",
+          "Süre ölçülerek"
+        ],
+        [
+          "3",
+          "Kablo hattı",
+          "Çoğunlukla ayrı",
+          "Panelde sinyal görülerek"
+        ],
+        [
+          "4",
+          "Panel adresi",
+          "Anahtara özel",
+          "Ekrandaki isim okunarak"
+        ],
+        [
+          "5",
+          "Panelin kendisi",
+          "Ortak",
+          "Bir testte görülebilir"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Neden “örnekleme yeter” denemez?"
+    },
+    {
+      "tip": "p",
+      "metin": "Beş halkadan yalnız sonuncusu ortaktır. Sistem 1’in testi panelin alarm aldığını kanıtlar. Sistem 4’ün paletini, süresini, kablosunu ve adını kanıtlamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Tehlikeli madde konteyneri neden ayrı satırdır?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Kolay unutulur",
+          "metin": "Ana binanın dışında veya kenarında durur. Kolon listesinde değil, ek pafta veya notta geçebilir."
+        },
+        {
+          "baslik": "Gecikme pahalıya mal olur",
+          "metin": "Yanıcı sıvı veya kimyasal bulunan küçük hacimde yangın hızlı büyür. Alarmın hangi noktadan geldiği hemen bilinmelidir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Kayıt konteyneri ayrıca saymış. Bu doğru bir yöntemdir: kapsam listesinde ana sistemler ve küçük ekler aynı ağırlıkla yer alır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Listede unutulan diğer noktalar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Asma kat ve ek bina zonları",
+        "Kuru borulu veya ön tepkili ayrı sistemler",
+        "Kiracı değişikliğiyle sonradan eklenen zon",
+        "Pompa dairesi ve test hattı üzerindeki izleme anahtarları"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "test-vanasi",
+      "metin": "Test vanası ne işe yarar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Anahtarı denemek için yangın çıkarmak gerekmez. Zon grubundaki test vanası açılır; tek başlık kadar su akıtılır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/009-3.webp",
+      "aciklama": "Zon grubu: kesme vanası, manometre, akış anahtarı, test ve drenaj vanası; izleme anahtarı sinyali ile alarm sinyali panele gidiyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 710
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Neye bakılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Panel ve itfaiyeye haber ver",
+          "Test alarmı gerçek sanılmasın"
+        ],
+        [
+          "2",
+          "Test vanasını aç, süreyi başlat",
+          "Tek başlık akışı benzetilir"
+        ],
+        [
+          "3",
+          "Panelde sinyali gör",
+          "Süre ve zon adı yazılır"
+        ],
+        [
+          "4",
+          "Vanayı kapat, sistemi normale al",
+          "Kesme vanası açık, panelde uyarı yok"
+        ],
+        [
+          "5",
+          "Zon numarasıyla kaydet",
+          "Her zon ayrı satır"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bol suyla yapılan test yanıltır",
+      "metin": "Ana drenaj vanasını açmak bu testin yerine geçmez. Büyük debi, kötü ayarlanmış paleti bile iter. Tek başlığın küçük akışında aynı anahtar susabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Ne sıklıkla, kim yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’de NFPA 25, paletli akış anahtarlarının yılda iki kez denenmesini ister. Türkiye’de süre, ilgili standarda ve üretici talimatına göre hazırlanan bakım planından okunur. Vanayı yetkili ekip açar; YGU gözlemler ve kaydı okur."
+    },
+    {
+      "tip": "h2",
+      "id": "uc-ayri-sinyal",
+      "metin": "Üç ayrı sinyal: alarm, denetim, arıza"
+    },
+    {
+      "tip": "p",
+      "metin": "LATAM dosyasındaki diğer bulgular üç sinyalin neden ayrı ayrı denenmesi gerektiğini gösteriyor. Panelde yanan her ışık aynı şeyi söylemez."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Alarm",
+          "metin": "Yangın belirtisi var. Örnek: akış anahtarı. Cevap: tahliye ve müdahale."
+        },
+        {
+          "baslik": "Denetim",
+          "metin": "Söndürme sistemi hazır değil. Örnek: kesme vanası kapalı. Cevap: vanayı bul, aç."
+        },
+        {
+          "baslik": "Arıza",
+          "metin": "Alarm sisteminin kendisi sorunlu. Örnek: elektrik kesildi, hat koptu. Cevap: teknik ekip."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "LATAM bulgusu",
+        "Panelde ne olur?",
+        "Neden tehlikeli?"
+      ],
+      "satirlar": [
+        [
+          "Kesme vanası izlenmiyor",
+          "Vana kapansa panel sessiz kalır",
+          "Sprinkler susuz kalır, kimse bilmez"
+        ],
+        [
+          "Test başlığı sinyali ters",
+          "Normalde uyarı, olağan dışında normal görünür",
+          "Görevli uyarıya alışır, doğru uyarıyı kaçırır"
+        ],
+        [
+          "Güç panelinde arıza yok",
+          "Elektrik kesilir, ana panel haber almaz",
+          "Akü bitince uyarı cihazları susar"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Akış anahtarı ile vana anahtarı kardeştir",
+      "metin": "Akış anahtarı “su aktı” der. Vana izleme anahtarı “su gelebilir mi?” sorusunu cevaplar. İkisi birlikte test edilmezse sprinkler sisteminin alarmla bağı yarım kalır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Eş zamanlılık neden arandı?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/009-4.webp",
+      "aciklama": "Flaşların zaman çizgisi: solda eş zamanlı (ortak, net bir uyarı), sağda eş zamansız (düzensiz ışık). Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 252
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı görüş alanındaki flaşların birlikte yanması, ışığa duyarlı epilepside nöbet riskini azaltmak için istenir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "Akış anahtarının alarma bağlanması ve her zonda bulunması Türkiye’de de istenir. Bu vakada iki ülkenin teknik mantığı birbirine yakındır; süreçler ise farklıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hk. Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Akış anahtarı",
+          "Her zon hattına su akış anahtarı konur; kontak çıkışı alarm sistemine bağlanır",
+          "Aynı istek sürüyor"
+        ],
+        [
+          "Panelde izleme",
+          "Sprinkler alarmı bölgesel olarak izlenir. Kesme vanası izleme anahtarları ve arıza kontakları sürekli denetlenir",
+          "Zon bazında izleme ve kesme vanasının sürekli denetimi sürüyor"
+        ],
+        [
+          "Zon ekipmanı",
+          "Birden çok zonda her zon veya kolona akış anahtarı, test ve drenaj vanası, izleme anahtarlı kesme vanası",
+          "Aynı ekipman isteniyor"
+        ],
+        [
+          "Vanaların durumu",
+          "Su kaynağı ile sistem arasındaki vanaların devamlı açık kalması sağlanır",
+          "Aynı istek sürüyor"
+        ],
+        [
+          "Kontrol",
+          "Sistemler periyodik kontrol, test ve bakıma tabidir",
+          "Yapı için periyodik kontrol ve yangın güvenlik raporu gelir"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Anahtar sözcük: her"
+    },
+    {
+      "tip": "p",
+      "metin": "Mevzuat “bir akış anahtarı” demiyor, her zon hattı diyor. Kanıt da zon zon aranır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) kriterler",
+      "metin": "Yağmurlama ve alarm sistemlerinin uygun olduğuna dair güncel muayene belgesi ön şarttır. Sahada kat vanalarının açık olduğu, başlıkların sağlam olduğu ve test vanasının çalıştığı gözlemlenir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU altı sistemin testini kendisi yapmaz. Yapılmış testin altı sistemi de kapsayıp kapsamadığını ortaya çıkarır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeden say",
+          "metin": "Söndürme projesinde kaç zon ve kaç akış anahtarı var? Konteyner, ek bina, asma kat dâhil mi? Boş bir liste hazırla: her anahtar bir satır."
+        },
+        {
+          "baslik": "Raporu işaretle",
+          "metin": "Muayene raporundaki her sonucu listedeki satırına yaz. Karşılığı olmayan satır açıktır."
+        },
+        {
+          "baslik": "Sahada bul",
+          "metin": "Listedeki her zon grubunu yerinde gör. Etiket, vana ve anahtar projeyle aynı mı? Kesme vanasının açık olduğunu fotoğrafla."
+        },
+        {
+          "baslik": "Gözlemle",
+          "metin": "Test vanası açıldığında panelde beklenen zon adı çıkıyor mu? Vanayı YGU değil, yetkili kişi açar."
+        },
+        {
+          "baslik": "Yaz",
+          "metin": "Kapsam dışı kalan zonları tek tek adıyla yaz. “Bazı zonlar” ifadesini kullanma."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapsam listesini projeden kurar.",
+        "Raporu bu listeyle karşılaştırır.",
+        "Açık bulgunun kapanış kaydını arar."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Akış anahtarını ayarlamaz.",
+        "Panel programını değiştirmez.",
+        "Test edilmeyen zon için tahmin yürütmez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "muayene-raporunun-kapsami",
+      "metin": "Muayene raporunun kapsamı nasıl okunur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapsam çoğu zaman raporun sonucunda değil, ilk sayfasındaki bir cümlede veya ek listede yazar."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Rapordaki cümle",
+        "Değeri",
+        "Neden?"
+      ],
+      "satirlar": [
+        [
+          "“Sprinkler sistemi test edildi.”",
+          "Zayıf",
+          "Hangi zon, hangi cihaz belli değil"
+        ],
+        [
+          "“Akış anahtarları test edildi, uygundur.”",
+          "Zayıf",
+          "Kaç anahtar olduğu yazmıyor"
+        ],
+        [
+          "“Zon 1 ve 2 akış anahtarları test edildi.”",
+          "Açık",
+          "Kalan zonlar kapsam dışı"
+        ],
+        [
+          "“7 anahtarın 2’si test edildi. Kalanlar: 3, 4, 5, 6 ve konteyner.”",
+          "En iyisi",
+          "Eksik iş de yazılmış"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Altı kapsam sorusu"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Soru",
+        "LATAM dosyasında"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Raporda zon numaraları tek tek yazıyor mu?",
+          "İlk iki sistem belli"
+        ],
+        [
+          "2",
+          "Projedeki zon sayısıyla aynı mı?",
+          "2’ye karşı 7"
+        ],
+        [
+          "3",
+          "Her zon için süre ve panel adı var mı?",
+          "Bilinmiyor"
+        ],
+        [
+          "4",
+          "Test dışı kalan zonun nedeni yazılmış mı?",
+          "Bilinmiyor"
+        ],
+        [
+          "5",
+          "Vana izleme anahtarları da denenmiş mi?",
+          "Biri izlenmiyor"
+        ],
+        [
+          "6",
+          "Bulguların kapanış tarihi var mı?",
+          "Bilinmiyor"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Tek soruluk alışkanlık",
+      "metin": "“Test edildi” cümlesinin yanına her zaman bir sayı koy: kaçta kaçı? Cevap yoksa rapor kapsamını göstermemiştir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Eksik rapor ne yapılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik kapsamlı rapor çöpe atılmaz. İki zon için geçerlidir. Kalan beş nokta için tamamlayıcı test kaydı istenir."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "Test edilmemiş anahtar “uygun değil” diye yazılmaz; uygunluğu gösterilemeyen olarak yazılır. İzlenmeyen vana ise görülen bir uygunsuzluktur."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Kapsamı tamamlanmamış muayene (Kanıt eksik)"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı söndürme projesinde 7 akış anahtarı var. Muayene raporu Z-1 ve Z-2 için sonuç içeriyor. Z-3, Z-4, Z-5, Z-6 ve kimyasal deposu anahtarı raporda yer almıyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Beş akış anahtarı için uygunluk doğrulanamadı",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor iki zon için geçerli kabul edildi. Kalan noktalarda akışın alarma dönüştüğünü gösteren kayıt yok.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Her zon hattında alarm sistemine bağlı akış anahtarı bulunması. EK-6: güncel muayene belgesi.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapsam listesi, raporun ilgili sayfaları, zon gruplarının fotoğrafları",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Panelden izlenmeyen vana (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Z-3 kesme vanasında izleme anahtarı yok. Vananın konumu yangın alarm panelinde görünmüyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Vana kapatılırsa panel uyarı vermez. Kontrol sırasında vana açık konumdaydı.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı proje. Kesme vanası izleme anahtarının alarm sistemince sürekli denetlenmesi.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Vana ve etiket fotoğrafı, panel cihaz listesi",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte “vana açıktı” bilgisi de yazılır. Okuyan kişi hem kusuru hem o günkü durumu görür."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amaçlıdır. Zon numaraları kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "acik-satirlari-kapat",
+      "metin": "Sonraki süreç: açık satırları kapat"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapsam eksiği yeni bir genel raporla değil, eksik satırların tek tek tamamlanmasıyla kapanır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Listeyi ver",
+          "metin": "Test dışı beş nokta adıyla yazılır"
+        },
+        {
+          "baslik": "Testi planla",
+          "metin": "Yetkili ekip zon zon dener"
+        },
+        {
+          "baslik": "Kusuru gider",
+          "metin": "Çalışmayan anahtar onarılır"
+        },
+        {
+          "baslik": "Tekrar dene",
+          "metin": "Yalnız onarılan nokta değil, panel adı da"
+        },
+        {
+          "baslik": "Satırı kapat",
+          "metin": "7 satırın 7’si dolu"
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sık duyulan cevap",
+        "YGU’nun sorusu"
+      ],
+      "satirlar": [
+        [
+          "“Yeni rapor aldık”",
+          "Hangi zonları kapsıyor? Yine ilk iki zon olabilir."
+        ],
+        [
+          "“Hepsi aynı marka”",
+          "Marka, kablonun bağlı olduğunu göstermez."
+        ],
+        [
+          "“Geçen yıl yapılmıştı”",
+          "Geçen yılki kayıt nerede, bugünkü sistemle aynı mı?"
+        ],
+        [
+          "“Kiracı izin vermedi”",
+          "Neden yazılır, yeni tarih alınır. Satır açık kalır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Çok bulgulu dosya",
+      "metin": "LATAM dosyasında akış testi, vana izleme, güç paneli ve uyarı cihazları için ayrı bulgular vardı. Her biri kendi kanıtıyla kapanır. Birinin kapanması ötekileri kapatmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen yol"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici düzeltir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-kapsami-tamamla",
+      "metin": "Sen YGU olsaydın? Kapsamı tamamla"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir alışveriş merkezinin projesinde sekiz sprinkler zonu var. Elinde üç ayrı test raporu var. Akış anahtarı testi bakımından hangi zonlar açık kaldı?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Kapsam",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "Rapor A",
+          "Z-1, Z-2, Z-3 akış anahtarı",
+          "Üçü de alarm verdi"
+        ],
+        [
+          "Rapor B",
+          "Z-3, Z-4, Z-5 akış anahtarı",
+          "Z-5 alarm vermedi, onarım istendi"
+        ],
+        [
+          "Rapor C",
+          "Z-6, Z-7 vana izleme anahtarı",
+          "İkisi de panelde göründü"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız Z-8. Diğer yedi zon raporlarda geçiyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Z-5 ve Z-8. Biri başarısız, biri hiç denenmemiş.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Z-5, Z-6, Z-7 ve Z-8.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Üç rapor birlikte sistemi kapsıyor.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Zon",
+        "Akış anahtarı",
+        "Neden?"
+      ],
+      "satirlar": [
+        [
+          "Z-1 – Z-4",
+          "Kapalı",
+          "Akış anahtarı denendi ve alarm verdi"
+        ],
+        [
+          "Z-5",
+          "Açık",
+          "Alarm vermedi. Onarım ve tekrar test kaydı yok"
+        ],
+        [
+          "Z-6, Z-7",
+          "Açık",
+          "Denenen, vana izleme anahtarıdır. Akış anahtarı değil"
+        ],
+        [
+          "Z-8",
+          "Açık",
+          "Hiçbir raporda yok"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "A zon numarasını görünce yeterli sayar. B, C raporunda başka bir cihazın denendiğini kaçırır. Kapsam; zon, cihaz ve sonucun birlikte okunmasıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-panel-kaydi",
+      "metin": "Sen YGU olsaydın? Panel kaydını oku"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene kuruluşu dört zonu denedi. Panelin olay kaydı ile test tutanağı önünde. Hangi zonun testi başarılı sayılabilir?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Denenen zon",
+        "Vana açıldı",
+        "Panel kaydı",
+        "Panelde yazan"
+      ],
+      "satirlar": [
+        [
+          "Z-1",
+          "10.02.00",
+          "10.02.38",
+          "AKIŞ ZON 1"
+        ],
+        [
+          "Z-2",
+          "10.15.00",
+          "10.15.41",
+          "AKIŞ ZON 4"
+        ],
+        [
+          "Z-3",
+          "10.27.00",
+          "10.29.55",
+          "AKIŞ ZON 3"
+        ],
+        [
+          "Z-4",
+          "10.40.00",
+          "10.40.35",
+          "DENETİM ZON 4 VANA"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "sinyal en geç 90 saniyede, doğru zon adıyla ve akış alarmı olarak gelmeli.",
+      "vurgu": "Bu uygulama için ölçüt:"
+    },
+    {
+      "tip": "p",
+      "metin": "Dördü de. Her denemede panelde bir kayıt oluşmuş.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız Z-1.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Z-1 ve Z-3. İkisinde de zon adı doğru.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Z-1, Z-2 ve Z-4. Üçü de 90 saniyenin altında.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Zon",
+        "Süre",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "Z-1",
+          "38 sn",
+          "Başarılı. Süre, ad ve sinyal türü doğru."
+        ],
+        [
+          "Z-2",
+          "41 sn",
+          "Yanlış ad. Panel Zon 4 diyor. Ekip yanlış yere gider."
+        ],
+        [
+          "Z-3",
+          "175 sn",
+          "Geç. Ad doğru, süre ölçütün üzerinde."
+        ],
+        [
+          "Z-4",
+          "35 sn",
+          "Yanlış sinyal. Vana denetim sinyali gelmiş, akış alarmı gelmemiş."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Panelde “bir şey” görünmesi yetmez. Üç soruyu birlikte sor: zamanında mı, doğru yerden mi, doğru türde mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır. Kayıtlar LATAM binasına ait değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Altıncısı için altıncı test gerekir.",
+      "vurgu": "İki sistemin testi iki sistemi kanıtlar."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapsam listesini rapordan değil projeden çıkar.",
+        "“Test edildi” cümlesine kaçta kaçı diye sor.",
+        "Akış anahtarı, sprinkler’in alarmla bağını kurar.",
+        "Kesme vanası izlenmiyorsa susuz kalan sistem fark edilmez.",
+        "Konteyner ve ek bina gibi küçük noktaları listeye al."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Birincil kaynak: Miami-Dade Fire Rescue, Inspection Result Comments, Permit 2026008184 (MIA Building 709, LATAM) (olay bilgisi YGU Rehberi vaka arşivinden).",
+      "url": "https://bldgadmin.miamidade.gov/mdfr/CommentRptPrint.asp?Permit=2026008184"
+    },
+    {
+      "metin": "NFPA Journal, Güz 2022, s. 53: NFPA 72 md. 17.13.2, 90 saniye ölçütü (özet metin okundu)."
+    },
+    {
+      "metin": "NFPA 25 (2023) md. 13.2.3: akış alarm cihazlarının test sıklığı (ikincil kaynaktan okundu: open-exam-prep.com).",
+      "url": "https://open-exam-prep.com"
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 75, 78, 84, 96."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 76, 79, 98, 133. Yürürlük: 01.01.2028."
+    }
+  ],
+  "not": "Vaka, resmî kayıtlardan eğitim amacıyla hazırlandı. Kişi ve kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara erişim: 25.12.2026."
+}

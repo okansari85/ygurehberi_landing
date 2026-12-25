@@ -1,0 +1,1165 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Projeye göre içerisi bomboştu. Sahada duvarlar ve raflar vardı."
+    },
+    {
+      "tip": "p",
+      "metin": "Miami’de bir depo, yangın alarmı için son muayeneye girdi. Müfettişin elindeki projede deponun içi tek bir açıklık olarak çizilmişti. Karşısındaki depo öyle değildi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/010-1.webp",
+      "aciklama": "Solda onaylı projedeki boş depo, sağda müfettişin gördüğü, bölme ve rafları olan depo. Temsilî teknik çizim. US Aluminum binasının gerçek planı değildir.",
+      "genislik": 1600,
+      "yukseklik": 711
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Mekân farklı",
+          "metin": "Bölme ve raflar projede yoktu."
+        },
+        {
+          "baslik": "Yerleşim",
+          "metin": "Müfettiş “uygun değil” yazdı."
+        },
+        {
+          "baslik": "Kapsama",
+          "metin": "Yeterli bulunmadı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Alarm cihazları projeye göre takılmış ve çalışıyor olsa bile, binanın içi projeden farklıysa sistem hâlâ aynı sistem midir?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "US Aluminum, 7500 NW 69 Avenue, Medley, Miami-Dade (ABD). İkinci katında toplantı ve dosya odası bulunan bir depo binası. Muayeneyi ilçe itfaiyesi (Miami-Dade Fire Rescue) yapıyor."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "2013 – Yangın alarmı izni açılıyor",
+          "metin": "İzin numarası 2013042286. Onaylı projede depo, içinde bölme ve raf bulunmayan açık bir hacim olarak yer alıyor."
+        },
+        {
+          "baslik": "9 Ağustos 2013 – Son muayene: Reddedildi",
+          "metin": "Yangın alarmı onaylanmıyor. Müfettişin notu: yerleşim uygun değil; proje açık depo gösteriyor, bölmeler ve raflar çizilmemiş; kapsama yeterli değil."
+        },
+        {
+          "baslik": "Aynı muayene – İki oda için ayrı istek",
+          "metin": "İkinci kattaki toplantı odasına ve dosya odasına toplam iki cihaz eklenmesi isteniyor."
+        },
+        {
+          "baslik": "Aynı izin dosyası – Eklenen cihaz devreyi değiştiriyor",
+          "metin": "Yeni cihazlarla birlikte uyarı devrelerinin ve hat sonu elemanlarının düzeni onaylı projeden ayrılıyor."
+        },
+        {
+          "baslik": "7 Şubat 2014 – Son muayene: Onaylandı",
+          "metin": "Kayıtta üç işlem yan yana duruyor: proje revize edildi, cihazlar eklendi, sistem test edildi. Red ile onay arasında 182 gün var."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu bir yapım süreci muayenesidir",
+      "metin": "“Final inspection” ABD’deki yapım sürecinin son itfaiye muayenesidir. Türkiye’deki periyodik kontrolle aynı işlem değildir. Vaka kendi ülkesinin kuralıyla anlatılıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sıraya dikkat",
+      "metin": "Kapanış yalnız cihaz eklemekle olmadı. Kayıt üç işi bu sırayla sayıyor: proje revizyonu, ek cihaz, test."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı"
+    },
+    {
+      "tip": "p",
+      "metin": "Farkın kaynağı cihaz listesi değil, cihazın içinde bulunduğu mekândır. Projeyi yalnız cihaz sayarak kontrol eden biri bu farkı göremez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Onaylı projede",
+        "Müfettişin sahada gördüğü"
+      ],
+      "satirlar": [
+        [
+          "Depo içi",
+          "Açık hacim",
+          "Bölmeler ve raflar var. Projede gösterilmemiş"
+        ],
+        [
+          "Uyarı kapsaması",
+          "Boş hacme göre yerleşim",
+          "Yeterli bulunmadı"
+        ],
+        [
+          "2. kat toplantı odası",
+          "Kayıtta yazmıyor",
+          "Cihaz gerekli"
+        ],
+        [
+          "2. kat dosya odası",
+          "Kayıtta yazmıyor",
+          "Cihaz gerekli"
+        ],
+        [
+          "Uyarı devreleri",
+          "Projedeki hat ve hat sonu düzeni",
+          "Ek cihazla projeden ayrıldı"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Neden cihaz saymak yetmez?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Cihaz listesi",
+          "metin": "Projede üç siren var, sahada üç siren var. Sonuç: eşleşiyor."
+        },
+        {
+          "baslik": "Yerleşim",
+          "metin": "Sirenler projedeki duvarlarda. Sonuç: eşleşiyor."
+        },
+        {
+          "baslik": "Mekân",
+          "metin": "Projede raf ve bölme yok, sahada var. Sonuç: eşleşmiyor."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Proje yalnız cihazı değil, varsayımı da anlatır",
+      "metin": "Uyarı cihazının yeri, duvarın ve rafın yerine göre seçilir. Mekân değişince cihaz yerinden oynamasa bile projenin dayandığı varsayım ortadan kalkar."
+    },
+    {
+      "tip": "h3",
+      "metin": "Yerel kural ne diyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Miami-Dade itfaiyesinin alarm projesi kontrol listesi; tavana ulaşmayan duvar, bölme, raf, dolap ve ekipmanın yüksekliğiyle birlikte kat planında gösterilmesini istiyor (madde 52). Liste, bu farkın neden önemli sayıldığını açıklıyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Sayfadaki “üç siren” örneği mantığı anlatmak içindir. Gerçek cihaz sayısı okunan kayıtta yazmıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Müfettiş notları kısadır. Kısa notu uzun hikâyeye çevirmemek için üç bilgiyi ayrı tutuyoruz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazan"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "9.8.2013 red, 7.2.2014 onay",
+        "Bölme ve raflar projede yok",
+        "Kapsama yeterli değil",
+        "2. katta iki oda için iki cihaz",
+        "Ek cihaz devre düzenini bozdu",
+        "Kapanış: revizyon, cihaz, test"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Raf ve duvar sesi, ışığı keser",
+        "Kapalı oda ayrı hacimdir",
+        "Boş hacme göre yerleşim dolu hacmi karşılamayabilir"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Mekân değişince proje yeniden okunur",
+        "YGU yerleşimi de karşılaştırır",
+        "Uygunluk, test sonucuyla birlikte yazılır"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Okunan kayıtta yer almayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bölmelerin ve rafların ne zaman yapıldığı, yüksekliği ve sayısı",
+        "Depo bölümüne kaç cihaz eklendiği, cihazların tipi ve yeri",
+        "Eksik uyarı kapsamasının ses mi, ışık mı yönünden olduğu",
+        "Ses düzeyi ölçümü yapılıp yapılmadığı",
+        "Farkın neden oluştuğu ve kimin değiştirdiği"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaynak sınırı",
+      "metin": "Olay bilgileri YGU Rehberi vaka arşivinde birincil kaynak olarak doğrulanmış kayıtlara (121, 122, 206) dayanıyor. Red ve onay notlarının metni internet dizininden ayrıca okundu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tahmin ile tespit",
+      "metin": "“Bölmeyi sonradan yaptılar” cümlesi mantıklı görünür, ama kayıtta yoktur. Proje baştan eksik çizilmiş de olabilir. YGU farkı yazar, nedenini tahmin etmez."
+    },
+    {
+      "tip": "h2",
+      "id": "ses-duvarda-neden-kaybolur",
+      "metin": "Ses duvarda neden kaybolur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Siren çalıyor olabilir. Önemli olan, sesin kişinin bulunduğu noktada ortam gürültüsünü aşmasıdır. İki şey sesi azaltır: uzaklık ve engel."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/010-2.webp",
+      "aciklama": "Uzaklığa göre ses düzeyi (dBA): engelsiz hacim eğrisi, 12 m’deki bölmeden sonraki eğri ve 80 dBA gerekli düzey çizgisi. Temsilî teknik çizim. Örnek siren: 3 m’de 97 dBA. Ortam sesi: 65 dBA. Duvar yansımaları hesaba katılmadı.",
+      "genislik": 1600,
+      "yukseklik": 720
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Uzaklık",
+          "metin": "Kaynaktan uzaklık iki katına çıkınca ses yaklaşık 6 dB düşer. 3 m’de 97, 6 m’de 91, 12 m’de 85 dBA."
+        },
+        {
+          "baslik": "Engel",
+          "metin": "Duvar, dolu raf ve kapalı kapı sesi ayrıca azaltır. Azalma malzemeye göre değişir; örnekte 20 dB alındı."
+        },
+        {
+          "baslik": "Ortam sesi",
+          "metin": "Forklift, fan ve makine sesi yükseldikçe gereken siren düzeyi de yükselir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Grafiği okuyalım",
+      "metin": "Örnekte siren engelsiz hacimde yaklaşık 21 metreye kadar yeterli. Araya bölme girince 12 metreden sonrası yetersiz kalıyor. Siren arızalı değil, yanlış hacme göre yerleştirilmiş."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Kayıt cihazların bozuk olduğunu değil, uyarı kapsamasının yetmediğini söylüyor. Neden, cihazın arızası değil mekânın değişmesidir."
+    },
+    {
+      "tip": "h2",
+      "id": "isik-duz-gider",
+      "metin": "Işık düz gider, raf gölge yapar"
+    },
+    {
+      "tip": "p",
+      "metin": "Işıklı uyarı, kulaklık takan, gürültüde çalışan veya duyma engelli kişiye ulaşır. Işık köşeyi dönmez. Raf yükseldikçe duvardaki cihazın görüş alanı daralır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/010-3.webp",
+      "aciklama": "Solda duvara monte cihazın ışığını ilk raf kesiyor, sağda koridor üstünde, tavandaki cihazlar her koridoru aydınlatıyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 587
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Duvardaki cihaz",
+          "metin": "Boş depoda bütün alanı görür. Raf gelince yalnız ilk koridoru görür. Ortadaki koridorlarda çalışan kişi ışığı fark etmeyebilir."
+        },
+        {
+          "baslik": "Koridor üstündeki cihaz",
+          "metin": "Işık koridora yukarıdan iner. Raf dizisi değişmediği sürece her koridor kendi uyarısını alır."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Meslek yayını ne diyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "NFPA Journal’daki bir teknik yazı, raflı tesislerde duvara monte ışıklı cihazların raflar yüzünden engellenebileceğini, tavana monte cihazların çoğu zaman daha dengeli kapsama verdiğini belirtiyor."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sahada bakılacak",
+        "Soru"
+      ],
+      "satirlar": [
+        [
+          "Raf yüksekliği",
+          "Cihazın üstünde mi, altında mı kalıyor?"
+        ],
+        [
+          "Koridor yönü",
+          "Işık koridor boyunca mı geliyor, rafa dik mi çarpıyor?"
+        ],
+        [
+          "Koridorun iki ucu",
+          "Kişi arkası dönükken de ışığı görebiliyor mu?"
+        ],
+        [
+          "Malzeme değişimi",
+          "Raf dolu ve boşken görüş aynı mı kalıyor?"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu tablo gözlem içindir. Cihaz seçimi ve ışık şiddeti hesabı projecinin işidir."
+    },
+    {
+      "tip": "h2",
+      "id": "kapali-oda",
+      "metin": "Kapalı oda ayrı bir hacimdir"
+    },
+    {
+      "tip": "p",
+      "metin": "Müfettiş ikinci katta iki odayı adıyla yazdı: toplantı odası ve dosya odası. Koridorda siren bulunması, kapısı kapalı odanın içine uyarı ulaştığını göstermez."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/010-4.webp",
+      "aciklama": "Koridordaki siren ile kapılı toplantı odası ve dosya odasını gösteren kat planı. Temsilî teknik çizim. Binanın gerçek planı değildir.",
+      "genislik": 1600,
+      "yukseklik": 540
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Toplantı odası neden sayılır?",
+          "metin": "Kapı çoğu zaman kapalıdır. Projeksiyon, konuşma ve yalıtım koridordaki sesi bastırır. İçeride birçok kişi aynı anda bulunur."
+        },
+        {
+          "baslik": "Dosya odası neden sayılır?",
+          "metin": "İçinde sürekli oturulmasa da kişi dosya aramak için girer ve kalır. Dolaplar sesi ve ışığı keser."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "“Burada kimse oturmuyor” yeterli bir cevap mı?"
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’deki bir şehir rehberi bunu açıkça ayırıyor: küçük bir dolap içinde bulunulan yer sayılmaz, aynı büyüklükteki dosya odası sayılır. Ölçüt odanın büyüklüğü değil, insanın orada bulunmasıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Odayı kontrol ederken"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapıyı kapalı düşün. Alarm çoğu zaman kapı kapalıyken çalar.",
+        "Projedeki oda adını sahadaki kullanımla karşılaştır. “Depo” yazan yer ofis olmuş olabilir.",
+        "İç odaları unutma. Odanın içinden geçilen ikinci oda en kolay atlanan yerdir.",
+        "Islak hacim ve makine dairesini de listeye al."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "cihaz-eklemek-devreyi-degistirir",
+      "metin": "Cihaz eklemek devreyi de değiştirir"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik görülen yere siren takmak basit bir iş gibi görünür. Oysa siren, panelden çıkan bir elektrik devresinin parçasıdır. US Aluminum dosyasındaki ikinci bulgu tam bu noktadadır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/010-5.webp",
+      "aciklama": "Üstte doğru bağlantı: yeni cihazlar hattın içinde, hat sonu elemanı en sonda. Altta yanlış bağlantı: yeni cihazlar yan kola bağlı, hat sonu elemanı onları görmüyor. Temsilî teknik çizim. US Aluminum devresinin gerçek şeması değildir.",
+      "genislik": 1600,
+      "yukseklik": 581
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Hat sonu elemanı",
+          "metin": "Panel hattı bu elemana kadar sürekli ölçer. Kablo koparsa arıza verir. Yan kolu ölçemez."
+        },
+        {
+          "baslik": "Akım",
+          "metin": "Her siren akım çeker. Toplam, devrenin ve güç kaynağının sınırını aşmamalıdır."
+        },
+        {
+          "baslik": "Gerilim düşümü",
+          "metin": "Hat uzadıkça ve akım arttıkça son cihaza ulaşan gerilim azalır."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sayısal örnek",
+        "Projedeki devre",
+        "Cihaz eklenince"
+      ],
+      "satirlar": [
+        [
+          "Devredeki cihaz",
+          "8 siren",
+          "12 siren"
+        ],
+        [
+          "Toplam akım (cihaz başına 0,1 A)",
+          "0,8 A",
+          "1,2 A"
+        ],
+        [
+          "100 m hatta gerilim düşümü",
+          "1,9 V",
+          "2,9 V"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Örnek hesap: 1,5 mm² bakır, 12,1 Ω/km, gidiş–dönüş 200 m, yükün tamamı hat sonunda kabul edildi."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bugün çalması neden yetmez?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yan kola takılan siren deneme gününde çalar. Aylar sonra kablosu koparsa panel bunu fark etmez. Kusur, yangın günü ortaya çıkar."
+    },
+    {
+      "tip": "not",
+      "etiket": "YGU’nun sınırı",
+      "metin": "Bu hesapları projeci yapar. YGU, eklenen cihazın onaylı revizyonda ve devre şemasında yer alıp almadığına bakar."
+    },
+    {
+      "tip": "h2",
+      "id": "testten-gecen-panel",
+      "metin": "Testten geçen panel neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın alarmında “test edildi” sözü tek bir anlama gelmez. Her test zincirin yalnız bir halkasını gösterir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kanıt",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Panel testi",
+          "Panel açık, sinyali alıyor, haber veriyor.",
+          "Hangi odanın duyduğunu göstermez."
+        ],
+        [
+          "Cihaz fonksiyon testi",
+          "Siren çalıyor, flaş yanıyor.",
+          "Rafın arkasındaki kişiye ulaştığını göstermez."
+        ],
+        [
+          "Ses düzeyi ölçümü",
+          "Ölçülen noktada ses yeterli.",
+          "Ölçülmeyen odayı göstermez."
+        ],
+        [
+          "Proje–saha karşılaştırması",
+          "Cihaz ve mekân projedeki gibi.",
+          "Cihazın çalıştığını göstermez."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapanış kaydını yeniden oku",
+      "metin": "Dört kanıt birbirinin yerine geçmez. US Aluminum’da kapanış kaydı bu yüzden tek kelime değil: proje revize edildi, cihaz eklendi, sistem test edildi."
+    },
+    {
+      "tip": "h3",
+      "metin": "Muayene raporunda kapsamı aramak"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Soru",
+        "Neden önemli?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Rapor bütün katları ve odaları sayıyor mu?",
+          "“Sistem çalışıyor” tek başına yetmez."
+        ],
+        [
+          "2",
+          "Ses ölçüm noktaları plan üzerinde gösterilmiş mi?",
+          "Nokta yoksa hangi hacmin ölçüldüğü bilinmez."
+        ],
+        [
+          "3",
+          "Kapılar kapalıyken mi ölçülmüş?",
+          "Açık kapı sonucu olduğundan iyi gösterir."
+        ],
+        [
+          "4",
+          "Ortam sesi yazılmış mı?",
+          "Ortam yoksa 15 dBA farkı hesaplanamaz."
+        ],
+        [
+          "5",
+          "Raporun eki olan plan güncel mi?",
+          "Eski plan yeni bölmeyi göstermez."
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kim ölçer, kim okur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Ölçümü yetkili muayene kuruluşu yapar. YGU raporun hangi alanı kapsadığını okur ve güncel yerleşimle karşılaştırır."
+    },
+    {
+      "tip": "h2",
+      "id": "raf-ve-bolme-neleri-etkiler",
+      "metin": "Raf ve bölme başka neleri etkiler?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kayıt uyarı kapsamasını ve devreleri konu alıyor. Ama aynı duvar ve raf, projedeki başka varsayımları da değiştirebilir. YGU bu soruları birlikte sorar."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sistem",
+        "Ne değişebilir?",
+        "Neye bakılır?"
+      ],
+      "satirlar": [
+        [
+          "Dedektör",
+          "Yeni oda dedektörsüz kalabilir. Raf dumanın yükselişini ve yayılışını değiştirir.",
+          "Algılama projesi, dedektör yerleri"
+        ],
+        [
+          "Yağmurlama",
+          "Raf yüksekliği ve malzeme tehlike sınıfını değiştirebilir. Bölme suyun dağılımını keser.",
+          "Yağmurlama projesi, depolama yüksekliği"
+        ],
+        [
+          "Kaçış yolu",
+          "Raf koridoru uzatır, çıkışı gizler. Yeni oda kapısı kaçışa eklenir.",
+          "Tahliye projesi, kaçış uzaklığı"
+        ],
+        [
+          "Yönlendirme",
+          "Çıkış işareti rafın arkasında kalabilir.",
+          "İşaretlerin her noktadan görünmesi"
+        ],
+        [
+          "Yangın butonu ve dolap",
+          "Önüne raf veya palet gelebilir.",
+          "Görünürlük ve erişim"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Küçük görünen değişiklik",
+      "metin": "Tek bir raf hattı beş ayrı projenin varsayımını etkileyebilir. Bu yüzden “yalnız mobilya koyduk” açıklaması değerlendirmeyi bitirmez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka sınırı",
+      "metin": "US Aluminum kaydında dedektör, yağmurlama veya kaçış yolu için bir bulgu görülmüyor. Tablo, aynı durumla karşılaşan YGU’nun kontrol listesidir; olaya ait tespit değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Değişiklik ne zaman projeye döner?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yeni duvar, kapı veya asma kat yapıldığında",
+        "Raf eklendiğinde, yükseltildiğinde veya yönü değiştiğinde",
+        "Oda kullanımının adı değiştiğinde",
+        "Depolanan malzemenin cinsi veya miktarı değiştiğinde"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’deki izin ve son muayene işlemi Türkiye’ye taşınmaz. Bizde aynı soru uyarının ulaşması, projenin onayı ve periyodik kontrol üzerinden sorulur."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hk. Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Kimler uyarılır?",
+          "Binanın kullanılan bütün bölümlerindeki kişiler sesli ve ışıklı uyarılır",
+          "Aynı ilke sürüyor"
+        ],
+        [
+          "Ses ne kadar olmalı?",
+          "Yerden 150 cm yükseklikte, ortalama ortam sesinin en az 15 dBA üzerinde",
+          "Aynı ölçüt sürüyor"
+        ],
+        [
+          "Işıklı uyarı",
+          "Kural olarak sesle birlikte. Duyma engelli bulunma ihtimali olmayan alanda zorunlu değil",
+          "Aynı istisna sürüyor"
+        ],
+        [
+          "Proje",
+          "Algılama ve uyarı sisteminin tasarımı ve uygulaması ruhsat veren idarenin onayına tabi",
+          "Onaylı proje yine temel başvuru belgesi"
+        ],
+        [
+          "Bakım ve kontrol",
+          "Sistem, ilgili standarda göre periyodik kontrol, test ve bakıma tabi",
+          "Yapı için periyodik kontrol ve yangın güvenlik raporu gelir"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) alarm kriterleri",
+      "metin": "Dedektörler, butonlar, sesli ve ışıklı uyarı cihazları onaylı algılama projesine göre yerinde kontrol edilir. Panelde “hata”, “arıza” veya “devre dışı” uyarısı bulunmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Ölçüm yapılmadan nasıl karar verilir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol onaylı projeye göre ve gözle yapılır. YGU ses ölçümü yapmaz; ölçüm sonucunu güncel muayene belgesinden okur."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vakada kontrolün püf noktası, projedeki boş alanı da okumaktır. Çizimde olmayan şey, sahada varsa bulgudur."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Onaylı proje",
+          "metin": "Algılama projesinin güncel onaylı hâlini al. Mimari altlıkta duvar, oda ve raf var mı? Projenin tarihi ile son tadilat tarihini yan yana yaz."
+        },
+        {
+          "baslik": "Mekân turu",
+          "metin": "Önce cihaza değil, duvara ve rafa bak. Projede olmayan her bölmeyi plana işle. Raf yönünü ve yaklaşık yüksekliğini not et."
+        },
+        {
+          "baslik": "Cihaz turu",
+          "metin": "Projede gösterilen siren ve flaşlar yerinde mi, sağlam mı, önü kapanmış mı? Her cihazı proje numarasıyla fotoğrafla."
+        },
+        {
+          "baslik": "Muayene kaydı",
+          "metin": "Rapor bugünkü oda düzenini kapsıyor mu? Ölçüm noktaları yeni bölmeleri içeriyor mu? Kapsam dışı kalan odayı adıyla yaz."
+        },
+        {
+          "baslik": "Rapor",
+          "metin": "Mekân farkını ve kapsama belgesindeki eksiği ayrı yaz. “Ek siren gerekir” kararını projeciye bırak."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projedeki ve sahadaki mekânı karşılaştırır.",
+        "Yeni oda ve rafları plan üzerinde gösterir.",
+        "Raporun kapsamadığı alanı belirtir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yeni sirenin yerini seçmez.",
+        "Ses düzeyi hesabı yapmaz, kabul testi yürütmez.",
+        "Rafların kaldırılmasına karar vermez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "İki ayrı bulgu var. Birincisi gözle görülen mekân farkı, ikincisi bu farktan sonra kanıtsız kalan kapsama."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Projede bulunmayan bölme ve raflar (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı algılama projesinde açık hacim görünen depoda, A–C aksları arasında iki oda ve beş raf sırası var.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil (proje–saha uyumsuzluğu)",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Sesli ve ışıklı uyarı cihazları boş hacme göre yerleştirilmiş. Yeni odalarda uyarı cihazı bulunmuyor.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı algılama projesi, zemin kat paftası. EK-6: sesli ve ışıklı uyarı cihazlarının projeye uygunluğu.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "İşaretlenmiş plan, oda ve rafların fotoğrafları, projenin onay sayfası",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Kapsamı belirsiz muayene raporu (Kanıt eksik)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yıllık alarm muayene raporunda ses ölçüm noktaları gösterilmemiş. Rapor eki plan, bölmelerden önceki yerleşime ait.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yeni odalarda ses düzeyi doğrulanamadı",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor sirenlerin çalıştığını gösteriyor. Odaların içinde uyarının duyulduğunu göstermiyor.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene raporu ve eki. Ortam sesinin en az 15 dBA üzeri ölçütü.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Raporun ilgili sayfası, güncel yerleşim planı, istenen ek ölçümün yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "“Siren yetersiz” yazma. Ölçüm yoksa bunu bilmiyorsun. “Yeni odalarda yeterlilik doğrulanamadı” ifadesi hem doğru hem de işe yarar."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amaçlıdır. Aks, oda ve raf sayıları kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "dogru-sira",
+      "metin": "Sonraki süreç: doğru sıra"
+    },
+    {
+      "tip": "p",
+      "metin": "US Aluminum kaydı kapanışı tek satırda sayıyor: revizyon, ek cihaz, test. Sıra bozulursa cihaz eklenir ama proje yine eksik kalır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Farkı yaz",
+          "metin": "Bölme ve raflar plana işlenir"
+        },
+        {
+          "baslik": "Projeyi yenile",
+          "metin": "Projeci cihazları yeni düzene göre yerleştirir"
+        },
+        {
+          "baslik": "Onay al",
+          "metin": "İlgili idare revizyonu onaylar"
+        },
+        {
+          "baslik": "Cihazı tak",
+          "metin": "Onaylı revizyona göre uygulanır"
+        },
+        {
+          "baslik": "Test et",
+          "metin": "Yeni odalar ve devreler denenir"
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sıra bozulursa",
+        "Ne olur?"
+      ],
+      "satirlar": [
+        [
+          "Önce siren takılırsa",
+          "Yer tahminle seçilir. Proje eski kalır, bir sonraki kontrolde yine uyumsuzluk çıkar."
+        ],
+        [
+          "Proje yenilenir, test atlanırsa",
+          "Çizim doğru görünür. Sesin odada duyulduğu bilinmez."
+        ],
+        [
+          "Test yapılır, proje yenilenmezse",
+          "Bugün çalışır. Bakım ekibi cihazı planda bulamaz, sonraki değişiklikte dayanak olmaz."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "182 günün özeti",
+      "metin": "9 Ağustos 2013 red. Revizyon, ek cihaz ve test. 7 Şubat 2014 onay. Üç iş de tamamlanmadan sayfa kapanmadı."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen yol"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici düzeltir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-iki-plan",
+      "metin": "Sen YGU olsaydın? İki planı karşılaştır"
+    },
+    {
+      "tip": "p",
+      "metin": "Solda onaylı proje, sağda bugünkü yerleşim var. Beş nokta numaralandı. Hangileri alarm kontrolünde bulgu olur?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/010-6.webp",
+      "aciklama": "Solda onaylı proje, sağda 1’den 5’e numaralanmış bugünkü durum. Temsilî teknik çizim. Kırmızı işaretler sesli ve ışıklı uyarı cihazıdır.",
+      "genislik": 1600,
+      "yukseklik": 648
+    },
+    {
+      "tip": "p",
+      "metin": "1, 2 ve 3",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 3. Eksik cihaz tek gerçek bulgudur.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "1, 2, 3 ve 4. Projede olmayan her şey bulgudur.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 5. Raf ve oda sesi keser.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "A"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Nokta",
+        "Gerekçe"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Yeni oda",
+          "Projede yok. İçinde uyarı cihazı da görünmüyor. Bulgu."
+        ],
+        [
+          "2",
+          "Raf sıraları",
+          "Projede yok. Ses ve ışık yolunu etkiler. Bulgu."
+        ],
+        [
+          "3",
+          "Cihaz",
+          "Projede var, sahada yok. Bulgu."
+        ],
+        [
+          "4",
+          "Masa",
+          "Alçak ve taşınabilir. Uyarının yolunu kesmiyor. Alarm bulgusu değildir."
+        ],
+        [
+          "5",
+          "Köşe oda",
+          "Projede de var, yeri aynı. Fark yok."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "B yalnız cihaz sayar, C her eşyayı bulgu yapar. İyi kontrol, uyarının yolunu değiştiren farkı seçer. (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-olcum-raporu",
+      "metin": "Sen YGU olsaydın? Ölçüm raporunu oku"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene raporunda dört ölçüm var. Altında “sistem uygundur” yazıyor. Rakamlar bunu destekliyor mu?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Ölçüm noktası (150 cm)",
+        "Ortam sesi",
+        "Siren çalarken",
+        "Fark"
+      ],
+      "satirlar": [
+        [
+          "1 Raf koridoru",
+          "62 dBA",
+          "79 dBA",
+          "?"
+        ],
+        [
+          "2 Paketleme alanı",
+          "70 dBA",
+          "82 dBA",
+          "?"
+        ],
+        [
+          "3 Yeni ofis, kapı kapalı",
+          "45 dBA",
+          "58 dBA",
+          "?"
+        ],
+        [
+          "4 Sevkiyat kapısı",
+          "55 dBA",
+          "71 dBA",
+          "?"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "siren sesi, ortalama ortam sesinin en az 15 dBA üzerinde olmalı.",
+      "vurgu": "Ölçüt:"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört nokta da uygun. Hepsinde siren ortamdan yüksek.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 3 uygun değil. En düşük siren sesi orada.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 3 ölçütü karşılamıyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 2 uygun değil. En gürültülü yer orası.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Nokta",
+        "Fark (dBA)",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "1 Raf koridoru",
+          "79 − 62 = 17",
+          "Karşılıyor"
+        ],
+        [
+          "2 Paketleme alanı",
+          "82 − 70 = 12",
+          "Karşılamıyor. Ortam gürültülü."
+        ],
+        [
+          "3 Yeni ofis",
+          "58 − 45 = 13",
+          "Karşılamıyor. Kapı kapalıyken ses düşüyor."
+        ],
+        [
+          "4 Sevkiyat kapısı",
+          "71 − 55 = 16",
+          "Karşılıyor"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "B en düşük değere, D en gürültülü yere bakar. Doğru soru farktır. Sonuç cümlesi rakamlarla çelişiyorsa bunu yaz, düzeltilmiş rapor iste."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır. Değerler US Aluminum binasına ait değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Mekân değiştiğinde cihaz yerinde dursa bile sistem aynı sistem değildir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Önce duvara ve rafa, sonra cihaza bak.",
+        "Kapısı kapanan her oda ayrı bir hacimdir.",
+        "Muayene raporunun hangi yerleşimi kapsadığını oku.",
+        "Ses için tek değere değil, ortamla arasındaki farka bak.",
+        "Kapanış sırası: proje, onay, cihaz, test."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Birincil kaynak: Miami-Dade Fire Rescue, Inspection Result Comments, Permit 2013042286 (US Aluminum), 09.08.2013 ve 07.02.2014 kayıtları (olay bilgisi YGU Rehberi vaka arşivinden; iki notun metni arama dizininden okundu).",
+      "url": "https://bldgadmin.miamidade.gov/MDFR/CommentRpt.asp?Permit=2013042286"
+    },
+    {
+      "metin": "Miami-Dade Fire Rescue, Fire Alarm Pre-Submittal Checklist, madde 45, 47 ve 52.",
+      "url": "https://miamidade.gov/fire/library/fire-alarm-checklist.pdf"
+    },
+    {
+      "metin": "NFPA Journal, Temmuz–Ağustos 2018, s. 40: raflı tesislerde ışıklı uyarı cihazlarının yerleşimi (özet metin okundu)."
+    },
+    {
+      "metin": "City of Corinth, yangın alarmı rehberi: dosya odası ve dolap ayrımı (özet metin okundu)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 67, 74, 76, 81, 84."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 77, 82, 133. Yürürlük: 01.01.2028."
+    }
+  ],
+  "not": "Vaka, resmî kayıtlardan eğitim amacıyla hazırlandı. Kişi ve kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara erişim: 25.12.2026."
+}

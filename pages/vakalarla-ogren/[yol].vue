@@ -81,6 +81,7 @@ useSayfaSeo({
         <li>Hazırlayan: Oğuzhan YAVUZ</li>
         <li v-for="e in etiketler" :key="e" class="etiket">{{ e }}</li>
       </ul>
+      <a :href="`/pdf/vaka/${vaka.yol}.pdf`" class="pdf-indir" download><Ikon ad="pdf" /> PDF indir</a>
     </div>
   </section>
 
@@ -161,6 +162,10 @@ article :deep(.makale + .makale){margin-top:24px}
 .icindekiler{display:grid;gap:2px;max-height:calc(100vh - 380px);min-height:180px;overflow-y:auto;border-left:3px solid var(--line);padding-left:16px}
 .icindekiler a{text-decoration:none;color:var(--muted);font-size:14.5px;line-height:1.4;padding:6px 0}
 .icindekiler a:hover{color:var(--text)}
+.pdf-indir{display:inline-flex;align-items:center;gap:8px;margin-top:22px;min-height:44px;padding:0 16px;border:1px solid var(--amber);border-radius:var(--r);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.pdf-indir .ikon{font-size:20px;color:var(--amber)}
+.pdf-indir:hover{background:var(--amber);color:#111}
+.pdf-indir:hover .ikon{color:#111}
 .tum{display:flex;align-items:center;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;font-weight:600;font-size:15px}
 .tum .ikon{font-size:20px;color:var(--amber-2)}
 .tum:hover{border-color:var(--amber)}

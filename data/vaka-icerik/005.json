@@ -1,0 +1,1600 @@
+{
+  "bloklar": [
+    {
+      "tip": "h2",
+      "id": "plastik-atolyesi-mi-patlayici-madde-imalathanesi-mi",
+      "metin": "Plastik atölyesi mi, patlayıcı madde imalathanesi mi?"
+    },
+    {
+      "tip": "giris",
+      "metin": "İşletme resmî kayıtlarda plastik ve çeşitli eşya üretimi yapan bir işyeri olarak bildirilmişti."
+    },
+    {
+      "tip": "p",
+      "metin": "Gerçekte izinsiz piroteknik ürün üretimi yürütülüyordu."
+    },
+    {
+      "tip": "p",
+      "metin": "Bina yapı kullanma izin belgesi olmadan yıllardır kullanılıyordu."
+    },
+    {
+      "tip": "p",
+      "metin": "31 Ocak 2008'deki patlama binayı ve çevresini etkiledi."
+    },
+    {
+      "tip": "p",
+      "metin": "21 kişi hayatını kaybetti; 115 kişi yaralandı."
+    },
+    {
+      "tip": "h2",
+      "id": "davutpasada-ne-yasandi",
+      "metin": "Davutpaşa’da ne yaşandı?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Olay tarihi",
+          "metin": "31 Ocak 2008."
+        },
+        {
+          "baslik": "Olay yeri",
+          "metin": "İstanbul, Zeytinburnu, Maltepe Mahallesi, Davutpaşa Emek İş Hanı."
+        },
+        {
+          "baslik": "Yapı türü",
+          "metin": "farklı ticari ve imalat faaliyetlerinin yürütüldüğü çok katlı iş hanı."
+        },
+        {
+          "baslik": "Olay türü",
+          "metin": "izinsiz piroteknik ürün imalatı yapılan işyerinde patlama ve yangın."
+        },
+        {
+          "baslik": "AYM kararındaki sonuç",
+          "metin": "21 can kaybı ve 115 yaralı."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "MMO açıklamasında yaralı sayısı 116 olarak geçmektedir; bu yayında AYM kararındaki değer (115) esas alınmıştır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, K2, K3."
+    },
+    {
+      "tip": "h2",
+      "id": "binanin-yapimi-ve-kullanima-baslanmasi",
+      "metin": "Binanın yapımı ve kullanıma başlanması"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "1988",
+          "metin": "binanın inşaatına başlandı."
+        },
+        {
+          "baslik": "23 Mart 1990",
+          "metin": "Zeytinburnu Belediyesi yapı ruhsatı düzenledi."
+        },
+        {
+          "baslik": "1992",
+          "metin": "inşaat tamamlandı ve yapı kullanılmaya başlandı."
+        },
+        {
+          "baslik": "1992-2008",
+          "metin": "yapı, yapı kullanma izin belgesi olmadan ticari amaçlarla kullanıldı."
+        },
+        {
+          "baslik": "31 Ocak 2008",
+          "metin": "binada patlama meydana geldi."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "AYM kararında bina bodrum ve çekme kat dahil altı katlı olarak tanımlanmaktadır; bazı haberlerde ise beş katlı ifadesi kullanılmıştır. Bu yayında AYM tanımı esas alınmıştır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 10, 17 ve 96."
+    },
+    {
+      "tip": "h2",
+      "id": "yapi-ruhsati-vardi-iskan-yoktu",
+      "metin": "Yapı ruhsatı vardı, iskan yoktu"
+    },
+    {
+      "tip": "p",
+      "metin": "Emek İş Hanı için 1990 yılında yapı ruhsatı düzenlenmişti."
+    },
+    {
+      "tip": "p",
+      "metin": "Soruşturma kapsamında binanın yapı kullanma izin belgesi ve itfaiye onay belgesinin bulunmadığı belirtilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Yapı yaklaşık 16 yıl ticari amaçlarla kullanılmıştır."
+    },
+    {
+      "tip": "p",
+      "metin": "Uzun süredir kullanım, güvenli veya mevzuata uygun kullanımın kanıtı değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 10, 16 ve 96."
+    },
+    {
+      "tip": "h2",
+      "id": "ayni-bina-icinde-farkli-tehlikeler",
+      "metin": "Aynı bina içinde farklı tehlikeler"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Emek İş Hanı'nda birbirinden farklı işyerleri faaliyet gösteriyordu.",
+        "Çalışan ifadelerinde plastik ürünlerin yanı sıra eğlence amaçlı piroteknik ürünlerin üretildiği anlatılmıştır.",
+        "Tanık ifadeleri kesin fiziksel bulgu gibi sunulmamalıdır.",
+        "Bir işletmedeki tehlike ortak yapı ve dolaşım alanları üzerinden diğer işletmeleri ve çevreyi etkileyebilir."
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/005-1.webp",
+      "aciklama": "Çok katlı bir binanın düşey kesiti: ofis, plastik ürün üretimi, depo, perakende dükkan, piroteknik ürün üretimi, diğer işyeri ve bunları birbirine bağlayan ortak dolaşım alanı.",
+      "genislik": 1400,
+      "yukseklik": 914
+    },
+    {
+      "tip": "h2",
+      "id": "isyeri-kayitlarinda-ne-yaziyordu",
+      "metin": "İşyeri kayıtlarında ne yazıyordu?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bildirilen faaliyet",
+        "Gerçekte yürütülen faaliyet"
+      ],
+      "satirlar": [
+        [
+          "plastik ve çeşitli eşya imalatı.",
+          "plastik üretiminin yanında izinsiz piroteknik ürün imalatı."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Çalışma ve Sosyal Güvenlik Bakanlığı İstanbul Bölge Müdürlüğünün 26 Mayıs 2008 tarihli yazısı, bildirilen faaliyet ile fiilî faaliyet arasındaki farkı ortaya koymuştur."
+    },
+    {
+      "tip": "p",
+      "metin": "Gerçek faaliyetin belirlenmesi yangın güvenliği değerlendirmesinin başlangıç koşuludur."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 18."
+    },
+    {
+      "tip": "h2",
+      "id": "ruhsatsizlik-daha-once-tespit-edilmisti",
+      "metin": "Ruhsatsızlık daha önce tespit edilmişti"
+    },
+    {
+      "tip": "p",
+      "metin": "2007 yılı içinde işletmenin ruhsatsız çalıştığı tespit edildi. İşletmeye ruhsat alması için süre verilmesi dışında gerekli faaliyetten men işlemlerinin gerçekleştirilmediği anlaşılmaktadır."
+    },
+    {
+      "tip": "p",
+      "metin": "Çalışan ifadelerinde daha önce küçük çaplı yangın olayları anlatılmıştır; bu olayların kapsamı ve teknik nedenleri ayrıca doğrulanmış değildir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vurgu",
+      "metin": "Tehlikenin belirlenmesi ile giderilmesi farklı işlemlerdir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 15, 16, 97 ve 98."
+    },
+    {
+      "tip": "h2",
+      "id": "ruhsat-basvurusu-yapilmasi-guvenligi-saglar-mi",
+      "metin": "Ruhsat başvurusu yapılması güvenliği sağlar mı?"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "15 Ocak 2008",
+          "metin": "denetimde ruhsatsız faaliyet tespit edildi."
+        },
+        {
+          "baslik": "25 Ocak 2008",
+          "metin": "plastik atölyesi için işyeri ruhsatı başvurusu yapıldı."
+        },
+        {
+          "baslik": "31 Ocak 2008",
+          "metin": "patlama meydana geldi."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Olay tarihinde işletmenin ruhsatı bulunmuyordu."
+    },
+    {
+      "tip": "p",
+      "metin": "Plastik atölyesi için yapılan başvuru, gerçek üretim faaliyeti için gerekli izinlerin bulunduğunu göstermez."
+    },
+    {
+      "tip": "p",
+      "metin": "Başvuru, ruhsatlandırma ve faaliyetin mevzuata uygunluğu ayrı aşamalardır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 16."
+    },
+    {
+      "tip": "h2",
+      "id": "patlamanin-meydana-gelmesi",
+      "metin": "Patlamanın meydana gelmesi"
+    },
+    {
+      "tip": "p",
+      "metin": "31 Ocak 2008'de Emek İş Hanı'ndaki izinsiz üretim faaliyetinin yürütüldüğü bölümde patlama meydana geldi."
+    },
+    {
+      "tip": "p",
+      "metin": "Patlama sonrasında yangın oluştu."
+    },
+    {
+      "tip": "p",
+      "metin": "İBB İtfaiye Daire Başkanlığının 13 Şubat 2008 tarihli raporu olayı piroteknik ürünlerin kontrolsüz ısıl etkilere maruz kalması ve ardından meydana gelen patlamalarla ilişkilendirmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Olay sıradan bir işyeri yangını olarak ele alınamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "tehlike-bir-isyeriyle-sinirli-kalmadi",
+      "metin": "Tehlike bir işyeriyle sınırlı kalmadı"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Geniş etki alanı",
+          "metin": "Patlama Emek İş Hanı'nın tamamını ve çevredeki yapıları ciddi biçimde etkiledi."
+        },
+        {
+          "baslik": "Olay sonrası",
+          "metin": "Olay sonrası incelemelerde binanın bazı bölümlerinin çöktüğü ve çevrede ağır maddi hasar oluştuğu belirtildi."
+        },
+        {
+          "baslik": "İki farklı etki",
+          "metin": "Yangın ısıl etkiler ve yanma ürünleri oluşturabilir; patlama bunlara ek olarak basınç ve mekanik etkiler meydana getirebilir."
+        },
+        {
+          "baslik": "Daha geniş sonuçlar",
+          "metin": "Davutpaşa'da tehlike diğer çalışanları, çevredeki insanları ve yapıları da etkiledi."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, K2."
+    },
+    {
+      "tip": "h2",
+      "id": "21-kisi-hayatini-kaybetti",
+      "metin": "21 kişi hayatını kaybetti"
+    },
+    {
+      "tip": "p",
+      "metin": "AYM kararındaki verilere göre olayda 21 kişi hayatını kaybetti ve 115 kişi yaralandı."
+    },
+    {
+      "tip": "p",
+      "metin": "İtfaiye ekipleri yangına müdahale etti; arama, kurtarma ve söndürme çalışmaları yürütüldü."
+    },
+    {
+      "tip": "p",
+      "metin": "Kararda aktarılan adli tıp incelemeleri can kayıplarını patlamanın oluşturduğu ağır fiziksel travmalarla ilişkilendirmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği tedbirleri patlamanın bütün mekanik ve yapısal etkilerini karşılamak için yeterli olmayabilir."
+    },
+    {
+      "tip": "h2",
+      "id": "olay-sonrasinda-hangi-incelemeler-yapildi",
+      "metin": "Olay sonrasında hangi incelemeler yapıldı?"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "12 Şubat 2008",
+          "metin": "Kriminal laboratuvar raporu; olay yerinden alınan maddelerin tanımlanması."
+        },
+        {
+          "baslik": "13 Şubat 2008",
+          "metin": "İBB İtfaiye raporu; olayın meydana gelmesine ilişkin değerlendirme."
+        },
+        {
+          "baslik": "19 Şubat 2008",
+          "metin": "Emniyet incelemesi; patlamanın niteliği."
+        },
+        {
+          "baslik": "17 Mart 2008",
+          "metin": "İstanbul Teknik Üniversitesi; numunelerin kimyasal tehlike özellikleri."
+        },
+        {
+          "baslik": "31 Mart 2008",
+          "metin": "Bilirkişi heyeti; yapı, faaliyet izinleri ve teknik koşullar."
+        },
+        {
+          "baslik": "26 Mayıs 2008",
+          "metin": "Çalışma Bakanlığı yazısı; bildirilen ve gerçek faaliyet."
+        },
+        {
+          "baslik": "15 Ocak 2014",
+          "metin": "Bilirkişi incelemesi; teknik ve idari değerlendirmeler."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "vurgu": "Her inceleme farklı uzmanlık alanına aittir.",
+      "metin": "Kimyasal analiz yapı güvenliğini, yapı incelemesi faaliyet izinlerini tek başına doğrulamaz."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1."
+    },
+    {
+      "tip": "h2",
+      "id": "isyerindeki-maddeler-hangi-tehlikeleri-tasiyordu",
+      "metin": "İşyerindeki maddeler hangi tehlikeleri taşıyordu?"
+    },
+    {
+      "tip": "p",
+      "metin": "Olay yerinden alınan numuneler kriminal laboratuvar incelemesine konu olmuştur."
+    },
+    {
+      "tip": "p",
+      "metin": "İTÜ Kimya-Metalurji Fakültesinin 17 Mart 2008 tarihli raporunda incelenen maddelerin oksitleyici, toksik ve patlayıcı özellikleri değerlendirilmiştir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Patlayıcılık",
+          "metin": "hızlı enerji açığa çıkışı ve ciddi fiziksel etkilerle ilişkili özellik."
+        },
+        {
+          "baslik": "Oksitleyicilik",
+          "metin": "başka maddelerin yanmasını destekleyebilen özellik."
+        },
+        {
+          "baslik": "Toksisite",
+          "metin": "insan sağlığı üzerinde zararlı etkiler oluşturabilen özellik."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kimyasal güvenlik, ticari ad veya görünüşe göre belirlenemez."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 11–14."
+    },
+    {
+      "tip": "h2",
+      "id": "onayli-projeler-neredeydi",
+      "metin": "Onaylı projeler neredeydi?"
+    },
+    {
+      "tip": "p",
+      "metin": "31 Mart 2008 tarihli bilirkişi raporunda belediyenin incelemeye sunduğu dosyada mimari ve statik projelerin bulunmadığı belirtilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu tespit, hiçbir projenin hiçbir zaman hazırlanmadığını kanıtlamaz; incelemeye sunulan teknik dosyanın eksik olduğunu gösterir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Mimari proje",
+          "metin": "kullanım, kat düzeni ve fiziksel sınırlar."
+        },
+        {
+          "baslik": "Statik proje",
+          "metin": "taşıyıcı sistem tasarımına ilişkin teknik bilgiler."
+        },
+        {
+          "baslik": "Yangın güvenliği projeleri",
+          "metin": "koruma sistemleri ve yangın güvenliği düzeni."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Eksik belgeler, mevcut durumun onaylı tasarımla karşılaştırılmasını güçleştirir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 17."
+    },
+    {
+      "tip": "h2",
+      "id": "patlama-tehlikesi-yapisal-guvenlikle-birlikte-degerlendirilmelidir",
+      "metin": "Patlama tehlikesi yapısal güvenlikle birlikte değerlendirilmelidir"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilirkişi raporunda yapım kalitesine ilişkin olumsuz değerlendirmeler yer almıştır."
+    },
+    {
+      "tip": "p",
+      "metin": "Yetersiz yapı kalitesinin patlamanın oluşturduğu etkileri artırdığı belirtilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "AYM kararında ruhsata aykırı oluşturulan çatı katına ilişkin tespitler aktarılmaktadır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İnşaatın ruhsat ve onaylı projelere uygun tamamlanması.",
+        "Gerçek faaliyetin özel etkilerine karşı yapının teknik yeterliliği."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Normal ticari kullanım için tasarlanmış yapı, özel patlama tehlikeli üretime otomatik olarak uygun değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 17 ve 96."
+    },
+    {
+      "tip": "h2",
+      "id": "teknik-tespit-ile-hukuki-sorumluluk-ayni-sey-degildir",
+      "metin": "Teknik tespit ile hukuki sorumluluk aynı şey değildir"
+    },
+    {
+      "tip": "p",
+      "metin": "2008 ve 2014 bilirkişi raporları olayın teknik ve idari boyutlarını değerlendirmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Raporlarda işyeri sahibi, yapı sahipleri, belediye birimleri ve diğer kurumlar farklı kapsamlarla incelenmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bazı konularda bilirkişi heyetlerinin değerlendirmeleri farklılık göstermektedir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Teknik inceleme",
+          "metin": "yapının, sistemin veya faaliyetin gerçek durumunun belirlenmesi."
+        },
+        {
+          "baslik": "Nedensellik",
+          "metin": "bir koşulun olay ve sonuçlarla ilişkisinin incelenmesi."
+        },
+        {
+          "baslik": "Hukuki sorumluluk",
+          "metin": "mevzuat, görevler, deliller ve yargısal değerlendirme üzerinden belirlenir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "YGU'nun teknik kontrol görevi adli kusur oranı belirlemek değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1."
+    },
+    {
+      "tip": "h2",
+      "id": "bir-isyerinin-adi-gercek-tehlikesini-gosterir-mi",
+      "metin": "Bir işyerinin adı gerçek tehlikesini gösterir mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa’da resmî faaliyet tanımı ile fiilen yürütülen üretim aynı kapsamı taşımıyordu."
+    },
+    {
+      "tip": "p",
+      "metin": "İşletme tabelası veya ruhsat başvurusundaki faaliyet adı tek başına yangın güvenliği gerekliliklerini belirlemez."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Gerçekte üretilen veya depolanan ürünler.",
+        "Kullanılan maddelerin tehlike özellikleri.",
+        "Faaliyet niteliği ve kullanım alanının sınırları.",
+        "Gerekli faaliyet izinleri ve yapının uygunluğu."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Fiilî kullanım farklılığı yangın güvenliği tasarımının dayanaklarını etkileyebilir."
+    },
+    {
+      "tip": "h2",
+      "id": "dort-farkli-kullanim-referansi",
+      "metin": "Dört farklı kullanım referansı"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Onaylı mimari proje",
+          "metin": "yapı hangi kullanım için tasarlanmıştır?"
+        },
+        {
+          "baslik": "Yapı kullanma izin belgesi",
+          "metin": "yapının kullanımına hangi kapsamda izin verilmiştir?"
+        },
+        {
+          "baslik": "İşyeri açma ve çalışma ruhsatı",
+          "metin": "hangi işletme faaliyetine izin verilmiştir?"
+        },
+        {
+          "baslik": "Fiili saha kullanımı",
+          "metin": "yapıda bugün gerçekte ne yapılmaktadır?"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Özel faaliyet izni gerektiren işlerde ilgili özel izinler ayrıca değerlendirilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Bu belgeler birbirinin yerine geçmez; yapı ruhsatı özel üretim faaliyetine izin verildiğini göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "insaat-izni-isletme-izni-degildir",
+      "metin": "İnşaat izni işletme izni değildir"
+    },
+    {
+      "tip": "p",
+      "metin": "3194 sayılı İmar Kanunu’nun 21. maddesi yapı ruhsatına ilişkin esasları düzenler."
+    },
+    {
+      "tip": "p",
+      "metin": "Yapı ruhsatı, yapının inşa edilmesine ilişkin temel idari belgedir."
+    },
+    {
+      "tip": "p",
+      "metin": "Ruhsat, inşaatın uygun biçimde tamamlandığını, binanın kullanımına izin verildiğini, yangın güvenliği koşullarının güncel olduğunu veya her türlü ticari faaliyetin yapılabileceğini tek başına göstermez."
+    },
+    {
+      "tip": "p",
+      "metin": "Yapı ruhsatı bulunmasına rağmen kullanım izni ve işletme izinleri bakımından eksiklikler mevcuttu."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, M1."
+    },
+    {
+      "tip": "h2",
+      "id": "iskan-belgesinin-teknik-anlami",
+      "metin": "İskan belgesinin teknik anlamı"
+    },
+    {
+      "tip": "p",
+      "metin": "3194 sayılı İmar Kanunu’nun 30. maddesi yapı kullanma iznine ilişkin esasları düzenler."
+    },
+    {
+      "tip": "p",
+      "metin": "Emek İş Hanı’nın yapı kullanma izin belgesi bulunmadığı resmî incelemelerde belirlenmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bina buna rağmen uzun yıllar kullanılmıştır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Uzun süredir kullanım, kullanım iznine sahip olunduğunu göstermez.",
+        "İskan belgesi de sonradan yapılan her değişikliğin otomatik olarak uygun olduğunu göstermez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "ruhsat-basvurusu-ile-ruhsat-farklidir",
+      "metin": "Ruhsat başvurusu ile ruhsat farklıdır"
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa’da patlamadan kısa süre önce plastik atölyesi için ruhsat başvurusu yapılmıştır."
+    },
+    {
+      "tip": "p",
+      "metin": "Olay tarihinde işletme ruhsatı bulunmamaktadır."
+    },
+    {
+      "tip": "p",
+      "metin": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik’in 6. maddesi gerekli ruhsat alınmadan işyerinin açılmaması ve çalıştırılmasına ilişkin genel esasları düzenler."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Başvuru yapılmış",
+          "metin": "idari süreç başlatılmıştır."
+        },
+        {
+          "baslik": "Ruhsat düzenlenmiş",
+          "metin": "ilgili faaliyete izin verilmiştir."
+        },
+        {
+          "baslik": "Fiilî faaliyet ruhsatla uyumlu",
+          "metin": "sahadaki çalışma ruhsat kapsamıyla örtüşmektedir."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Başvuru belgesi ruhsat veya özel üretim izni değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, M2."
+    },
+    {
+      "tip": "h2",
+      "id": "her-faaliyet-normal-isyeri-ruhsatiyla-yurutulemez",
+      "metin": "Her faaliyet normal işyeri ruhsatıyla yürütülemez"
+    },
+    {
+      "tip": "p",
+      "metin": "Bazı faaliyetler, tehlike özellikleri nedeniyle genel işyeri ruhsatının dışında özel izin ve güvenlik düzenlemelerine tabidir. Patlayıcı maddelerle ilgili üretim ve işlemler özel değerlendirme gerektirir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Faaliyetin hukuki niteliği.",
+        "Yetkili makam ve özel faaliyet izinleri.",
+        "Tesis yerinin uygunluğu.",
+        "Onaylı teknik projeler ve tehlikeli madde belgeleri.",
+        "Uzmanlık ve denetim koşulları."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bir faaliyet için alınmış ruhsat başka bir tehlikeli faaliyete izin verildiği anlamına gelmez."
+    },
+    {
+      "tip": "h2",
+      "id": "faaliyetin-cevreye-etkisi-neden-degerlendirilir",
+      "metin": "Faaliyetin çevreye etkisi neden değerlendirilir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Gayrisihhi müessese sınıflandırması, ilgili faaliyetlerin ruhsatlandırılması ve çevresel etkilerin değerlendirilmesi bakımından önemlidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Sınıflandırma yalnızca işletme büyüklüğüne bağlı değildir; işin niteliği, kullanılan maddeler ve meydana gelebilecek etkiler dikkate alınır."
+    },
+    {
+      "tip": "p",
+      "metin": "Meslek odalarının açıklamaları envanter, ruhsatlandırma, yer seçimi ve denetim konularına dikkat çekmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "İşletme içi ekipman kontrolü, çevreyle ilişkili tehlikelerin değerlendirilmesinin yerini tutmaz."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K3, K5, M2."
+    },
+    {
+      "tip": "h2",
+      "id": "tehlike-sinifi-dendiginde-hangi-sinif-kastediliyor",
+      "metin": "Tehlike sınıfı dendiğinde hangi sınıf kastediliyor?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Bina kullanım sınıfı",
+          "metin": "yapının kullanımına göre teknik gereklilikler."
+        },
+        {
+          "baslik": "Bina yangın tehlike sınıfı",
+          "metin": "yangın güvenliği tasarım esasları."
+        },
+        {
+          "baslik": "İSG işyeri tehlike sınıfı",
+          "metin": "iş sağlığı ve güvenliği yükümlülükleri."
+        },
+        {
+          "baslik": "Gayrisihhi müessese sınıfı",
+          "metin": "ruhsatlandırma ve çevresel değerlendirme."
+        },
+        {
+          "baslik": "Kimyasal tehlike sınıflandırması",
+          "metin": "maddenin fiziksel, sağlık ve çevre tehlikeleri."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Her sınıflandırma kendi mevzuatı ve teknik amacı içinde değerlendirilmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "yangina-dayanim-patlamaya-dayanim-midir",
+      "metin": "Yangına dayanım patlamaya dayanım mıdır?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Yangının başlıca etkileri",
+          "metin": "ısıl etkiler, duman, yanma ürünleri, malzemelerin bozulması ve yayılma."
+        },
+        {
+          "baslik": "Patlamanın başlıca etkileri",
+          "metin": "ani basınç etkisi, yapı elemanlarında mekanik hasar, parçaların savrulması ve taşıyıcı sistemin zarar görmesi; yangın eşlik edebilir."
+        }
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/005-2.webp",
+      "aciklama": "Aynı binanın iki kesiti: solda katlarda yangın ve cepheden yükselen duman, sağda patlamayla parçalanmış döşeme ve cephe ile savrulan parçalar.",
+      "genislik": 1400,
+      "yukseklik": 647
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa’daki yapısal hasar, patlama güvenliğinin yangın güvenliğinden farklı değerlendirme gerektiğini gösterir."
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği sistemlerinin mevcut olması bütün patlama tehlikelerinin kontrol edildiğini kanıtlamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "her-patlama-bir-atex-olayi-midir",
+      "metin": "Her patlama bir ATEX olayı mıdır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Hayır. Patlayıcı ortam kavramı ile patlayıcı maddelerin kendi tehlike özellikleri farklı teknik ve mevzuatsal kapsamlar oluşturabilir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Patlayıcı ortam",
+          "metin": "Yanıcı gaz, buhar, sis veya tozların hava ile oluşturduğu ve ilgili koşullarda tutuşma tehlikesi bulunan ortam."
+        },
+        {
+          "baslik": "Patlayıcı madde güvenliği",
+          "metin": "Patlayıcı özellik taşıyan maddelerin üretimi, kullanımı, işlenmesi ve depolanmasına ilişkin özel güvenlik alanı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Not",
+      "metin": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik’in 2. maddesinin ikinci fıkrasının (c) bendi belirli faaliyetleri kapsam dışında bırakır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Davutpaşa otomatik olarak klasik ATEX vakası sayılmamalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "madde-tanimlanmadan-tehlike-dogru-degerlendirilir-mi",
+      "metin": "Madde tanımlanmadan tehlike doğru değerlendirilir mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa'daki laboratuvar incelemeleri maddelerin gerçek tehlike özelliklerini belirlemek açısından önem taşımıştır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Madde veya karışımın kimliği.",
+        "Tehlikelerin tanımlanması.",
+        "Güvenli kullanım, depolama ve yangınla mücadele bilgileri.",
+        "Fiziksel ve kimyasal özellikler.",
+        "Kararlılık, tepkime ve sağlık etkileri.",
+        "Bertaraf ve taşıma."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Güvenlik bilgi formu, özel faaliyet izni veya tesis güvenliği kanıtı değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "YGU laboratuvar analizi yapmaz ve belgesiz maddenin tehlike sınıfını görünüşünden belirlemez."
+    },
+    {
+      "tip": "h2",
+      "id": "yangin-sistemleri-uygunsa-uretim-de-guvenli-midir",
+      "metin": "Yangın sistemleri uygunsa üretim de güvenli midir?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Bina yangın güvenliği"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangın bölmeleri",
+        "Kaçış düzeni",
+        "Algılama ve uyarı",
+        "Uygun söndürme sistemleri",
+        "Duman kontrolü",
+        "İtfaiye erişimi"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Proses güvenliği"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Faaliyetin tehlikelerinin değerlendirilmesi",
+        "Güvenli çalışma koşulları",
+        "Özel koruyucu sistemler",
+        "Yetkin uzmanlık",
+        "Değişikliklerin değerlendirilmesi",
+        "İzin ve denetim süreçleri"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Bu alanlar birbirini tamamlar, fakat birbirinin yerine geçmez. Davutpaşa’da gerçek faaliyet bilinmeden yalnızca bina ekipmanlarını incelemek yeterli değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "tehlikeli-faaliyet-her-binada-yurutulebilir-mi",
+      "metin": "Tehlikeli faaliyet her binada yürütülebilir mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Üretim tesisinin güvenliği, kendi içindeki çalışma koşulları kadar bulunduğu yapı ve çevreye de bağlıdır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İmar ve kullanım koşulları.",
+        "Komşu yapılar ve aynı binadaki işletmeler.",
+        "Çevrede bulunabilecek kullanıcılar.",
+        "Özel faaliyet şartları, acil durum ve müdahale koşulları."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Davutpaşa'da patlamanın çevredeki yapıları etkilemesi, tehlikeli faaliyetlerde yer seçimi değerlendirmesinin önemini gösterir."
+    },
+    {
+      "tip": "p",
+      "metin": "Özel izin koşulları, yalnızca binaya yangın söndürücü koyarak karşılanamaz."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, K3, K5."
+    },
+    {
+      "tip": "h2",
+      "id": "bir-isletmenin-tehlikesi-diger-isletmeleri-de-etkileyebilir",
+      "metin": "Bir işletmenin tehlikesi diğer işletmeleri de etkileyebilir"
+    },
+    {
+      "tip": "p",
+      "metin": "Emek İş Hanı'nda birden fazla işletmenin bulunması, olayın farklı kullanıcıları da etkilemesine neden oldu."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol alanları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Ortak yapı elemanları.",
+        "Ortak merdiven ve dolaşım alanları.",
+        "Ortak tesisatlar.",
+        "Yangın bölmesi sınırları.",
+        "Diğer bölümlerin kullanım koşulları.",
+        "Yapının çevresel ilişkileri."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Not",
+      "metin": "BYKHY ve yeni Bina Yangın Yönetmeliği'nin 18. maddeleri, farklı kullanım sınıflarının gerekli biçimde ayrılamadığı koşullara ilişkin hükümler içerir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Bu hükümler özel izin gerektiren faaliyeti yalnızca ilave yangın önlemiyle uygun hale getirmez."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "M5, M6."
+    },
+    {
+      "tip": "h2",
+      "id": "yangin-duvari-butun-tehlikeleri-sinirlandirir-mi",
+      "metin": "Yangın duvarı bütün tehlikeleri sınırlandırır mı?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Yangına dayanım",
+          "metin": "yapı elemanının belirlenmiş yangın etkileri altında ilgili işlevlerini sürdürmesi."
+        },
+        {
+          "baslik": "Yapısal patlama güvenliği",
+          "metin": "patlamanın oluşturabileceği mekanik etkiler karşısında yapısal davranış."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yangına dayanım belgesi, patlama etkilerine karşı performansı kanıtlamaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa hasarının değerlendirilmesi yangın mühendisliği ve yapı mühendisliğinin birlikte ele alınmasını gerektirir."
+    },
+    {
+      "tip": "p",
+      "metin": "YGU taşıyıcı sistemin patlama etkileri altındaki dayanımını hesaplayan kişi değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "yanlis-faaliyeti-dogru-ekipmanla-guvenli-hale-getirebilir-miyiz",
+      "metin": "Yanlış faaliyeti doğru ekipmanla güvenli hale getirebilir miyiz?"
+    },
+    {
+      "tip": "p",
+      "metin": "Algılama, yağmurlama, yangın dolapları ve taşınabilir söndürücüler farklı güvenlik işlevlerine sahiptir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu sistemler izin verilmemiş üretim faaliyetini kendiliğinden uygun hale getirmez."
+    },
+    {
+      "tip": "p",
+      "metin": "Özel tehlikeli üretimde söndürme yöntemleri gerçek madde ve faaliyet özelliklerine göre yetkin uzmanlarca belirlenmelidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa'da aktif yangın güvenliği sistemlerinin varlığı, kapasitesi ve durumu hakkında yeterli doğrulanmış teknik belge yoktur."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu nedenle belirli bir sistem arızası ileri sürülmemektedir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Önce faaliyetin niteliğini belirle, sonra uygulanabilir sistemleri değerlendir."
+    },
+    {
+      "tip": "h2",
+      "id": "tespit-yapildi-ama-tehlike-ortadan-kalkti-mi",
+      "metin": "Tespit yapıldı ama tehlike ortadan kalktı mı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa'da işyerinin ruhsatsız çalıştığı olaydan önce belirlenmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "AYM kararında gerekli faaliyetten men işlemlerinin uygulanmadığı değerlendirilmiştir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Etkili kontrolün beş adımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Gerçek faaliyetin belirlenmesi.",
+        "Uygulanabilir gerekliliklerin tespiti.",
+        "Somut uygunsuzluğun kaydedilmesi.",
+        "Gerekli idari ve teknik tedbirlerin uygulanması.",
+        "Tedbirlerin fiilen yerine getirildiğinin doğrulanması."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Denetim raporu hazırlanması, tehlikenin giderildiği anlamına gelmez."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 96–98."
+    },
+    {
+      "tip": "h2",
+      "id": "olaydan-sonra-uzun-bir-hukuki-surec-yasandi",
+      "metin": "Olaydan sonra uzun bir hukuki süreç yaşandı"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "2008",
+          "metin": "patlama ve ceza soruşturması."
+        },
+        {
+          "baslik": "2009",
+          "metin": "iddianame."
+        },
+        {
+          "baslik": "2014",
+          "metin": "ilk derece mahkemesi kararı."
+        },
+        {
+          "baslik": "2019",
+          "metin": "Yargıtay bozması sonrasında yeniden yargılama sonucu."
+        },
+        {
+          "baslik": "15 Mart 2022",
+          "metin": "AYM, Necla Kara ve Diğerleri başvurusu hakkında yaşam hakkı ihlali kararı."
+        },
+        {
+          "baslik": "12 Aralık 2023",
+          "metin": "yeniden yargılamada karar."
+        },
+        {
+          "baslik": "Ağustos 2024",
+          "metin": "Yargıtay Cumhuriyet Başsavcılığının dört sanık yönünden zamanaşımı gerekçesiyle davanın düşürülmesini talep ettiği kamuoyuna yansıdı."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu talebin nihai sonucu 3 Aralık 2026 tarihli kaynak araştırmasında doğrulanamamıştır; talep kesinleşmiş karar değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, K6, K7."
+    },
+    {
+      "tip": "h2",
+      "id": "yasam-hakkinin-korunmasi-ve-denetim",
+      "metin": "Yaşam hakkının korunması ve denetim"
+    },
+    {
+      "tip": "p",
+      "metin": "AYM, 15 Mart 2022 tarihli Necla Kara ve Diğerleri kararında Anayasa'nın 17. maddesiyle güvence altına alınan yaşam hakkının maddi ve usul boyutlarının ihlal edildiğine karar verdi."
+    },
+    {
+      "tip": "p",
+      "metin": "Mahkeme ruhsatsız tehlikeli üretimi, binanın uzun süre kullanım izni olmadan kullanılmasını ve tehlikenin önlenmesine yönelik tedbirleri değerlendirdi."
+    },
+    {
+      "tip": "p",
+      "metin": "Olay sonrasındaki yargısal süreç etkili soruşturma yükümlülüğü bakımından incelendi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Denetimin amacı yalnızca belge üretmek değil, tehlikeyi giderecek etkili tedbirlerin uygulanmasını sağlamaktır. AYM kararı YGU'nun adli kusur oranı belirlemesi için kontrol formu değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 96–98, 110, 121 ve hüküm bölümü."
+    },
+    {
+      "tip": "h2",
+      "id": "2008-2026-ve-2028-ayrimi",
+      "metin": "2008, 2026 ve 2028 ayrımı"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Olay tarihi: 31 Ocak 2008",
+          "metin": "Değerlendirmede o tarihte yürürlükte olan hükümler, binanın ruhsat geçmişi ve gerçek faaliyet dikkate alınmalıdır; 6331 sayılı Kanun henüz yayımlanmamıştı."
+        },
+        {
+          "baslik": "Yayın tarihi: 3 Aralık 2026",
+          "metin": "Binaların Yangından Korunması Hakkında Yönetmelik yürürlüktedir."
+        },
+        {
+          "baslik": "Yeni uygulama dönemi: 1 Ocak 2028",
+          "metin": "27 Kasım 2026'da yayımlanan Bina Yangın Yönetmeliği yürürlüğe girecektir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Uyarı",
+      "metin": "Sonradan yürürlüğe giren hükümler 2008’de mevcutmuş gibi sunulamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "yuksek-tehlikeli-yerler-nasil-degerlendirilir",
+      "metin": "Yüksek tehlikeli yerler nasıl değerlendirilir?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Madde 17",
+          "metin": "Yüksek tehlikeli yerler"
+        },
+        {
+          "baslik": "Madde 18",
+          "metin": "Karışık kullanım amaçlı binalar"
+        },
+        {
+          "baslik": "Madde 19",
+          "metin": "Bina tehlike sınıflandırması"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Patlayıcı maddelerle ilgili belirli faaliyetler yüksek tehlikeli kullanım sınıfında değerlendirilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Kullanım sınıfı özel izin, yer seçimi veya geçiş hükümlerini ortadan kaldırmaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Davutpaşa bağlantısı",
+      "metin": "Gerçek faaliyetin, bildirilen plastik imalatından farklı olması uygulanabilir kriterlerin yeniden belirlenmesini gerektirir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "M5, M6."
+    },
+    {
+      "tip": "h2",
+      "id": "genel-yangin-yonetmeligi-butun-ozel-tehlikeleri-duzenler-mi",
+      "metin": "Genel yangın yönetmeliği bütün özel tehlikeleri düzenler mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "BYKHY’nin tehlikeli madde hükümleri, ilgili özel düzenlemelerle birlikte değerlendirilmelidir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Madde 101",
+      "metin": "— genel yönetmelikte düzenlenmeyen işlemlerde ilgili diğer mevzuat ve standartların dikkate alınması."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Madde 102",
+      "metin": "— tehlikeli maddelerin sınıflandırılması."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Madde 103",
+      "metin": "— depolama hacimlerinin genel özellikleri."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Madde 104",
+      "metin": "— patlayıcı maddelere ilişkin hükümler."
+    },
+    {
+      "tip": "p",
+      "metin": "87/12028 sayılı özel düzenlemenin uygulanabilir hükümleri ayrıca değerlendirilmelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Belirli bir özel satış yeri koşulu üretim tesisi için yeterli kabul edilemez."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "M3, M5"
+    },
+    {
+      "tip": "h2",
+      "id": "bina-kontrolu-ile-is-guvenligi-denetimi-ayni-gorev-degildir",
+      "metin": "Bina kontrolü ile iş güvenliği denetimi aynı görev değildir"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "İşveren",
+          "metin": "güvenli çalışma koşulları, risk değerlendirmesi ve koruyucu tedbirler."
+        },
+        {
+          "baslik": "İş güvenliği uzmanı",
+          "metin": "ilgili mevzuat kapsamında rehberlik, risk değerlendirmesine katılım ve mesleki takip."
+        },
+        {
+          "baslik": "Yangın güvenlik uzmanı",
+          "metin": "uygulanabilir kontrol kapsamında proje, saha, yangın güvenliği koşulları ve teknik kanıtlar arasındaki ilişki."
+        },
+        {
+          "baslik": "Ayrı uzmanlıklar",
+          "metin": "Kimya mühendisliği, proses güvenliği, yapı mühendisliği ve özel patlayıcı madde güvenliği."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kontrolü özel faaliyet izni veya proses güvenliği onayı değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "M3, M7"
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-kontrolunun-baslangici",
+      "metin": "YGU kontrolünün başlangıcı"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği kontrolü, önce yapının ve faaliyetin gerçek durumunu belirlemekle başlar."
+    },
+    {
+      "tip": "p",
+      "metin": "Geçerli onaylı proje, kullanım belgeleri ve faaliyet izinleri kontrolün dayanağını oluşturur."
+    },
+    {
+      "tip": "p",
+      "metin": "Sahadaki fiilî kullanım bu belgelerle uyuşmuyorsa, varsayımsal kabullerle olumlu uygunluk kararı verilmez."
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa'da plastik üretimi olarak bildirilen faaliyet ile izinsiz piroteknik üretim arasındaki fark, kontrolün başlangıç koşulunu değiştirmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "ek-6-ve-ek-7-baglaminda-ygu-uygulamasi",
+      "metin": "EK-6 ve EK-7 bağlamında YGU uygulaması"
+    },
+    {
+      "tip": "p",
+      "metin": "Geçerli proje ve fiilî kullanım kontrol edilebilir biçimde tanımlanmadan teknik kriterler uygulanmamalıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol ön şartı sağlanmıyorsa bu durum, tek bir ekipman kusuru gibi raporlanmamalıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Ön şartlar sağlandığında ilgili EK-6 kriterleri ve doğrulanabilir teknik kanıtlar üzerinden inceleme yapılır."
+    },
+    {
+      "tip": "p",
+      "metin": "EK-7 bağlamındaki raporlama, bulguyu dayanağı, kanıtı ve sonucu ile açıkça ilişkilendirir."
+    },
+    {
+      "tip": "p",
+      "metin": "EK-6 (Periyodik Kontrol Formu) ve EK-7 (Yangın Güvenlik Raporu), YGU usul ve esasları taslağının ekleridir; Bina Yangın Yönetmeliği’nin aynı numaralı ekleriyle karıştırılmamalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Dört aşamalı uygulama süreci"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Ön şart kontrolü",
+          "metin": ""
+        },
+        {
+          "baslik": "Teknik kontrol",
+          "metin": ""
+        },
+        {
+          "baslik": "Raporlama",
+          "metin": ""
+        },
+        {
+          "baslik": "Sonraki işlem",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "gercek-bulgudan-raporlamaya-i-faaliyet-uyumsuzlugu",
+      "metin": "Gerçek bulgudan raporlamaya I — Faaliyet uyumsuzluğu"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kontrol konusu:",
+      "metin": "bildirilen faaliyet ile fiilî kullanım arasındaki uyum."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Olay kaydında",
+      "metin": "plastik ve çeşitli eşya üretimi bildirildiği, piroteknik üretimin ise ayrıca yürütüldüğü aktarılmıştır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Teknik değerlendirme:",
+      "metin": "gerçek faaliyet doğrulanmadan uygulanabilir kontrol referansı kesinleştirilmez."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Sonuç:",
+      "metin": "gerekli izin ve kullanım koşulları açıklığa kavuşmadan olumlu uygunluk değerlendirmesi yapılmamalıdır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kanıt:",
+      "metin": "AYM kararında aktarılan 26 Mayıs 2008 tarihli Çalışma Bakanlığı yazısı; kaynak K1, paragraf 18."
+    },
+    {
+      "tip": "h2",
+      "id": "gercek-bulgudan-raporlamaya-ii-proje-referansi",
+      "metin": "Gerçek bulgudan raporlamaya II — Proje referansı"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kontrol konusu:",
+      "metin": "yapının geçerli teknik proje referansının doğrulanması."
+    },
+    {
+      "tip": "p",
+      "metin": "31 Mart 2008 tarihli bilirkişi raporunda, belediyenin sunduğu dosyada mimari ve statik projelerin bulunmadığı belirtilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu tespit, hiçbir projenin hiçbir zaman hazırlanmadığını tek başına kanıtlamaz; incelemeye sunulan dosyanın eksikliğini gösterir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Sonuç:",
+      "metin": "gerekli proje referansı elde edilmeden varsayımsal çizim üzerinden uygunluk kararı verilmemelidir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "YGU:",
+      "metin": "proje tasarlamaz, statik hesap yapmaz ve adli sorumluluk belirlemez."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Mimari proje",
+          "metin": "kullanım, kat düzeni ve fiziksel sınırlar."
+        },
+        {
+          "baslik": "Statik proje",
+          "metin": "taşıyıcı sistem tasarımına ilişkin teknik bilgiler."
+        },
+        {
+          "baslik": "Yangın güvenliği projesi",
+          "metin": "koruma sistemleri ve yangın güvenliği düzeni."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 17."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin",
+      "metin": "Sen YGU olsaydın?"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Soru 1:",
+      "metin": "Bina için yapı ruhsatı bulunması, yapı kullanma izin belgesinin bulunduğunu gösterir mi?"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Cevap:",
+      "metin": "Hayır, Yapı ruhsatı ile yapı kullanma iznini birbirinden ayır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Soru 2:",
+      "metin": "Plastik atölyesi ruhsat başvurusu, olay tarihinde ruhsat verildiğini veya özel üretime izin bulunduğunu kanıtlar mı?"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Cevap:",
+      "metin": "Hayır, Belge başvurusu ile verilmiş ruhsat birbirinden ayır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Soru 3:",
+      "metin": "Bir yangın bölmesinin yangına dayanım belgesi, patlama etkilerine karşı yapısal güvenliği de kanıtlar mı?"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Cevap:",
+      "metin": "Hayır, Yangına dayanım ile patlama güvenliğini birbirinden ayır."
+    },
+    {
+      "tip": "p",
+      "metin": "Gerekçeli değerlendirmede her belgeyi kendi amacıyla ele al; fiilî faaliyet ve gerekli özel izinleri ayrıca doğrula."
+    },
+    {
+      "tip": "h2",
+      "id": "denetim-uygulamasi-ve-vakadan-ders",
+      "metin": "Denetim uygulaması ve vakadan ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Davutpaşa’da ruhsatsız faaliyet olaydan önce tespit edilmişti; tespit, tehlikenin giderildiğini tek başına göstermedi."
+    },
+    {
+      "tip": "p",
+      "metin": "Etkili kontrol; gerçek faaliyetin belirlenmesini, uygunsuzluğun kaydını, uygun tedbirin uygulanmasını ve doğrulanmasını gerektirir."
+    },
+    {
+      "tip": "p",
+      "metin": "Denetim yapılması, ruhsat başvurusu alınması ve faaliyetin güvenli hale gelmesi birbirinden farklı aşamalardır."
+    },
+    {
+      "tip": "p",
+      "metin": "YGU’nun teknik kontrolü idari yaptırım, mühürleme veya özel faaliyet izni verme yetkisi değildir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Ana ders:",
+      "metin": "ekipman kontrolünden önce gerçek kullanım, yetki sınırları ve kontrol dayanağı açıklığa kavuşturulmalıdır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Tespit",
+          "metin": ""
+        },
+        {
+          "baslik": "İşlem",
+          "metin": ""
+        },
+        {
+          "baslik": "Giderim kanıtı",
+          "metin": ""
+        },
+        {
+          "baslik": "Doğrulama",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaynak:",
+      "metin": "K1, paragraf 15-16 ve 96-98."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "K1: Anayasa Mahkemesi, Necla Kara ve Diğerleri Başvurusu, başvuru no. 2018/5075, 15 Mart 2022.",
+      "url": "https://kararlarbilgibankasi.anayasa.gov.tr/BB/2018/5075"
+    },
+    {
+      "metin": "K2: Anayasa Mahkemesi, Patlama Olayı Sonrası Etkili Soruşturma Yürütülmemesi Nedeniyle Yaşam Hakkının İhlal Edilmesi."
+    },
+    {
+      "metin": "K3: TMMOB Makina Mühendisleri Odası, Davutpaşa'daki Patlamayla İlgili Basın Açıklaması, 2 Şubat 2008."
+    },
+    {
+      "metin": "K4: TMMOB İstanbul Meslek Odaları Koordinasyonu, Davutpaşa patlamasına ilişkin basın açıklaması, 6 Şubat 2008."
+    },
+    {
+      "metin": "K5: TMMOB Kimya Mühendisleri Odası, Davutpaşa'daki Patlamayla İlgili Basın Açıklaması, 2 Şubat 2008."
+    },
+    {
+      "metin": "K6: Bianet, Davutpaşa patlaması ve yargı süreci, Aralık 2023."
+    },
+    {
+      "metin": "K7: Gazete Duvar, Davutpaşa patlaması davasındaki zamanaşımı talebine ilişkin haber, Ağustos 2024."
+    },
+    {
+      "metin": "M1: 3194 sayılı İmar Kanunu."
+    },
+    {
+      "metin": "M2: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik."
+    },
+    {
+      "metin": "M3: 87/12028 sayılı Tekel Dışı Bırakılan Patlayıcı Maddelerle Av Malzemesi ve Benzerlerine İlişkin özel düzenleme."
+    },
+    {
+      "metin": "M4: Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik."
+    },
+    {
+      "metin": "M5: Binaların Yangından Korunması Hakkında Yönetmelik, 19 Aralık 2007 tarihli ve 26735 sayılı Resmî Gazete."
+    },
+    {
+      "metin": "M6: Bina Yangın Yönetmeliği, 27 Kasım 2026 tarihli ve 33443 sayılı Resmî Gazete."
+    },
+    {
+      "metin": "M7: 6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve uygulanabilir alt düzenlemeleri."
+    }
+  ],
+  "not": "Bu eğitim, tehlikenin önlenmesine ve güvenlik koşullarına odaklanır. Bilirkişi raporlarının içeriği, AYM kararında aktarılan kapsamla sınırlıdır. 2008 olay tarihi, 2026 yayın tarihi ve 2028'de yürürlüğe girecek düzenleme birbirinden ayrılmalıdır; kaynak araştırma tarihi 3 Aralık 2026'dır."
+}

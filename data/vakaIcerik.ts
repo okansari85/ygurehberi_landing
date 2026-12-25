@@ -4,8 +4,14 @@
 import type { KonuBlok } from './konular'
 import v001 from './vaka-icerik/001.json'
 import v002 from './vaka-icerik/002.json'
+import v003 from './vaka-icerik/003.json'
+import v004 from './vaka-icerik/004.json'
+import v005 from './vaka-icerik/005.json'
+import v007 from './vaka-icerik/007.json'
 import v008 from './vaka-icerik/008.json'
+import v009 from './vaka-icerik/009.json'
+import v010 from './vaka-icerik/010.json'
 
 export type VakaIcerik = { bloklar: KonuBlok[]; kaynaklar: { metin: string; url?: string }[]; not: string }
 
-export const VAKA_ICERIK = { '01': v001, '02': v002, '08': v008 } as unknown as Record<string, VakaIcerik>
+export const VAKA_ICERIK = { '01': v001, '02': v002, '03': v003, '04': v004, '05': v005, '07': v007, '08': v008, '09': v009, '10': v010 } as unknown as Record<string, VakaIcerik>

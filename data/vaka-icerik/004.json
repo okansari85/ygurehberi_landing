@@ -1,0 +1,1428 @@
+{
+  "bloklar": [
+    {
+      "tip": "h2",
+      "id": "yangin-merdiveni-varsa-kacis-gercekten-var-midir",
+      "metin": "Yangın merdiveni varsa kaçış gerçekten var mıdır?"
+    },
+    {
+      "tip": "giris",
+      "metin": "Kaçışın başarısı yalnızca çıkış elemanlarının varlığına mı, yoksa bütün sistemin işlevselliğine mi bağlıdır?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-1.webp",
+      "aciklama": "Üç katlı bir yurdun düşey kesiti: odalar, iç merdiven, dış kaçış merdiveni ve yeşil kesik çizgiyle güvenli alana uzanan kaçış güzergâhı; merdivene giriş kapısı kırmızı daireyle işaretli. Temsilî eğitim çizimidir. Gerçek binanın onaylı projesi değildir.",
+      "genislik": 1400,
+      "yukseklik": 1032
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Dış kaçış merdiveni",
+          "metin": "Bağımsız, yangın etkilerinden korunmuş kaçış merdiveni"
+        },
+        {
+          "baslik": "Merdivene giriş kapıları",
+          "metin": "Yangına dayanıklı ve kendiliğinden kapanır kapılar"
+        },
+        {
+          "baslik": "İç merdiven",
+          "metin": "Kaçış güzergâhının düşey sirkülasyonu"
+        },
+        {
+          "baslik": "Nihai çıkış",
+          "metin": "Zemin seviyesinde güvenli alana çıkış"
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Önemli not",
+      "metin": "Kırmızı kontrol işareti, kapının gerçek olayda kilitli bulunduğu anlamına gelmez. Odak noktası, kapının her an işlevsel ve serbest geçişe hazır olmasının kritik olduğudur."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vakadan çıkarılacak ders",
+      "metin": "Kaçış güvenliği, tek bir elemanın değil, tasarım, donanım ve yönetimin bütünleşik işlevselliğinin sonucudur."
+    },
+    {
+      "tip": "h2",
+      "id": "aladagda-ne-yasandi",
+      "metin": "Aladağ'da ne yaşandı?"
+    },
+    {
+      "tip": "p",
+      "metin": "29 Kasım 2016 tarihinde Adana'nın Aladağ ilçesinde faaliyet gösteren özel kız öğrenci yurdunda yangın meydana geldi."
+    },
+    {
+      "tip": "p",
+      "metin": "Olayda 11 öğrenci ile bir yurt görevlisi hayatını kaybetti."
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın sonrasında yapılan incelemelerde elektrik tesisatı, yapı içindeki yanıcı malzemeler, kaçış merdiveni ve kapıları, erken uyarı sistemleri ile tahliye koşulları ele alındı."
+    },
+    {
+      "tip": "p",
+      "metin": "Olayın incelenmesi yalnızca yangının nerede başladığıyla sınırlı değildi. Yangının nasıl geliştiği, güvenlik tedbirlerinin durumu ve binadaki insanların güvenli biçimde tahliye edilmesini etkileyebilecek koşullar da değerlendirme konusu oldu."
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik açıklama"
+    },
+    {
+      "tip": "altlar",
+      "numarali": true,
+      "liste": [
+        {
+          "baslik": "Başlangıç",
+          "metin": "Yangını başlatan mekanizma nedir?"
+        },
+        {
+          "baslik": "Gelişim",
+          "metin": "Yangının ve dumanın yayılmasını etkileyen koşullar nelerdir?"
+        },
+        {
+          "baslik": "Tahliye",
+          "metin": "Kullanıcıların güvenli tahliye imkânlarını etkileyen koşullar nelerdir?"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu sorular aynı olayın farklı teknik boyutlarıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "olayi-hangi-kayitlardan-ogreniyoruz",
+      "metin": "Olayı hangi kayıtlardan öğreniyoruz?"
+    },
+    {
+      "tip": "h3",
+      "metin": "29 Kasım 2016 — Yangın"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Aladağ'daki yurtta yangın meydana geldi.",
+        "İtfaiye raporunda ihbarın saat 19.24'te alındığı, ekiplerin saat 19.25'te olay yerine ulaştığı belirtilmiştir.",
+        "Bu saatler itfaiye kayıtlarına ilişkindir, yangının kesin başlangıç anıyla karıştırılmamalıdır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "30 Kasım–1 Aralık 2016 — İlk incelemeler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Olay yeri tespitleri ve ilk bilirkişi değerlendirmeleri kamuoyuna yansıdı.",
+        "Elektrik tesisatı, kapıların fiziksel durumu ve yapı malzemeleri hakkında ilk bulgular açıklandı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Ocak 2017 — Ayrıntılı bilirkişi değerlendirmeleri"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Elektriksel başlangıç, malzemelerin yangının gelişimine etkisi, kaçış koşulları ve başka güvenlik eksiklikleri daha kapsamlı olarak incelendi."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "2017–2018 — TBMM araştırması"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "TBMM Aladağ Yurt Yangını Araştırma Komisyonu çalışmaları kapsamında olay, yurtların güvenliği ve denetim süreçleri ele alındı."
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Dönem",
+        "Kaynak türü",
+        "Kapsam"
+      ],
+      "satirlar": [
+        [
+          "29 Kasım 2016",
+          "İtfaiye kayıtları",
+          "Olay anına yakın operasyonel kayıtlar içerir. İhbar zamanı, ekiplerin hareket ve varış saatleri gibi bilgileri kapsar."
+        ],
+        [
+          "30 Kasım–1 Aralık 2016",
+          "İlk inceleme raporları",
+          "Olay yerinde yapılan tespitleri ve ön değerlendirmeleri içerir. İlk bulgular ve gözlemler temel alınır."
+        ],
+        [
+          "Ocak 2017",
+          "Bilirkişi raporları",
+          "Laboratuvar, hesaplama ve detaylı analizlerle desteklenen teknik değerlendirmeleri içerir. Daha derinlemesine bulgular sunar."
+        ],
+        [
+          "2017–2018",
+          "TBMM Komisyonu raporu",
+          "Geniş kapsamlı inceleme ve değerlendirmeleri, tanık ifadeleri ve kurum görüşlerini içerir. Sistematik tespit ve öneriler sunar."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "İlk olay yeri incelemesiyle daha sonra hazırlanan teknik raporlar aynı kapsamda değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bir raporun hangi tarihte, hangi inceleme amacıyla ve hangi verilerle hazırlandığını bilmeden sonucunu kesinleştirmemeliyiz."
+    },
+    {
+      "tip": "h2",
+      "id": "bir-bulguyu-nasil-okumaliyiz",
+      "metin": "Bir bulguyu nasıl okumalıyız?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Doğrulanmış fiziksel bulgu",
+          "metin": "Olay yeri inceleme kayıtlarında yangın merdivenine açılan kapıların kilit dili ve donanımları değerlendirilmiştir. Bazı kapıların kilit dili dışarıda bulunmadığından kilitli konum göstermediği kaydedilmiştir."
+        },
+        {
+          "baslik": "Bilirkişi değerlendirmesi",
+          "metin": "Kapıların açılabilirliği, kapı kolunun eksikliği ve bunların kaçış üzerindeki olası etkisi değerlendirme konusu olmuştur."
+        },
+        {
+          "baslik": "YGU eğitim çıkarımı",
+          "metin": "Bir kapının kilitli olup olmadığı, kullanıcı tarafından açılabilirliği ve gerekli yangın güvenliği özellikleri ayrı ayrı doğrulanmalıdır."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı kolunun olay sonrasında bulunmaması, her durumda kapının olaydan önce de aynı durumda olduğunu kendi başına kanıtlamaz. Yangın, müdahale veya başka etkiler nedeniyle olay sonrası fiziksel durum değişmiş olabilir. Bu olasılık somut kanıtlarla değerlendirilmelidir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Fiziksel bulgu",
+        "Nedensellik iddiası"
+      ],
+      "satirlar": [
+        [
+          "Kapının kilit dili dışarıda değil. Kilitli konum göstermiyor.",
+          "Kapının kilitli olması kaçışı engelledi. (Bu ayrıca kanıtlanmalıdır.)"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bir teknik bulgunun kesinlik düzeyini bilmeden kesin sonuç üretme."
+    },
+    {
+      "tip": "h2",
+      "id": "kapi-incelemelerinin-bulgulari",
+      "metin": "Kapı incelemelerinin bulguları"
+    },
+    {
+      "tip": "p",
+      "metin": "Kamuya yansıyan tutanaklarda kapılardan birinde kapı kollarının bulunmadığı, diğer kapıda ise kapı kolu ve kilit mekanizmasının sağlam ve çalışır durumda olduğunun kaydedildiği görülmektedir."
+    },
+    {
+      "tip": "p",
+      "metin": "Kapıların kilit dili durumuna ilişkin incelemeler de yapılmıştır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-2.webp",
+      "aciklama": "Yangın merdivenine çıkış kapıları: Kapı 1’de kapı kolu mevcut değil; Kapı 2’de kapı kolu ve kilit mekanizması mevcut ve çalışır durumda. Bu çizimler olayın birebir fotoğrafı değil, raporlarda belirtilen farklı donanım durumlarını açıklayan temsilî teknik çizimlerdir.",
+      "genislik": 1400,
+      "yukseklik": 733
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Soru 1 — Donanımın fiziksel durumu",
+          "metin": "Kapı kolu veya açma mekanizması mevcut mu?"
+        },
+        {
+          "baslik": "Soru 2 — Kilitlenme durumu",
+          "metin": "Kilit mekanizması kapıyı kilitli konumda tutuyor mu?"
+        },
+        {
+          "baslik": "Soru 3 — Kullanılabilirlik",
+          "metin": "Kapı kullanıcı tarafından gerekli koşullarda açılabiliyor mu?"
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "uygunsuzluk-ile-nedensellik-ayni-sey-degildir",
+      "metin": "Uygunsuzluk ile nedensellik aynı şey değildir"
+    },
+    {
+      "tip": "p",
+      "metin": "İlk bilirkişi değerlendirmelerinde kapı kolu eksikliği ile kaçışın gerçekleşmemesi arasında ilişki kurulmuştur."
+    },
+    {
+      "tip": "p",
+      "metin": "Sonraki bilirkişi değerlendirmelerinin kamuya yansıyan anlatımlarında ise kapıya yönelim, zorlama izleri ve ölüm olayının doğrudan kapıyla ilişkilendirilmesi konusunda farklı teknik sonuçlar bulunduğu görülmektedir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bir kapının yangın güvenliği bakımından uygunsuz olması, ayrı bir teknik bulgudur. Bu uygunsuzluğun belirli bir ölüm veya yaralanma sonucuna doğrudan yol açıp açmadığı ise olayın zamanı, kullanıcıların konumu, duman koşulları, tanık anlatımları ve diğer delillerle değerlendirilen farklı bir nedensellik problemidir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Teknik uygunluk sorusu",
+        "Olay sonucuyla nedensellik sorusu"
+      ],
+      "satirlar": [
+        [
+          "Kapı gerekli özellikleri karşılıyor muydu?",
+          "Kapının durumu, olayda meydana gelen belirli sonucu hangi ölçüde etkiledi?"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "YGU’nun mevcut yapıda yapacağı kontrol, bir geçmiş olayın adli kusur dağılımını yeniden belirlemek değildir. YGU, bugünkü fiziksel koşulları ve geçerli teknik gereklilikleri değerlendirir."
+    },
+    {
+      "tip": "p",
+      "metin": "Her uygunsuzluk önemlidir; ancak her uygunsuzluğun olay sonucundaki etkisi aynı kanıtla belirlenmez."
+    },
+    {
+      "tip": "h2",
+      "id": "elektriksel-ark-nasil-yangin-baslatir",
+      "metin": "Elektriksel ark nasıl yangın başlatır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aladağ yangınına ilişkin ilk incelemelerde elektrik panosu ve dağıtım tesisatı yangının başlangıcı bakımından önemli inceleme alanları olarak değerlendirilmiştir. Daha sonraki bilirkişi raporlarında kablo numuneleri, kısa devre ve ark oluşumuna ilişkin farklı ve ayrıntılı değerlendirmeler yer almıştır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik mekanizma"
+    },
+    {
+      "tip": "p",
+      "metin": "Elektriksel bağlantılarda temas kusuru, izolasyon bozulması veya başka elektriksel arızalar sonucunda ısınma ve ark oluşabilir. Elektrik arkı yüksek sıcaklık meydana getirebilir. Arkın veya aşırı ısınmış elemanların yakınında uygun tutuşma koşullarına sahip yanıcı malzemeler bulunuyorsa yangın başlayabilir. Ancak her elektrik arkı yangın başlatmaz ve bir yangın sonrasında görülen her ark izi başlangıç nedenini göstermez."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-3.webp",
+      "aciklama": "Elektrik panosu çizimi: kablo bağlantısı, ark oluşabilecek bölge ve yakın yanıcı malzeme işaretli. Gerçek Aladağ elektrik tesisatı projesi elde bulunmadığından bu çizim kavramsaldır.",
+      "genislik": 1400,
+      "yukseklik": 721
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Enerji beslemesi",
+          "metin": "Elektrik enerjisi sisteme bu noktadan gelir."
+        },
+        {
+          "baslik": "Kablo bağlantısı",
+          "metin": "Bağlantı noktalarında temas kusuru, gevşeme veya hasar oluşabilir."
+        },
+        {
+          "baslik": "Ark oluşabilecek bölge",
+          "metin": "Temas kusuru veya kısa devre nedeniyle ark oluşabilir. Elektrik arkı yüksek sıcaklık üretir."
+        },
+        {
+          "baslik": "Yakın yanıcı malzeme",
+          "metin": "Kablo izolasyonu, toz, ahşap kaplama veya diğer yanıcı malzemeler arkın etkisiyle tutuşabilir."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kısa devre koruması ile kaçak akım koruması aynı işlev değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçak akım korumasının bulunmaması tek başına kanıtlanmış yangın nedeni, bulunması da kesin önleyici sayılamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Gerçek olay",
+      "metin": "Aladağ yangınına ilişkin incelemelerde elektrik panosu ve dağıtım tesisatı, yangının başlangıcı bakımından önemli inceleme alanları olarak değerlendirilmiştir. Farklı raporlarda kablo numuneleri, kısa devre ve ark oluşumuna ilişkin çeşitli değerlendirmeler yer almıştır."
+    },
+    {
+      "tip": "not",
+      "etiket": "YGU eğitim çıkarımı",
+      "metin": "Elektrik panolarında periyodik kontrol, bağlantı noktalarının sıkılığı, kablo izolasyonunun durumu ve pano çevresinin yanıcı malzemelerden arındırılması yangın riskini azaltır. İncelemelerde çoklu bulgu ve senaryolar birlikte değerlendirilmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "yanici-ic-kaplamalarin-etkisi",
+      "metin": "Yanıcı iç kaplamaların etkisi"
+    },
+    {
+      "tip": "p",
+      "metin": "Aladağ olayına ilişkin bilirkişi raporlarında halı döşemeler, ahşap kaplamalar ve diğer iç malzemelerin yangının gelişimine etkisi değerlendirilmiştir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik açıklama"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir malzemenin yangındaki davranışı yalnızca \"yanıcı\" veya \"yanmaz\" olarak adlandırılmasıyla tam açıklanamaz."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tutuşma davranışı",
+        "Isı açığa çıkarma özellikleri",
+        "Duman oluşturma davranışı",
+        "Yüzeyde alev yayılımı",
+        "Kullanıldığı konum",
+        "Başka malzemelerle birlikte oluşturduğu sistem"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Özellikle merdiven ve koridor çevresindeki iç kaplamalar, yangının büyümesi ve kaçış alanlarının etkilenmesi bakımından önem taşır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Karşılaştırma",
+        "Uygun belgelenmiş kaplama sistemi",
+        "Yanıcı kaplamalar"
+      ],
+      "satirlar": [
+        [
+          "Genel özellik",
+          "Yangına tepki özellikleri uygun",
+          "Yangın gelişimine katkı sağlayabilir"
+        ],
+        [
+          "Tavan",
+          "Tavan kaplaması A2-s1,d0 sınıfı",
+          "Ahşap tavan veya kaplama"
+        ],
+        [
+          "Duvar",
+          "Duvar kaplaması B-s1,d0 sınıfı",
+          "Ahşap duvar kaplaması"
+        ],
+        [
+          "Zemin",
+          "Zemin kaplaması Bfl-s1 sınıfı",
+          "Halı zemin kaplaması"
+        ],
+        [
+          "Yangın davranışı",
+          "Alev yayılımı sınırlıdır, duman ve ısı üretimi düşüktür. Kaçış yollarının kullanılabilirliği daha uzun süre korunur. Yangının gelişimi daha yavaş seyreder.",
+          "Alev yüzeyde daha hızlı yayılabilir. Isı açığa çıkarma ve duman üretimi artar. Kaçış yolları daha kısa sürede etkilenir."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Temsilî eğitim şemasıdır; gerçek Aladağ iç kaplama düzeninin birebir rekonstrüksiyonu değildir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Ana ders",
+      "metin": "Malzemenin yeri ve yangın davranışı, en az adı kadar önemlidir."
+    },
+    {
+      "tip": "h2",
+      "id": "duman-neden-kritiktir",
+      "metin": "Duman neden kritiktir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın sırasında ortaya çıkan duman, yalnızca görüşü azaltan siyah bir bulut değildir. Dumanın içinde sıcak gazlar, partiküller ve yanma ürünleri bulunur. Bunların etkisi yangının gelişimine, kullanılan malzemelere, havalandırma koşullarına ve kişinin maruziyetine bağlıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik mekanizma"
+    },
+    {
+      "tip": "p",
+      "metin": "Sıcak gazların yükselme eğilimi ve basınç farkları, dumanın merdiven boşluğu ve diğer düşey bağlantılar boyunca hareketini etkileyebilir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-4.webp",
+      "aciklama": "Üç katlı bir yurt kesitinde merdiven boşluğunun altında başlayan yangının dumanı üst katlara doğru yükseliyor; kırmızı oklar hareket yönünü gösteriyor. Bu çizim gerçek olayın hesaplanmış duman simülasyonu veya kesin duman sınırı değildir.",
+      "genislik": 1400,
+      "yukseklik": 1506
+    },
+    {
+      "tip": "h3",
+      "metin": "Dumanın etkileri"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Görüşün azalması",
+        "Yön bulmanın zorlaşması",
+        "Isı ve solunum tehlikesinin artması",
+        "Tahliye imkânlarının sınırlanması"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Gerçek olay bağlantısı",
+      "metin": "Aladağ yangınına ilişkin incelemelerde merdiven boşluğu ve yanıcı iç kaplamaların duman yayılımına etkisi değerlendirilmiştir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Ana mesaj",
+      "metin": "Kaçış yolunun fiziksel olarak açık olması, duman etkisi altında güvenle kullanılabildiğini kanıtlamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "yatili-yapilarda-tahliye-neden-farklidir",
+      "metin": "Yatılı yapılarda tahliye neden farklıdır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Öğrenci yurtlarında kullanıcıların yaşı, binayı tanıma düzeyi, görevli personelin varlığı, barınma saatleri ve tahliye organizasyonu önemli etkenlerdir. Yangın akşam saatlerinde de meydana gelebilir. Yatılı kullanım ise gece ve uyku koşullarını da kapsayan bir güvenlik planlamasını gerektirir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangının algılanması",
+          "metin": "Yangın yeterince erken belirleniyor mu?"
+        },
+        {
+          "baslik": "Kullanıcının uyarılması",
+          "metin": "Binadaki kişiler tehlikeden haberdar olabiliyor mu?"
+        },
+        {
+          "baslik": "Harekete geçme",
+          "metin": "Kullanıcılar ne yapmaları gerektiğini biliyor mu?"
+        },
+        {
+          "baslik": "Güzergâha ulaşma",
+          "metin": "Koridor ve kaçış bağlantıları kullanılabilir mi?"
+        },
+        {
+          "baslik": "Güvenli alana çıkış",
+          "metin": "Tahliye güzergâhı güvenli noktaya kadar devam ediyor mu?"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Tahliye süresini yalnızca koridorun uzunluğu belirlemez. Tehlikenin fark edilmesi, karar verme, hareketin başlaması ve güzergâh koşulları da etkilidir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Algılama – uyarı – harekete geçme – kaçış akışı"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Algılama",
+        "Uyarı",
+        "Harekete geçme",
+        "Kaçış / güzergâha ulaşma",
+        "Güvenli alana çıkış"
+      ],
+      "satirlar": [
+        [
+          "Yangın belirlenir",
+          "Kullanıcılar uyarılır",
+          "Karar verilir ve hareket başlar",
+          "Kaçış güzergâhı kullanılır",
+          "Güvenli alana ulaşılır"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Önemli not",
+      "metin": "Bu eğitim sayfası Aladağ’daki kullanıcıların yangın sırasında uyumakta olduğu yönünde doğrulanmamış bir olay ayrıntısı oluşturmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "odadan-guvenli-alana",
+      "metin": "Odadan güvenli alana"
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçış güvenliği bir merdivenin veya tek kapının varlığından ibaret değildir. Kullanıcının bulunduğu noktadan güvenli alana ulaşmasına kadar birbirini takip eden bütün geçişlerin kullanılabilir olması gerekir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik kaçış zinciri"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Oda",
+          "metin": "Kullanıcının kaçış hareketine başladığı hacim."
+        },
+        {
+          "baslik": "Koridor",
+          "metin": "Yatay kaçış hareketini sağlayan güzergâh."
+        },
+        {
+          "baslik": "Merdivene giriş kapısı",
+          "metin": "Yatay kaçışı merdivene bağlayan kritik geçiş."
+        },
+        {
+          "baslik": "Kaçış merdiveni",
+          "metin": "Katlar arasında güvenli düşey harekete hizmet eden eleman."
+        },
+        {
+          "baslik": "Nihai çıkış",
+          "metin": "Kaçış güzergâhının güvenli dış alana bağlantısı."
+        },
+        {
+          "baslik": "Güvenli alan",
+          "metin": "Kullanıcıların yangın tehlikesinden güvenli biçimde uzaklaşabildiği alan."
+        }
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-5.webp",
+      "aciklama": "Bina kesitinde sarı çizgiyle gösterilen kaçış: odadan koridora, merdivene giriş kapısından merdivene, nihai çıkıştan toplanma alanına. Temsilî eğitim kesitidir; gerçek Aladağ kaçış planı değildir.",
+      "genislik": 1400,
+      "yukseklik": 544
+    },
+    {
+      "tip": "not",
+      "etiket": "Teknik ders",
+      "metin": "Bir güzergâhın herhangi bir kritik halkasındaki işlev kaybı, o güzergâhın kullanılabilirliğini etkileyebilir."
+    },
+    {
+      "tip": "h2",
+      "id": "kapi-mekanizmasini-anlamak",
+      "metin": "Kapı mekanizmasını anlamak"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir kapının kullanılabilirliği yalnızca kilitli olup olmadığına bağlı değildir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Kapı kanadı",
+          "metin": "Açılıp kapanan ana eleman."
+        },
+        {
+          "baslik": "Kasa",
+          "metin": "Kapı açıklığıyla bağlantıyı sağlayan sistem."
+        },
+        {
+          "baslik": "Menteşe",
+          "metin": "Kanadın hareketini sağlar."
+        },
+        {
+          "baslik": "Mandal / kilit dili",
+          "metin": "Kapının kapalı konumda tutulmasıyla ilişkili mekanik eleman."
+        },
+        {
+          "baslik": "Kapı kolu / çıkış donanımı",
+          "metin": "Kullanıcının açma hareketini mekanizmaya aktarmasını sağlar."
+        },
+        {
+          "baslik": "Kilitleme düzeni",
+          "metin": "Kapının açılmasını kısıtlayabilecek mekanizma."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kilit dili dışarıda değilse kapının kesin olarak açılabildiğini söyleyebilir miyiz?"
+    },
+    {
+      "tip": "p",
+      "metin": "Hayır. Bu bilgi tek başına açma donanımının eksiksiz ve işlevsel olduğunu kanıtlamaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-6.webp",
+      "aciklama": "Üç kapı durumunun kilit çizimi: A kilitli kapı, B kilitli olmayan fakat açma donanımı arızalı kapı, C işlevsel çıkış kapısı.",
+      "genislik": 1400,
+      "yukseklik": 559
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "A — Kilitli kapı",
+          "metin": "Açma hareketi kilitleme düzeni nedeniyle engelleniyor."
+        },
+        {
+          "baslik": "B — Kilitli olmayan fakat açma donanımı arızalı kapı",
+          "metin": "Kilit kapalı konumda olmayabilir; ancak kullanıcı kapıyı normal yöntemle açamayabilir."
+        },
+        {
+          "baslik": "C — İşlevsel çıkış kapısı",
+          "metin": "İlgili kaçış koşullarında kullanıcı tarafından açılabilen kapı."
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "gecis-ve-koruma",
+      "metin": "Geçiş ve koruma"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği işlevi olan bir kapının iki farklı teknik görevi bulunabilir: Kullanıcı geçişini sağlamak ve yangın veya dumanın yayılmasını sınırlandırmak. Bu görevler birlikte değerlendirilmeli, ancak birbirine karıştırılmamalıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Açılabilirlik",
+        "Koruyucu özellikler"
+      ],
+      "satirlar": [
+        [
+          "Kapı, ilgili kullanım koşullarında kaçışı engellemeden açılabilmelidir.",
+          "Kapı sistemi, bulunduğu yerde gerekli ise belirlenmiş yangına dayanım ve duman sızdırmazlık performansını sağlamalıdır."
+        ],
+        [
+          "Kaçışta açılma",
+          "Yangın sırasında koruyucu bütünlük"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kapı sisteminin bütünlüğü"
+    },
+    {
+      "tip": "p",
+      "metin": "Gerekli performans yalnızca kapı kanadına bağlı değildir. Kasa, menteşe, kapatıcı, kilit, conta, cam ve diğer ilgili bileşenlerin kapı sistemiyle uyumlu olması gerekir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapatıcı",
+        "Kanat",
+        "Cam",
+        "Menteşe",
+        "Kilit",
+        "Conta",
+        "Kasa"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kapının açılabilir olması yangına dayanımını, yangına dayanıklı olması da her durumda kaçışta kolay açılabildiğini tek başına kanıtlamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "malzeme-adi-yeterli-mi",
+      "metin": "Malzeme adı yeterli mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aladağ yangınına ilişkin bilirkişi raporlarında yangın merdivenine açılan PVC kapıların gerekli yangın güvenliği özelliklerini karşılamadığı değerlendirilmiştir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bu bulgunun teknik önemi yalnızca malzemenin adında mıdır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Asıl soru şudur: Bu konumda bulunması gereken kapı sistemi hangi performansa sahip olmalıydı ve sahadaki kapı bu niteliği sağlıyor muydu?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Değerlendirilecek teknik başlıklar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projede öngörülen kapı türü",
+        "Gerekli yangına dayanım performansı",
+        "Gerekli duman sızdırmazlık özelliği",
+        "Açılabilirlik",
+        "Kapanma düzeni",
+        "Donanım uyumu",
+        "Teknik belge ve kimlik bilgileri"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bir kapının yalnızca görünüşüne bakılarak belirli yangına dayanım süresinin sağlandığı veya sağlanmadığı konusunda her durumda kesin süre hesabı yapılamaz. Gerekli performansın, uygun teknik belgeler ve sistemin sahadaki uygulamasıyla değerlendirilmesi gerekir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Belgelenmiş performansa sahip yangın kapısı sistemi"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangına dayanıklı kapı kasası",
+        "Yangına dayanıklı kapı kanadı",
+        "Yangın kapısı için uygun kilit, kol ve menteşeler",
+        "Duman ve ısı sızdırmazlığı sağlayan contalar",
+        "Eşik altı sızdırmazlık: Otomatik eşik veya duman sızdırmazlık profili"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "merdivene-ulasmak-yeterli-mi",
+      "metin": "Merdivene ulaşmak yeterli mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dış kaçış merdiveni, kullanıcıların yapı dışındaki bir düşey güzergâhtan güvenli çıkışa ulaşmasını sağlayabilir. Ancak dışarıda bulunması, her koşulda yangın ve dumandan etkilenmeyeceği anlamına gelmez."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-7.webp",
+      "aciklama": "Dış kaçış merdiveni bulunan dört katlı bir yapı; 1 merdivene erişim, 2 yangın etkisi, 3 fiziksel güvenlik, 4 nihai çıkış noktalarını gösterir. Temsilî eğitim kesitidir; gerçek Aladağ yapısının dış cephe ve merdiven düzeni değildir.",
+      "genislik": 1400,
+      "yukseklik": 1866
+    },
+    {
+      "tip": "altlar",
+      "numarali": true,
+      "liste": [
+        {
+          "baslik": "Merdivene erişim",
+          "metin": "Katlardan merdivene gerekli bağlantı sağlanıyor mu?"
+        },
+        {
+          "baslik": "Yangın etkisi",
+          "metin": "Yakındaki korunmamış açıklıklar, pencere veya başka cephe elemanları merdiveni etkileyebilir mi?"
+        },
+        {
+          "baslik": "Fiziksel güvenlik",
+          "metin": "Merdivenin basamakları, sahanlıkları, korkulukları ve taşıyıcı elemanları uygun mu?"
+        },
+        {
+          "baslik": "Nihai çıkış",
+          "metin": "Merdiven güvenli alana doğru ve kullanılabilir bağlantı sağlıyor mu?"
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "kacisi-destekleyen-sistemler",
+      "metin": "Kaçışı destekleyen sistemler"
+    },
+    {
+      "tip": "p",
+      "metin": "Aladağ yangınına ilişkin bilirkişi değerlendirmelerinde erken algılama, yangın uyarısı, acil aydınlatma ve kaçış yönlendirmesiyle ilgili eksiklikler de ele alınmıştır. Bu sistemler aynı görevi yapmaz."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Algılama",
+          "metin": "Yangının uygun cihazlarla belirlenmesine hizmet eder."
+        },
+        {
+          "baslik": "Uyarı",
+          "metin": "Binadaki kişilerin tehlikeden haberdar olmasını sağlar."
+        },
+        {
+          "baslik": "Acil aydınlatma",
+          "metin": "Normal aydınlatmanın yetersiz veya devre dışı kaldığı koşullarda kaçış güzergâhının görülebilirliğini destekler."
+        },
+        {
+          "baslik": "Yönlendirme",
+          "metin": "Kullanıcının çıkış yönünü ve güzergâhını belirlemesine yardımcı olur."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bir binada yangın merdiveninin bulunması, kullanıcıların onu zamanında fark edeceği veya ona erişebileceği anlamına gelmez. Benzer şekilde alarmın çalışması, kaçış kapısının fiziksel olarak kullanılabilir olduğunu kanıtlamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "denetim-kaydi-varsa-guvenlik-dogrulanmis-midir",
+      "metin": "Denetim kaydı varsa güvenlik doğrulanmış mıdır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aladağ yurduyla ilgili resmî açıklamalarda 2015 ve 2016 yıllarında yapılan denetimlere ilişkin bilgiler bulunmaktadır. Daha önceki kayıtlarda yangın söndürme cihazları ve yangın merdiveninin varlığı gibi konulara değinilmiştir. Yangın tatbikatına ilişkin aktarımlarda ise farklı kaynak ifadeleri bulunmaktadır. Bu nedenle özgün denetim kayıtları incelenmeden tatbikatın yapıldığı veya yapılmadığı konusunda tek bir aktarıma dayanarak kesin hüküm kurulmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik belge inceleme yöntemi - 5 aşama"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Belgenin tarihi",
+          "metin": "Ne zaman düzenlenmiş?"
+        },
+        {
+          "baslik": "Belgenin kapsamı",
+          "metin": "Hangi alanlar ve sistemler incelenmiş?"
+        },
+        {
+          "baslik": "Belgenin bulguları",
+          "metin": "Hangi uygunsuzluklar belirtilmiş?"
+        },
+        {
+          "baslik": "Sonraki değişiklikler",
+          "metin": "Belge düzenlendikten sonra yapıda veya sistemlerde değişiklik olmuş mu?"
+        },
+        {
+          "baslik": "Düzeltme takibi",
+          "metin": "Daha önce belirtilen eksikliklerin giderildiği hangi kanıtla doğrulanmış?"
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Belge-saha karşılaştırma bağlantısı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Önceki denetim kaydı",
+        "Güncel saha durumu"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Temsilî belge-saha eğitim şemasıdır; gerçek denetim belgelerinin yerine geçmez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Ana ders",
+      "metin": "Belgenin varlığı, belgenin bugünkü sistemin tamamını doğruladığı anlamına gelmez."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "h3",
+      "metin": "Önce yapıyı tanımla"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Yapının kullanım sınıfı",
+        "Geçerli proje ve onay durumu",
+        "Yapının mevcut veya yeni yapı hükümleri bakımından konumu",
+        "İlgili kullanım ve kullanıcı koşulları",
+        "Kaçış düzeninin niteliği"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kaçış yolu gereklilikleri"
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçış güzergâhının erişilebilir, kesintisiz ve kullanılabilir olması gerekir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kaçış kapısı gereklilikleri"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "El ile açılabilme",
+        "Kaçışı engelleyen kilitlemenin bulunmaması",
+        "Gerekli açılma yönü",
+        "Gerekli yangına dayanım",
+        "Duman sızdırmazlık",
+        "Kendiliğinden kapanma",
+        "Uygun çıkış donanımı"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kritik ayrım",
+      "metin": "Mevcut yapılara ilişkin özel hükümler ile yeni yapılara ilişkin hükümler birbirinin yerine kullanılmamalıdır. Bir kapıya uygulanacak yangına dayanım süresi veya boyut gereği, yapının sınıfı ve ilgili hüküm belirlenmeden rastgele yazılmamalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tarih ayrımı",
+      "metin": "2016'da meydana gelen olayın hukuki değerlendirmesi, o tarihte uygulanabilir düzenlemeler ve olay dosyası kapsamında ele alınır. Bugün gerçekleştirilecek YGU kontrolü ise güncel yürürlük koşulları ve ilgili kontrol usulleri kapsamında ele alınır. Bu iki değerlendirme aynı işlem değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "kontrolun-referansi",
+      "metin": "Kontrolün referansı"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kontrolünün başlangıcında yapının ilgili geçerli onaylı projeleri belirlenmelidir. Yangın güvenliği değerlendirmesi, yalnızca sahada görülen ekipmanlara göre yapılamaz."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Geçerli onaylı proje",
+          "metin": "İlgili kaçış ve yangın güvenliği düzeni hangi projede gösteriliyor?"
+        },
+        {
+          "baslik": "Onaylı revizyonlar",
+          "metin": "Yapıda sonradan yapılan değişiklikler varsa bunlar hangi onaylı belgelerde yer alıyor?"
+        },
+        {
+          "baslik": "Mevcut uygulama",
+          "metin": "Gerçek sahadaki yerleşim ve ekipmanlar nelerdir?"
+        },
+        {
+          "baslik": "Proje-saha eşleşmesi",
+          "metin": "Kaçış merdiveni, kapılar, koridorlar ve çıkışlar doğru yerde ve doğru özelliklerde mi?"
+        },
+        {
+          "baslik": "Teknik kanıt",
+          "metin": "İlgili kapı sistemleri ve diğer donanımların gerekli özellikleri hangi belgelerde doğrulanıyor?"
+        }
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-8.webp",
+      "aciklama": "Yan yana iki bina kesiti: solda proje paftası (onaylı), sağda saha görünümü (mevcut); sahada farklı olan yerler kırmızıyla işaretli. Bu şema temsilîdir.",
+      "genislik": 1400,
+      "yukseklik": 640
+    },
+    {
+      "tip": "not",
+      "etiket": "Kritik uyarı",
+      "metin": "Aladağ olayının özgün onaylı projesi mevcut içerik kaynaklarında bulunmadığından gerçek yapıya ait proje-saha farkı gösterilmemiştir. Bu bölüm, bugünkü YGU kontrol yöntemini öğretmektedir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Ana mesaj",
+      "metin": "Onaylı proje yoksa, saha düzeninden proje varsayılarak tam uygunluk kararı oluşturulmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "kacis-guvenligini-nasil-kontrol-ederiz",
+      "metin": "Kaçış güvenliğini nasıl kontrol ederiz?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/004-9.webp",
+      "aciklama": "Bina kesiti üzerinde altı kontrol alanı: A kaçış güzergâhı, B merdivene giriş kapısı, C kaçış merdiveni, D nihai çıkış, E destekleyici sistemler, F değişiklikler. Temsilî eğitim kesitidir; gerçek Aladağ yapısının onaylı saha planı değildir.",
+      "genislik": 1400,
+      "yukseklik": 897
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "A — Kaçış güzergâhı",
+          "metin": "Onaylı projedeki güzergâh, sahadaki mevcut koridor ve merdiven bağlantılarıyla eşleşiyor mu?"
+        },
+        {
+          "baslik": "B — Merdivene giriş kapısı",
+          "metin": "Kapı doğru yerde mi, kullanılabilir mi, gerekli donanımlara ve teknik özelliklere sahip mi?"
+        },
+        {
+          "baslik": "C — Kaçış merdiveni",
+          "metin": "Kat bağlantıları, fiziksel durum, engeller ve güvenli çıkış düzeni değerlendirilmiş mi?"
+        },
+        {
+          "baslik": "D — Nihai çıkış",
+          "metin": "Güvenli alana geçiş sağlanıyor mu?"
+        },
+        {
+          "baslik": "E — Destekleyici sistemler",
+          "metin": "Algılama, uyarı, acil aydınlatma ve yönlendirme için ilgili güncel kontrol ve muayene kayıtları mevcut sistemi kapsıyor mu?"
+        },
+        {
+          "baslik": "F — Değişiklikler",
+          "metin": "Sonradan yapılmış kapatma, kapı değişimi, güzergâh değişimi veya farklı uygulama bulunuyor mu?"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "YGU’nun kontrolü tek bir elemanın fotoğrafını çekmekten ibaret değildir. Geçerli proje, gerçek saha ve teknik kanıt birlikte değerlendirilmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "gordugumuz-sey-neyi-kanitliyor",
+      "metin": "Gördüğümüz şey neyi kanıtlıyor?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": true,
+      "liste": [
+        {
+          "baslik": "Doğrulanmış uygunluk",
+          "metin": "İlgili kontrol kriteri, saha gözlemi ve gerekli teknik kanıt birbiriyle uyumludur."
+        },
+        {
+          "baslik": "Tespit edilmiş uygunsuzluk",
+          "metin": "Sahada somut olarak doğrulanmış bir eksiklik veya ilgili kriterle çelişen uygulama bulunmaktadır."
+        },
+        {
+          "baslik": "Doğrulanamayan uygunluk",
+          "metin": "Gerekli teknik belge, proje referansı veya kanıt bulunmadığından ilgili hususta olumlu değerlendirme yapılamamaktadır."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bir kapının normal biçimde açılamadığının gözlenmesi ile yangına dayanım belgesinin bulunamaması farklı bulgulardır. İlk durumda fiziksel işlev sorunu saptanmış olabilir. İkinci durumda teknik niteliği kanıtlayacak belge eksikliği bulunabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporlama şablonu"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kontrol konusu",
+        "Geçerli referans",
+        "Somut saha tespiti",
+        "Belge / fotoğraf / kanıt",
+        "Değerlendirme sonucu",
+        "Gerekli takip"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "İlgili kaçış kapısının projede öngörülen teknik niteliklerinin sahadaki uygulamayla uyumu, mevcut belge ve gözlem sonuçlarına göre değerlendirilmiştir. Doğrulanan farklılıklar ve belgesi temin edilemeyen özellikler raporda birbirinden ayrı gösterilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Eğitim amaçlı örnek raporlama dilidir; gerçek Aladağ YGU raporu değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "tespitten-sonraki-surec",
+      "metin": "Tespitten sonraki süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın güvenlik raporu",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idarenin işlemi ve gerekli hâllerde süre vermesi",
+          "metin": ""
+        },
+        {
+          "baslik": "Eksikliklerin giderilmesi",
+          "metin": ""
+        },
+        {
+          "baslik": "Düzeltme kanıtlarının sunulması",
+          "metin": ""
+        },
+        {
+          "baslik": "Uygunluk kontrolü",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Teknik açıklama",
+      "metin": "Düzeltmenin yapılmış olduğunun bildirilmesi, gerekli kontrol ve doğrulamanın tamamlandığı anlamına gelmez. Örneğin kapı değiştirildiğinde yalnızca yeni kapının yerinde bulunması değil; gerekli kapı özelliklerinin, uygulamanın ve teknik belgelerin de ilgili kapsamda değerlendirilmesi gerekir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Yetki sınırı",
+      "metin": "YGU, ilgili idarenin yerine nihai idari onay veya ret kararı vermez."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu akış, uygulanabilir mevzuatın yürürlük ve usul koşullarına bağlı olarak uygulanır."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin",
+      "metin": "Sen YGU olsaydın?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Uygulama görevi"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Bilgi A",
+          "metin": "İncelenen bir kapıda kilit dili, kilitli konum göstermemektedir."
+        },
+        {
+          "baslik": "Bilgi B",
+          "metin": "Bir kapının açma donanımının eksik olduğu kaydedilmiştir."
+        },
+        {
+          "baslik": "Bilgi C",
+          "metin": "Kapının durumunun kaçış ve can kaybı üzerindeki etkisi hakkında bilirkişi değerlendirmeleri bulunmaktadır."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu bilgilerden hangileri doğrudan fiziksel tespit, hangileri teknik nedensellik değerlendirmesi gerektirir?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Doğru değerlendirme",
+      "metin": "A ve B, ilgili raporun kapsamı içinde fiziksel inceleme bulguları olarak ele alınabilir. C ise olayın bütünüyle ilişkili teknik yorum ve nedensellik değerlendirmesidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Gerekçe",
+      "metin": "Fiziksel inceleme kapının olay sonrasındaki belirli durumunu ortaya koyabilir. Ancak o kapının yangın sırasında nasıl davrandığı ve belirli sonuçları nasıl etkilediği ek kanıt ve analiz gerektirebilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Öğrenme sonucu",
+      "metin": "YGU, gözlemi ve kanıtı teknik varsayımdan ayırmayı öğrenir."
+    },
+    {
+      "tip": "h2",
+      "id": "teknik-karar-uygulamasi",
+      "metin": "Teknik karar uygulaması"
+    },
+    {
+      "tip": "p",
+      "metin": "Olay yeri inceleme kayıtlarında bir kapının kilit dili dışarıda bulunmadığından kilitli pozisyon göstermediği belirtiliyor. Bu bulgu, kapının bütün kaçış güvenliği gerekliliklerini karşıladığını kanıtlar mı?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "A — Evet. Kilitli olmaması bütün teknik özellikleri doğrular.",
+        "B — Hayır. Kilit durumu, açma donanımı, fiziksel işlev ve yangın güvenliği özellikleri ayrı değerlendirilmelidir.",
+        "C — Evet. Kapı kolu olup olmadığı önemli değildir.",
+        "D — Kapının yangına dayanım süresi, kilit dilinin konumundan hesaplanabilir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kapı mekanizması"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapı kolu",
+        "Kilit dili (dışarıda değil)",
+        "Kilit karşılığı (çerçeve üzerinde)",
+        "Silindir kilit (opsiyonel)",
+        "Kapı menteşesi"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Doğru cevap",
+      "metin": "B"
+    },
+    {
+      "tip": "not",
+      "etiket": "Gerekçe",
+      "metin": "Kilitli olmamak, normal açma hareketinin başarılı biçimde gerçekleştiğini tek başına kanıtlamaz. Ayrıca kapının yangına dayanım ve duman sızdırmazlık özellikleri, kilit durumundan bağımsız teknik kanıtlar gerektirir. A, C ve D seçenekleri farklı teknik kavramları birbirinin yerine kullandığı için yanlıştır."
+    },
+    {
+      "tip": "h2",
+      "id": "kanittan-rapor-bulgusuna",
+      "metin": "Kanıttan rapor bulgusuna"
+    },
+    {
+      "tip": "p",
+      "metin": "Aşağıdaki uygulama, yeni bir öğrenci yurdunda meydana gelen temsilî bir yangın sonrası yapılan teknik inceleme senaryosudur. Olayda merdiven hollerindeki kapılarla ilgili sorunlar raporlanmıştır. Okuyucudan, gerçek Aladağ incelemelerinde ele alınan kapı donanımı ve yangına dayanım konularını günümüzdeki YGU kontrol mantığıyla ilişkilendirmesi istenir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "A — Kapı açma donanımı",
+          "metin": "Sahada hangi fiziksel inceleme ve belge karşılaştırması yapılmalıdır?"
+        },
+        {
+          "baslik": "B — Kapı yangın performansı",
+          "metin": "Gerekli yangına dayanım ve duman sızdırmazlık özellikleri hangi teknik kanıtlarla doğrulanmalıdır?"
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek çözüm"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kapı açma donanımı değerlendirmesi:",
+      "metin": "Kapının kullanıcı tarafından gerekli şekilde açılıp açılabildiği, açma donanımlarının fiziksel durumu ve projede öngörülen düzenle uyumu değerlendirilir."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kapı yangın performansı değerlendirmesi:",
+      "metin": "Kapının bulunduğu yer için gereken performans, geçerli proje ve uygulanabilir mevzuat üzerinden belirlenir. Sahadaki kapı sisteminin özellikleri uygun teknik belgeler ve fiziksel uygulama birlikte incelenerek değerlendirilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Eğitim sonucu",
+      "metin": "Bir kapı için tek bir \"uygun/uygun değil\" ifadesine ulaşmadan önce hangi alt özelliklerin hangi kanıtla değerlendirildiği belirlenmelidir."
+    },
+    {
+      "tip": "h3",
+      "metin": "A — Kapı açma donanımı: Teknik inceleme alanı"
+    },
+    {
+      "tip": "p",
+      "metin": "Açma donanımı değerlendirmesi"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kol/itme barı çalışır durumda mı?",
+        "Kilitlenme riski var mı?",
+        "Yön uygun mu?",
+        "Proje ve kapı taşıyıcı detayları",
+        "Donanım şartnameleri",
+        "Fotoğraf",
+        "Ölçüm",
+        "Ürün etiketi",
+        "Uygunluk beyanı",
+        "Kullanım kolaylığı",
+        "Engel veya daralma var mı?",
+        "Acil çıkış yönlendirmesi uygun mu?"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "B — Kapı yangın performansı: Teknik inceleme alanı"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın performansı değerlendirmesi"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapı tipi (tek/çift)",
+        "Çelik/ahşap",
+        "Doğru kasasına montaj",
+        "Sertifika (EN/TS)",
+        "Test raporu",
+        "Performans beyanı (DoP)",
+        "Sertifika kopyası",
+        "Fotoğraf",
+        "Ölçüm kaydı",
+        "Etiket/Paket kontrolü",
+        "Contalar, kendiliğinden kapanma, kilit mekanizması",
+        "Duman sızdırmazlık elemanları"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Eğitim amaçlı uygulama şemasıdır; gerçek Aladağ kapılarının veya gerçek bir YGU raporunun birebir kopyası değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "bu-vaka-bize-ne-ogretti",
+      "metin": "Bu vaka bize ne öğretti?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Kazanılan beceriler"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Olayı okuma",
+          "metin": "Kaynakların ve raporların kesinlik düzeyini ayırt etmek."
+        },
+        {
+          "baslik": "Yangın mekanizmasını anlama",
+          "metin": "Elektriksel başlangıç, yanıcı malzeme ve duman davranışının kaçış üzerindeki etkilerini kavramak."
+        },
+        {
+          "baslik": "Kaçışı değerlendirme",
+          "metin": "Kapı, koridor, merdiven ve nihai çıkışın birlikte çalışması gerektiğini anlamak."
+        },
+        {
+          "baslik": "Teknik niteliği doğrulama",
+          "metin": "Açılabilirlik, kapı donanımı, yangına dayanım ve duman sızdırmazlığı birbirinden ayırmak."
+        },
+        {
+          "baslik": "YGU kontrolü yapma",
+          "metin": "Geçerli proje, mevcut saha ve teknik kanıt arasındaki ilişkiyi kurmak."
+        },
+        {
+          "baslik": "Raporlama",
+          "metin": "Doğrulanmış uygunsuzluk ile kanıt eksikliğini farklı biçimde açıklamak."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçış güvenliği, bir merdivenin varlığı değil; insanın güvenli alana ulaşabilmesini sağlayan bütün sistemin işlevselliğidir."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Adana Emniyet Müdürlüğü Aladağ Yangını Olay Yeri İnceleme Raporu"
+    },
+    {
+      "metin": "Aladağ Cumhuriyet Başsavcılığı Olay Yeri İnceleme Tutanağı"
+    },
+    {
+      "metin": "Aladağ Yangını Bilirkişi Heyeti Yangın Raporu"
+    },
+    {
+      "metin": "Adana Büyükşehir Belediyesi İtfaiye Daire Başkanlığı Aladağ Yangın Raporu"
+    },
+    {
+      "metin": "Türkiye Büyük Millet Meclisi Aladağ Yurt Yangını Araştırma Komisyonu Raporu ve Tutanakları"
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik"
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik Kılavuzu"
+    }
+  ],
+  "not": "Bu dosyada gerçek olay inceleme kayıtları ile yangın güvenlik uzmanlığına yönelik teknik eğitim çıkarımları ayrı tutulmuştur. Temsilî mühendislik çizimleri gerçek binanın onaylı mimari veya yangın güvenliği projesi değildir. Dosya, geçmiş olaya ilişkin adli kusur ve sorumluluk dağılımı yapmaz."
+}

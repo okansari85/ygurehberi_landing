@@ -50,17 +50,20 @@ export const VAKA_SAYFA = {
     {
       no: '03', baslik: 'Gayrettepe Gece Kulübü Yangını: Tadilat, Kullanım ve Kaçış Güvenliği Aynı Anda Değişirse Ne Olur?', yer: 'İstanbul, 2024',
       ozet: 'Tadilat sırasında meydana gelen ve 29 kişinin yaşamını yitirdiği yangın, ruhsat, tadilat ve yangın güvenliği ilişkisinin aynı anda değişmesi durumunda ortaya çıkan riskleri göstermektedir.',
-      gorsel: 'vaka-gayrettepe-yangin', alt: 'Gece kulübü binasında yangın ve itfaiye araçları', etiketler: ['tadilat', 'kacis']
+      gorsel: 'vaka-gayrettepe-yangin', alt: 'Gece kulübü binasında yangın ve itfaiye araçları', etiketler: ['tadilat', 'kacis'],
+      yol: 'gayrettepe-gece-kulubu-yangini', yayin: '2026-12-25'
     },
     {
       no: '04', baslik: 'Aladağ Öğrenci Yurdu Yangını: Kaçış Kapısı Var Görünüyor; Gerçekten Kullanılabilir mi?', yer: 'Adana, 2016',
       ozet: "Aladağ'da meydana gelen yangın, kaçış kapıları, yangın merdivenleri ve kapı düzeninin sadece projede değil, sahada da gerçekten kullanılabilir olmasının önemini ortaya koymaktadır.",
-      gorsel: 'vaka-aladag-yurt', alt: 'Yangın sonrası cephesi kararmış yurt binası', etiketler: ['kacis', 'kapi']
+      gorsel: 'vaka-aladag-yurt', alt: 'Yangın sonrası cephesi kararmış yurt binası', etiketler: ['kacis', 'kapi'],
+      yol: 'aladag-ogrenci-yurdu-yangini', yayin: '2026-12-25'
     },
     {
       no: '05', baslik: 'Davutpaşa Patlaması: Yapının Gerçek Kullanımı Denetim Sisteminin Dışına Çıkarsa Ne Olur?', yer: 'İstanbul, 2008',
       ozet: "Davutpaşa'da meydana gelen patlama, ruhsat, kullanım ve denetim zincirinin dışına çıkılmasının yarattığı riskleri ve sorumluluk tartışmalarını TBMM kayıtlarıyla birlikte ele almaktadır.",
-      gorsel: 'vaka-davutpasa', alt: 'Patlama sonrası yıkılmış iş yerleri, havadan görünüm', etiketler: ['tadilat', 'denetim']
+      gorsel: 'vaka-davutpasa', alt: 'Patlama sonrası yıkılmış iş yerleri, havadan görünüm', etiketler: ['tadilat', 'denetim'],
+      yol: 'davutpasa-patlamasi', yayin: '2026-12-25'
     },
     {
       no: '06', baslik: 'Yangın Pompası Testi Sınırda: Nameplate Farkı Tek Başına “Uygun Değil” Demek İçin Yeterli mi?', yer: 'Bridge Point 4 – Vaka 163',
@@ -70,7 +73,8 @@ export const VAKA_SAYFA = {
     {
       no: '07', baslik: 'Onaylı Yangın Alarm Projesi Yoksa “Sistem Çalışıyor” Demek Yeterli mi?', yer: 'The Shul – Vaka 189',
       ozet: 'Onaylı yangın alarm projesi bulunmayan bir yapıda, sistemin fiilen çalışıyor olmasının mevzuat açısından yeterli sayılıp sayılmayacağı değerlendirilmektedir.',
-      gorsel: 'vaka-yangin-alarm', alt: 'Yangın alarm paneli ve duman dedektörü', etiketler: ['alarm', 'denetim']
+      gorsel: 'vaka-yangin-alarm', alt: 'Yangın alarm paneli ve duman dedektörü', etiketler: ['alarm', 'denetim'],
+      yol: 'onayli-yangin-alarm-projesi-yoksa', yayin: '2026-12-25'
     },
     {
       no: '08', baslik: 'Yangın Kapısı Raporu Var; Ama Raporun Kendisi 8 Kapıda Kusur Söylüyor', yer: 'Complete Care at Holiday City – Vaka 198',
@@ -81,12 +85,14 @@ export const VAKA_SAYFA = {
     {
       no: '09', baslik: 'Altı Sprinkler Sisteminden Yalnız İkisi Test Edilmiş: Bu Rapor Tüm Sistemi Kanıtlar mı?', yer: 'LATAM Building 709 – Vaka 211',
       ozet: 'Bir yapıda bulunan altı sprinkler sisteminden yalnız iki tanesinin test edilmesi durumunda, raporun tüm sistemi kanıtlayıp kanıtlamayacağı incelenmektedir.',
-      gorsel: 'vaka-sprinkler', alt: 'Su püskürten sprinkler başlığı', etiketler: ['sprinkler', 'denetim']
+      gorsel: 'vaka-sprinkler', alt: 'Su püskürten sprinkler başlığı', etiketler: ['sprinkler', 'denetim'],
+      yol: 'alti-sprinkler-sisteminden-ikisi-test-edilmis', yayin: '2026-12-25'
     },
     {
       no: '10', baslik: 'Projede Açık Depo, Sahada Duvarlar ve Raflar: Yangın Alarm Sistemi Hâlâ Aynı Sistem mi?', yer: 'US Aluminum – Vaka 206',
       ozet: 'Projede açık depo olarak planlanan alanda sahada duvarlar ve raflarla kapalı bir alan oluşturulması durumunda, yangın alarm sisteminin aynı sistem olarak değerlendirilip değerlendirilemeyeceği ele alınmaktadır.',
-      gorsel: 'vaka-acik-depo', alt: 'Sundurma altında raflı açık depo', etiketler: ['depolama', 'alarm', 'tadilat']
+      gorsel: 'vaka-acik-depo', alt: 'Sundurma altında raflı açık depo', etiketler: ['depolama', 'alarm', 'tadilat'],
+      yol: 'acik-depoda-duvar-raf-yangin-alarmi', yayin: '2026-12-25'
     }
   ] as VakaKart[]
 }
