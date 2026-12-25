@@ -7,7 +7,8 @@ import {
 import { KONULAR, type KonuBlok } from '../../data/konular'
 import { GOREVLER_SAYFA as GS } from '../../data/gorevler'
 import { MAKALELER } from '../../data/makaleler'
-import { VAKA_SAYFA } from '../../data/vakalar'
+import { VAKA_SAYFA, vakaYolu } from '../../data/vakalar'
+import { VAKA_ICERIK } from '../../data/vakaIcerik'
 import { YASAM_DONGUSU as Y } from '../../data/yasamDongusu'
 import { CALISMA_SAYFA as CS, CA_YONETMELIK } from '../../data/calismaAlanlari'
 import { YGU_KATEGORILER, YGU_MAKALELER, YAZARLAR, konuYolu } from '../../data/yguBilgi'
@@ -324,7 +325,7 @@ ${s.yanit}`).join('\n\n')}
 
 Sayfa: ${u}/vakalarla-ogren
 
-${VAKA_SAYFA.liste.map((v) => `### ${v.no}. ${v.baslik}\n\nYer: ${v.yer}\n\n${v.ozet}`).join('\n\n')}
+${VAKA_SAYFA.liste.map((v) => `### ${v.no}. ${v.baslik}\n\nYer: ${v.yer}\n\n${v.ozet}${v.yol ? `\n\nSayfa: ${u}${vakaYolu(v)}\n\n${konuMetni(VAKA_ICERIK[v.no]!.bloklar)}` : ''}`).join('\n\n')}
 
 ## Yakında
 

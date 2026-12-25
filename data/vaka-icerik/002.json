@@ -1,0 +1,1663 @@
+{
+  "bloklar": [
+    {
+      "tip": "h2",
+      "id": "yangin-guvenligi-zinciri-nerede-koptu",
+      "metin": "Yangın güvenliği zinciri nerede koptu?"
+    },
+    {
+      "tip": "giris",
+      "metin": "Bir otelde yangın merdiveni, yangın kapıları, algılama cihazları ve söndürme ekipmanları bulunabilir. Ancak bu sistemlerin varlığı, binanın yangın sırasında güvenli olduğunu tek başına kanıtlamaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği, farklı görevleri yerine getiren koruma sistemlerinin birlikte çalışmasına bağlıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Grand Kartal Otel yangını, sistemlerin bütünleşik değerlendirilmesinin önemini gösteren bir vakadır."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vakada yangının yayılmasının sınırlandırılması, korunmuş kaçış yolları, algılama ve uyarı, otomatik söndürme, tahliye ile denetim ve kanıt sürekliliği ele alınır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-1.webp",
+      "aciklama": "Bir otelin düşey kesiti: katlarda odalar, kaçış merdiveni, yağmurlama başlıkları ve zemin kattaki pompa grubu. Temsilî teknik eğitim çizimidir. Gerçek yapının onaylı projesi değildir.",
+      "genislik": 1400,
+      "yukseklik": 1150
+    },
+    {
+      "tip": "p",
+      "metin": "Bir binadaki yangın güvenliği tedbirleri, yangın başladığında birlikte çalışmaya hazır mı?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangının yayılmasının sınırlandırılması",
+        "Korunmuş kaçış yolları",
+        "Algılama, uyarı ve entegrasyon",
+        "Otomatik söndürme",
+        "Tahliye",
+        "Denetim ve kanıt sürekliliği"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "grand-kartalda-ne-yasandi",
+      "metin": "Grand Kartal’da ne yaşandı?"
+    },
+    {
+      "tip": "p",
+      "metin": "21 Ocak 2025 tarihinde Bolu’nun Kartalkaya Kayak Merkezi’ndeki Grand Kartal Otel’de yangın meydana geldi. Olayda 78 kişi hayatını kaybetti."
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın sonrasında yapının yangın güvenliği tedbirleri, tesisatları, kaçış düzeni, önceki denetimleri ve işletme koşulları çeşitli teknik ve adli incelemelere konu oldu."
+    },
+    {
+      "tip": "p",
+      "metin": "İncelemelerde yangının başlangıç nedeni kadar büyümesini ve tahliye imkânlarını etkileyen koşullar da ele alındı."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vaka çalışması adli kusur ve sorumlulukları yeniden değerlendirmeyi amaçlamaz; amacı teknik bulgulardan hareketle yangın güvenliğinin nasıl değerlendirileceğini öğretmektir."
+    },
+    {
+      "tip": "h2",
+      "id": "teknik-kanitlarin-kaynagi",
+      "metin": "Teknik kanıtların kaynağı"
+    },
+    {
+      "tip": "p",
+      "metin": "Grand Kartal Otel yangınına ilişkin bilgiler farklı inceleme ve değerlendirme süreçlerinden gelmektedir."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Yangın öncesi denetimler",
+          "metin": "Olay öncesi güvenlik koşullarına ilişkin kayıtlar."
+        },
+        {
+          "baslik": "Yangın sonrası olay yeri incelemeleri",
+          "metin": "Fiziksel durum, hasar ve mevcut sistem bulguları."
+        },
+        {
+          "baslik": "Bilirkişi değerlendirmeleri",
+          "metin": "Teknik nedenler, yangının gelişimi ve tedbirlerin etkileri."
+        },
+        {
+          "baslik": "Meslek odalarının teknik raporları",
+          "metin": "Yangın güvenliği sistemlerine ilişkin mühendislik değerlendirmeleri."
+        },
+        {
+          "baslik": "TBMM Komisyonu ve mahkeme kayıtları",
+          "metin": "Kurum açıklamaları, uzman görüşleri ve adli inceleme delilleri."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Teknik yorum ile doğrudan fiziksel tespit aynı kesinlik düzeyinde değerlendirilmemelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "denetim-yapilmis-olmasi-yeterli-midir",
+      "metin": "Denetim yapılmış olması yeterli midir?"
+    },
+    {
+      "tip": "p",
+      "metin": "16 Aralık 2024 tarihli itfaiye denetiminde belirlenen eksiklikler daha sonraki yargılama sürecine de yansımıştır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tahliye çıkışları",
+        "Acil aydınlatma ve yönlendirme",
+        "Elektrik tesisatı",
+        "Duman kontrolü",
+        "Yangın söndürme",
+        "Yağmurlama",
+        "Algılama ve alarm",
+        "Yangın ve acil çıkış kapıları"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Denetimin üç aşaması"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Eksikliğin belirlenmesi.",
+          "metin": "Denetim bulgusu"
+        },
+        {
+          "baslik": "Eksikliğin giderilmesi.",
+          "metin": "Düzeltme kaydı"
+        },
+        {
+          "baslik": "Giderimin doğrulanması.",
+          "metin": "Doğrulama kanıtı"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Birinci aşamanın tamamlanması, diğer iki aşamanın tamamlandığını göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "once-hangi-binayi-degerlendiriyoruz",
+      "metin": "Önce hangi binayı değerlendiriyoruz?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği gereklilikleri bütün binalar için aynı değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Otel değerlendirmesinde yapı ve bina yüksekliği, kat sayısı, yatak kapasitesi, kullanım alanları, ruhsat geçmişi ve kullanım sınıfı önemlidir."
+    },
+    {
+      "tip": "p",
+      "metin": "TMMOB teknik değerlendirmesinde Grand Kartal Otel, bilinen ruhsat geçmişi ve yapı özellikleri bakımından mevcut yapı ve yüksek bina kapsamında ele alınmıştır."
+    },
+    {
+      "tip": "p",
+      "metin": "Bina yüksekliği ile yapı yüksekliği aynı kavram değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol başlıkları"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Geçerli ruhsat ve proje",
+        "Kullanım sınıfı",
+        "Mevcut bina statüsü",
+        "İlgili yükseklik tanımları",
+        "Yatak ve kullanıcı kapasitesi",
+        "Sonradan yapılan değişiklikler"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "konaklama-yapilarinin-ozel-kosullari",
+      "metin": "Konaklama yapılarının özel koşulları"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Bir otelde misafir odaları, restoranlar, mutfaklar, teknik hacimler, depolar ve ortak alanlar farklı yangın tehlikeleri oluşturabilir.",
+        "Konaklayan kişiler binanın düzenini çalışanlar kadar iyi bilmeyebilir.",
+        "Gece ve uyku koşullarında yangının fark edilmesi ve tahliyenin başlaması gecikebilir."
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-2.webp",
+      "aciklama": "Bir otel kesitinde kullanım alanları: misafir odası, restoran, mutfak, ortak alan, teknik hacim ve depo.",
+      "genislik": 1400,
+      "yukseklik": 822
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangının başlamasını önlemek",
+        "Yangın ve dumanın yayılmasını sınırlandırmak",
+        "Konaklayanları güvenli güzergâhlardan tahliye etmek"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "tek-bir-sistem-butun-binayi-koruyamaz",
+      "metin": "Tek bir sistem bütün binayı koruyamaz"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Önleyici tedbirler",
+      "metin": "yangının başlama ihtimalini azaltır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Pasif yangın güvenliği",
+      "metin": "yayılımı sınırlar."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Aktif yangın güvenliği",
+      "metin": "algılama, uyarı, söndürme ve duman yönetimini destekler."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Kaçış güvenliği",
+      "metin": "kullanıcıların güvenli alana ulaşmasını sağlar."
+    },
+    {
+      "tip": "p",
+      "vurgu": "İşletme ve organizasyon",
+      "metin": "bakım, eğitim, tatbikat ve düzeltme süreçlerini kapsar."
+    },
+    {
+      "tip": "p",
+      "metin": "Bir katmanın işlevini yerine getirmemesi diğer katmanların önemini artırabilir; ancak bir sistem başka bir sistemdeki eksikliği otomatik olarak telafi etmez."
+    },
+    {
+      "tip": "h2",
+      "id": "otel-mutfagi-neden-ayri-bir-teknik-alandir",
+      "metin": "Otel mutfağı neden ayrı bir teknik alandır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Otel mutfaklarında yüksek sıcaklıkta çalışan pişirme ekipmanları, elektrik tesisatları, gaz sistemleri ve yanıcı maddeler bir arada bulunabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol alanları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Pişirme ekipmanlarının güvenliği",
+        "Gaz tesisatı ve gaz algılama",
+        "Enerji kesme düzeni",
+        "Davlumbaz ve egzoz kanalları",
+        "Yağ birikiminin kontrolü",
+        "Uygun taşınabilir söndürme cihazları",
+        "Gerekli otomatik söndürme sistemi",
+        "Bakım ve temizlik kayıtları"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Genel yangın söndürme ekipmanının bulunması, pişirme ekipmanları ve davlumbazla ilgili bütün tehlikelerin kontrol edildiğini göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "mutfakta-ozel-sondurme-sistemi-neden-gerekir",
+      "metin": "Mutfakta özel söndürme sistemi neden gerekir?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dağıtım boruları",
+        "Boşaltma nozulları",
+        "Söndürücü madde deposu",
+        "Algılama ve aktivasyon düzeni",
+        "Manuel aktivasyon",
+        "Gerektiğinde enerji ve yakıt kesme bağlantıları"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Sistemin fiziksel olarak mevcut olması, doğru ekipmanı koruduğunu veya işlevlerini yerine getirdiğini tek başına kanıtlamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Proje ve teknik belgeler",
+        "Sahadaki pişirme ekipmanları",
+        "Güncel test kayıtları"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Meslek odalarının teknik değerlendirmesinde gerekli mutfak otomatik söndürme ve ilgili gaz güvenliği sistemlerinde eksiklikler bulunduğu belirtilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "algilamak-ve-enerjiyi-kesmek-farkli-islevlerdir",
+      "metin": "Algılamak ve enerjiyi kesmek farklı işlevlerdir"
+    },
+    {
+      "tip": "p",
+      "metin": "Gaz algılama sistemi tehlikeli gazın varlığını belirler."
+    },
+    {
+      "tip": "p",
+      "metin": "Gaz kesme düzeni, belirlenmiş koşullarda gaz akışını keser."
+    },
+    {
+      "tip": "p",
+      "metin": "Sesli veya ışıklı uyarı kullanıcıları tehlikeden haberdar eder."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol soruları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Algılama cihazları doğru yerde mi?",
+        "Sistem uygun gaz türü için tasarlanmış mı?",
+        "Gerekli kesme düzeni mevcut mu?",
+        "Alarm ve kesme fonksiyonları test edilmiş mi?",
+        "Güncel test kaydı bütünleşik sistemi kapsıyor mu?"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "YGU, yetkili teknik muayene kuruluşunun yerine geçmez; proje, saha ve test kanıtları arasındaki tutarlılığı değerlendirir."
+    },
+    {
+      "tip": "h2",
+      "id": "malzemeler-yanginin-gelisimini-nasil-etkiler",
+      "metin": "Malzemeler yangının gelişimini nasıl etkiler?"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Yangın yükü",
+          "metin": "Bir hacimdeki yanıcı maddelerin potansiyel yanma enerjisiyle ilişkili büyüklük."
+        },
+        {
+          "baslik": "Isı açığa çıkarma hızı",
+          "metin": "Yangının belirli bir anda ne kadar hızlı enerji açığa çıkardığı."
+        },
+        {
+          "baslik": "Yangına tepki",
+          "metin": "Malzemenin yangının başlamasına ve gelişimine katkısıyla ilişkili performans."
+        },
+        {
+          "baslik": "Yangına dayanım",
+          "metin": "Yapı elemanının belirlenmiş yangın etkileri altında gerekli işlevlerini sürdürme performansı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Grand Kartal Oteli hakkındaki teknik raporlarda iç ve dış kaplama malzemeleri yangının gelişimi bakımından değerlendirilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "cephe-sadece-mimari-bir-kaplama-degildir",
+      "metin": "Cephe sadece mimari bir kaplama değildir"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir dış cephe sistemi; dış kaplama, yalıtım, bağlantılar, taşıyıcı düzen ve varsa hava boşluğundan oluşabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Cephe yangın davranışı tek bir malzemenin özelliğinden daha kapsamlıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-3.webp",
+      "aciklama": "Dış cephe kesiti: kaplama, yalıtım, hava boşluğu ve kat döşemeleri; oklar alevin boşlukta yukarı ve katlara doğru ilerleyişini gösterir. Temsilî teknik eğitim çizimidir. Gerçek yapının onaylı projesi değildir.",
+      "genislik": 1400,
+      "yukseklik": 2579
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol alanları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kaplama malzemesinin yangına tepki özellikleri",
+        "Yalıtım",
+        "Cephe boşlukları",
+        "Gerekli yangın kesiciler",
+        "Açıklıklarla ilişki",
+        "Teknik belgeler",
+        "Sonradan yapılan değişiklikler"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "TMMOB teknik raporunda Grand Kartal Oteli’nin ahşap dış kaplaması ve XPS yalıtımı hakkında değerlendirmeler bulunmaktadır."
+    },
+    {
+      "tip": "h2",
+      "id": "yanginin-yayilmasi-nasil-sinirlandirilir",
+      "metin": "Yangının yayılması nasıl sınırlandırılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın bölmeleri, yangın ve dumanın yapı içinde belirli sınırlar boyunca yayılmasını geciktirmeye hizmet eder."
+    },
+    {
+      "tip": "p",
+      "metin": "Bütünlük yalnızca duvar veya döşemeden oluşmaz; kapılar, tesisat geçişleri, birleşimler, şaftlar ve açıklıklar da performansı etkiler."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-4.webp",
+      "aciklama": "Yangın bölmesinin parçaları: yangına dayanıklı döşeme, yangına dayanıklı duvar, gerekli yangın kapıları, gerekli yangın ve duman damperleri, tesisat geçişlerinde uygun kapatma.",
+      "genislik": 1400,
+      "yukseklik": 1021
+    },
+    {
+      "tip": "p",
+      "metin": "Duvarın gerekli performansı, kontrolsüz bir açıklığın etkisini ortadan kaldırmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "duvar-var-ama-yangin-bolmesi-tam-mi",
+      "metin": "Duvar var ama yangın bölmesi tam mı?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Elektrik kablosu geçişi",
+        "Metal boru geçişi",
+        "Plastik boru geçişi",
+        "Havalandırma kanalı geçişi"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Her geçiş için aynı malzeme veya kapatma yöntemi uygun olmayabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama, geçiş tipi, yapı elemanı ve gerekli performansla uyumlu olmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "YGU açıklaması",
+      "metin": "Mevcut açıklıklar, tesisat değişiklikleri ve teknik belgeler incelenir; yalnızca görünüşe bakarak yangına dayanım süresi tayin edilmez."
+    },
+    {
+      "tip": "h2",
+      "id": "dusey-baglantilar-neden-onemlidir",
+      "metin": "Düşey bağlantılar neden önemlidir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Merdiven boşlukları, asansör kuyuları, tesisat şaftları ve diğer düşey bağlantılar yangın ve dumanın bina içindeki hareketini etkileyebilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Değerlendirmede çevreleyen yapı elemanları, açıklıklar, kapılar ve duman kontrolü birlikte ele alınır."
+    },
+    {
+      "tip": "p",
+      "metin": "Tesisat şaftı ile kaçış merdiveni aynı işlevi taşımaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-5.webp",
+      "aciklama": "Bina kesitinde düşey bağlantılar: tesisat şaftı, asansör kuyusu ve korunmuş merdiven.",
+      "genislik": 1400,
+      "yukseklik": 1071
+    },
+    {
+      "tip": "p",
+      "metin": "Meslek odaları değerlendirmesinde merdiven hacmindeki tesisatlar ve duman etkisi incelenmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "kapi-bolmenin-koruyucu-parcasidir",
+      "metin": "Kapı, bölmenin koruyucu parçasıdır"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın kapıları hem kullanıcı geçişi hem de yangın ve duman yayılımını sınırlandırma bakımından görev üstlenebilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Performans yalnızca kanat malzemesine bağlı değildir; kasa, menteşe, kapatıcı, kilit, conta ve montaj düzeni birlikte değerlendirilir."
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Gerekli performans",
+        "Proje konumu",
+        "Saha kimliği",
+        "Sistem bütünlüğü",
+        "Açılabilirlik ve kapanma",
+        "Teknik belgeler"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "4 Mart 2025 tarihli TBMM komisyon toplantısında sunulan inceleme sonuçlarında kaçış yolu kapılarının gerekli yangına dayanım ve duman sızdırmazlık özelliklerini taşımadığı belirtilmiştir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Dikkat",
+      "metin": "Kapının sürekli açık kalması veya kapanma özelliğinin bozulması koruyucu işlevi etkileyebilir."
+    },
+    {
+      "tip": "h2",
+      "id": "koridor-ile-merdiven-arasindaki-koruma",
+      "metin": "Koridor ile merdiven arasındaki koruma"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenlik holü, gerektiği yerlerde kaçış merdivenini yangın ve duman etkilerinden korumaya hizmet eden özel geçiş hacmidir."
+    },
+    {
+      "tip": "p",
+      "metin": "İşlevi yalnızca iki kapı arasındaki boşluk olmasından kaynaklanmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol alanları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Geçerli projedeki konum",
+        "Hacmin gerekli boyutları",
+        "Yangına dayanıklı sınırlar",
+        "Kapıların teknik nitelikleri",
+        "Başka amaçla kullanılmaması",
+        "Gerekli duman kontrolü"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "TMMOB raporunda Grand Kartal Oteli’nin yangın güvenlik holü bakımından eksiklik taşıdığı değerlendirilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "iki-cikis-bulunmasi-neden-onemli-olabilir",
+      "metin": "İki çıkış bulunması neden önemli olabilir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir güzergâh yangın veya duman nedeniyle kullanılamayabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Gerekli alternatif kaçış güzergâhları kullanıcıların tek bir yola bağımlı kalmasını önlemeye hizmet eder."
+    },
+    {
+      "tip": "p",
+      "metin": "İki merdiven veya çıkış bulunması, gerekli bağımsızlık ve kullanılabilirliği tek başına kanıtlamaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-6.webp",
+      "aciklama": "Kat planında koridorun iki ucundaki merdivenler ve yeşil ile kırmızı oklarla gösterilen iki ayrı kaçış güzergâhı.",
+      "genislik": 1400,
+      "yukseklik": 1102
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projede çıkış sayısı",
+        "Sahadaki varlık",
+        "Çıkışların ilişkisi",
+        "Gerekli kapasite",
+        "Güzergâhların kullanılabilirliği",
+        "Güvenli alana devamlılık"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Meslek odalarının teknik raporunda Grand Kartal Oteli’nin kaçış merdiveni sayısı ve korunmuş kaçış koşulları hakkında olumsuz değerlendirmeler yer almaktadır."
+    },
+    {
+      "tip": "h2",
+      "id": "merdivenin-varligi-mi-korunmasi-mi",
+      "metin": "Merdivenin varlığı mı, korunması mı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçış merdiveni, kullanıcıların farklı katlardan güvenli çıkışa ulaşmasına hizmet eder."
+    },
+    {
+      "tip": "p",
+      "metin": "Merdivenin yangın ve duman etkilerinden korunması tahliye güvenliği açısından önemlidir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol kapsamı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Merdiven yuvasının koruyucu özellikleri",
+        "Kat bağlantı kapıları",
+        "Gerekli yangın güvenlik holleri",
+        "Uygulanabilir havalandırma ve basınçlandırma",
+        "Fiziksel engeller",
+        "Güvenli alana çıkış"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Merdivenin mevcut olması bu özellikleri karşıladığını göstermez. YGU, onaylı proje, saha düzeni ve teknik kanıtları değerlendirir."
+    },
+    {
+      "tip": "h2",
+      "id": "duman-kontrolu",
+      "metin": "Duman kontrolü: Yangın sırasında duman neden ayrı yönetilir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Duman ve sıcak gazlar görüş mesafesini, solunum koşullarını ve kaçış güzergâhlarının kullanılabilirliğini etkileyebilir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-7.webp",
+      "aciklama": "Soldan sağa üç bina kesiti: doğal havalandırma, mekanik duman tahliyesi ve merdivenin basınçlandırılması.",
+      "genislik": 1400,
+      "yukseklik": 598
+    },
+    {
+      "tip": "p",
+      "vurgu": "Doğal havalandırma",
+      "metin": "uygun açıklık ve hava hareketinden yararlanır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Mekanik duman tahliyesi",
+      "metin": "dumanı ilgili hacimden uzaklaştırmaya hizmet eder."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Basınçlandırma",
+      "metin": "korunacak hacimde basınç farkı oluşturarak duman girişini sınırlandırmayı amaçlar."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu sistemlerin görevleri ve tasarım kriterleri aynı değildir; her otelde üçünün birden zorunlu olduğu anlamına gelmez."
+    },
+    {
+      "tip": "h2",
+      "id": "basinclandirma-fani-varsa-sistem-uygun-mudur",
+      "metin": "Basınçlandırma fanı varsa sistem uygun mudur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Basınçlandırma, korunması gereken hacimde belirli koşullarda basınç farkı oluşturmayı amaçlar."
+    },
+    {
+      "tip": "p",
+      "metin": "Bir fanın bulunması gerekli performansın sağlandığını kanıtlamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Fan ve ekipman kimliği",
+        "Hava besleme ve dağıtım",
+        "Kontrol ve algılama bağlantıları",
+        "Kapıların sistemle ilişkisi",
+        "Çalışma senaryoları",
+        "Güncel performans testinin kapsamı"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "YGU yeniden tasarım veya yetkili performans testi yapmaz; proje, saha ve muayene kanıtlarını değerlendirir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "TMMOB değerlendirmesinde merdiven havalandırması ve basınçlandırma koşullarında eksiklikler bulunduğu belirtilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "yangini-algilamak-ne-demektir",
+      "metin": "Yangını algılamak ne demektir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın algılama sistemi yangın belirtilerini belirlemek ve gerekli sistem işlevlerini başlatmak için kullanılır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bileşenler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dedektörler",
+        "Manuel ihbar butonları",
+        "Kontrol paneli",
+        "Uyarı cihazları",
+        "Devreler ve bağlantı elemanları"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Cihaz doğru tipte mi?",
+        "Doğru yerde mi?",
+        "Devreye bağlı mı?",
+        "Panelde tanımlı mı?",
+        "Fonksiyonu doğrulanmış mı?",
+        "Gerekli alanların tümü korunuyor mu?"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Kamuya açıklanan incelemelerde algılama ve uyarı sistemlerinin bulunması ile çalışır durumda olması arasındaki fark görülmektedir."
+    },
+    {
+      "tip": "h2",
+      "id": "panel-aciksa-sistem-calisiyor-mu",
+      "metin": "Panel açıksa sistem çalışıyor mu?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-8.webp",
+      "aciklama": "Üç panel ekranı: normal (sistem normal, tüm devreler aktif), alarm (yangın alarmı, ilgili işlevler başlatıldı) ve arıza (devre arızası, teknik bildirim).",
+      "genislik": 1400,
+      "yukseklik": 574
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Normal durum",
+          "metin": "Sistemin belirlenmiş izleme koşullarındaki durumu."
+        },
+        {
+          "baslik": "Alarm durumu",
+          "metin": "Yangın sinyalinin algılanması ve gerekli işlevlerin başlatılması."
+        },
+        {
+          "baslik": "Arıza durumu",
+          "metin": "Bir bölümün beklenen çalışma koşullarını sağlayamamasına ilişkin teknik bildirim."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Sistem gözetimi, ilgili devre ve ekipman durumlarının izlenmesiyle ilişkilidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm fonksiyonunun çalışması, bütün arıza gözetim fonksiyonlarını doğrulamaz."
+    },
+    {
+      "tip": "p",
+      "metin": "YGU, panel durumunu proje ve yetkili test kayıtlarıyla karşılaştırır."
+    },
+    {
+      "tip": "h2",
+      "id": "bir-alarm-sinyali-hangi-sistemleri-etkiler",
+      "metin": "Bir alarm sinyali hangi sistemleri etkiler?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın algılama sistemi onaylı tasarıma göre başka güvenlik sistemleriyle bağlantılı olabilir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-9.webp",
+      "aciklama": "Yangın alarm sinyalinin etkileyebileceği sistemler: kullanıcı uyarısı, asansör yangın senaryoları, duman kontrolü, basınçlandırma, yangın ve duman damperleri, kapı tutma düzenleri, güvenlik ve otomasyon.",
+      "genislik": 1400,
+      "yukseklik": 1137
+    },
+    {
+      "tip": "p",
+      "metin": "Bütün bu bağlantılar her yapıda aynı şekilde bulunmaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Sebep-sonuç matrizi, hangi giriş sinyalinin hangi çıkış işlevini başlatacağını tanımlar."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kontrol sorusu",
+      "metin": "Güncel test kayıtları gerekli bütünleşik sistem davranışlarını kapsıyor mu, yoksa yalnızca tek tek cihazları mı?"
+    },
+    {
+      "tip": "h2",
+      "id": "normal-kullanim-ile-yangin-kullanimi-ayni-degildir",
+      "metin": "Normal kullanım ile yangın kullanımı aynı değildir"
+    },
+    {
+      "tip": "h3",
+      "metin": "Asansör davranışı"
+    },
+    {
+      "tip": "p",
+      "metin": "Asansörlerin yangın sırasındaki davranışı asansör türü ve onaylı tasarıma göre belirlenir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Farklı görevler"
+    },
+    {
+      "tip": "p",
+      "metin": "Normal yolcu asansörleri ile özel yangın güvenliği işlevi bulunan asansörlerin görevleri farklı olabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kullanım amacı",
+        "Algılama sistemiyle ilişki",
+        "Gerekli yangın kontrol işlevleri",
+        "Elektrik beslemesi",
+        "Güncel fonksiyon ve entegrasyon testleri"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Normal kullanımda çalışması, yangın senaryosunda gerekli davranışı kanıtlamaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Grand Kartal Oteli’ne ilişkin teknik raporlarda asansörler ile algılama sistemi entegrasyonu değerlendirilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "sprinkler-sisteminin-koruma-kapsami",
+      "metin": "Sprinkler sisteminin koruma kapsamı"
+    },
+    {
+      "tip": "p",
+      "metin": "Yağmurlama sisteminin güvenlik işlevi, korunması gereken alanların uygun biçimde kapsanmasına bağlıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Sahadaki başlıkları saymak tek başına yeterli değildir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-10.webp",
+      "aciklama": "Kat planında yağmurlama başlıkları ve her başlığın koruduğu alanı gösteren daireler.",
+      "genislik": 1400,
+      "yukseklik": 2232
+    },
+    {
+      "tip": "h3",
+      "metin": "Proje-saha-kanıt kontrol noktaları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Onaylı sistem projesi",
+        "Korunacak alanlar",
+        "Başlıkların sahadaki konumu",
+        "Sonradan oluşmuş engeller",
+        "Ekipman kimliği",
+        "Vana ve su beslemesi",
+        "Güncel muayene ve test kayıtları"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "YGU hidrolik tasarımı yeniden yapmaz; mevcut saha düzeninin geçerli projeyle uyumunu ve performans kanıtlarını değerlendirir."
+    },
+    {
+      "tip": "h2",
+      "id": "bir-dolabin-duvarda-bulunmasi-yeterli-midir",
+      "metin": "Bir dolabın duvarda bulunması yeterli midir?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Temel bilgi"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın dolapları ve sabit boru tesisatları, tasarım koşullarına göre yangına müdahale amacıyla su kullanımını destekler."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Onaylı projedeki konum",
+        "Dolap ve hortumun fiziksel durumu",
+        "Vana ve bağlantılar",
+        "Su kaynağı",
+        "İşletme durumu",
+        "Güncel performans ve muayene kayıtları"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Meslek odalarının raporunda yangın dolapları, su kaynağı ve sabit boru tesisatı bakımından eksiklikler değerlendirilmektedir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Dolap, boru tesisatı ve su kaynağı gerekli güvenlik işlevini birlikte oluşturur."
+    },
+    {
+      "tip": "h2",
+      "id": "su-deposu-varsa-su-beslemesi-dogrulanmis-midir",
+      "metin": "Su deposu varsa su beslemesi doğrulanmış mıdır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Sulu söndürme sistemlerinde su kaynağı, boru ağı, pompa grubu ve kontrol elemanları birbiriyle ilişkilidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Depo bulunması gerekli kullanılabilir suyun mevcut olduğunu tek başına kanıtlamaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-11.webp",
+      "aciklama": "Yangın pompa odası: su kaynağı, pompa grubu, kontrol elemanları ve dağıtım ağı.",
+      "genislik": 1400,
+      "yukseklik": 717
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Geçerli projedeki kaynak",
+        "Kullanılabilir kapasite",
+        "Mevcut su seviyesi",
+        "Besleme bağlantıları",
+        "Vana ve izleme düzenleri",
+        "Pompa ve tesisat performans kanıtları"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Önemli",
+      "metin": "YGU yeni depo kapasitesi veya pompa çalışma noktası hesaplamaz; geçerli tasarım, saha ve kanıtların uyumunu değerlendirir."
+    },
+    {
+      "tip": "h2",
+      "id": "cikis-var-ama-gorulebiliyor-mu",
+      "metin": "Çıkış var ama görülebiliyor mu?"
+    },
+    {
+      "tip": "p",
+      "metin": "Acil aydınlatma ve acil yönlendirme farklı işlevlere sahiptir."
+    },
+    {
+      "tip": "p",
+      "metin": "Acil aydınlatma kaçış güzergâhlarının görülebilirliğini destekler."
+    },
+    {
+      "tip": "p",
+      "metin": "Acil yönlendirme uygun çıkış yönünün belirlenmesine yardımcı olur."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projede yerleşim",
+        "Gerekli alanların kapsanması",
+        "Cihazların durumu",
+        "Acil enerji beslemesi",
+        "Çalışma süresi",
+        "İşaretlerin doğruluğu",
+        "Fonksiyon ve süre testleri"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Grand Kartal Oteli hakkındaki teknik değerlendirmelerde acil aydınlatma ve yönlendirme eksiklikleri bildirilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "sondurme-cihazinin-varligi-yeterli-midir",
+      "metin": "Söndürme cihazının varlığı yeterli midir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Taşınabilir söndürme cihazları uygun koşullarda başlangıç aşamasındaki yangınlara müdahale için kullanılır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "İşlev;",
+      "metin": "tehlikeye uygun tür, uygun konum, erişilebilirlik, fiziksel durum, güncel bakım ve kullanıcı eğitimi koşullarına bağlıdır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Teknik sınır:",
+      "metin": "Taşınabilir cihazlar gerektiğinde otomatik söndürme sistemlerinin yerine geçmez."
+    },
+    {
+      "tip": "p",
+      "metin": "Müdahale, kişilerin güvenli tahliyesini geciktirmemelidir."
+    },
+    {
+      "tip": "p",
+      "metin": "TBMM'ye sunulan inceleme sonuçlarında taşınabilir söndürücülerin erişilebilirliği ve uygunluğu bakımından eksiklikler belirtilmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "yangina-disaridan-mudahale-kosullari",
+      "metin": "Yangına dışarıdan müdahale koşulları"
+    },
+    {
+      "tip": "p",
+      "metin": "Bina çevresinin itfaiye araçlarının erişim ve müdahale ihtiyaçlarını karşılaması yangın güvenliğinin önemli unsurudur."
+    },
+    {
+      "tip": "p",
+      "metin": "Eğimli arazi, çevre düzeni, yaklaşma koşulları ve fiziksel engeller erişimi etkileyebilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol alanları"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Onaylı vaziyet planı",
+        "İtfaiye ulaşım yolları",
+        "Araç yaklaşma ve manevra koşulları",
+        "Su verme bağlantıları",
+        "Bağlantıların erişilebilirliği",
+        "Sonradan oluşmuş engeller"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "TMMOB değerlendirmesinde çevresel müdahale erişimi ve su bağlantıları bakımından sorunlar belirtilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vaka tek bir ekipman arızası mıydı, yoksa birbirine bağlı yangın güvenliği katmanlarının birlikte değerlendirilmesi gereken bir sistem problemi miydi?"
+    },
+    {
+      "tip": "h2",
+      "id": "teknik-sistemler-isletme-organizasyonuyla-tamamlanir",
+      "metin": "Teknik sistemler işletme organizasyonuyla tamamlanır"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın güvenliği sistemleri bakım ve kontrolün yanı sıra doğru işletme organizasyonu gerektirir."
+    },
+    {
+      "tip": "h3",
+      "metin": "İşletme organizasyonu"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Güncel acil durum planı",
+        "Görevli ekipler",
+        "Personel eğitimi",
+        "Uyarı ve haberleşme",
+        "Misafir bilgilendirmesi",
+        "Tahliye organizasyonu, tatbikat ve değerlendirme kayıtları"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Planın dosyada bulunması, personelin görevlerini bildiğini veya uygulamanın doğrulandığını göstermez."
+    },
+    {
+      "tip": "p",
+      "metin": "TBMM komisyonuna sunulan iş müfettişi değerlendirmelerinde planın güncelliği, ekip görevlendirmeleri ve eğitim konularında eksiklikler bildirilmiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kontrolü ile iş güvenliği uzmanının 6331 sayılı Kanun kapsamındaki görevleri karıştırılmamalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "belge-adi-degil-belgenin-kaniti-onemlidir",
+      "metin": "Belge adı değil, belgenin kanıtı önemlidir"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Bakım kaydı:",
+      "metin": "gerçekleştirilen bakım işlemleri."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Fonksiyon test kaydı:",
+      "metin": "belirli cihaz veya sistem işlevlerinin test edilmesi."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Performans test kaydı:",
+      "metin": "gerekli performans özelliklerinin değerlendirilmesi."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Periyodik muayene raporu:",
+      "metin": "muayene kapsamındaki inceleme ve sonuçlar."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kanıt kapsamı",
+        "Bakım kaydı",
+        "Fonksiyon test kaydı",
+        "Performans test kaydı",
+        "Periyodik muayene raporu"
+      ],
+      "satirlar": [
+        [
+          "Tarih",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "Kapsam",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "Düzenleyici",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "Ekipman kimliği",
+          "✓",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "Test yöntemi ve sonucu",
+          "—",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "Açık kusurlar",
+          "—",
+          "—",
+          "✓",
+          "✓"
+        ],
+        [
+          "Mevcut sistemle uyum",
+          "—",
+          "—",
+          "✓",
+          "✓"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bir bakım formu bütün performans ve entegrasyon testlerinin tamamlandığını kendiliğinden kanıtlamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kontrol",
+      "metin": "Tarih; kapsam; düzenleyici; ekipman kimliği; test yöntemi ve sonucu; açık kusurlar; mevcut sistemle uyum."
+    },
+    {
+      "tip": "h2",
+      "id": "eski-bina-yangin-guvenliginden-muaf-degildir",
+      "metin": "Eski bina, yangın güvenliğinden muaf değildir"
+    },
+    {
+      "tip": "p",
+      "metin": "Olayın değerlendirilmesinde olay tarihinde geçerli mevzuat ve yapının ruhsat geçmişi önemlidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Mevcut bina statüsü bütün güvenlik tedbirlerinden muafiyet anlamına gelmez."
+    },
+    {
+      "tip": "h3",
+      "metin": "Neler yapılmalı?"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Ruhsat ve kullanım geçmişini belirle.",
+          "metin": ""
+        },
+        {
+          "baslik": "Uygulanabilir mevcut bina hükümlerini ve kullanım değişikliğini değerlendir.",
+          "metin": ""
+        },
+        {
+          "baslik": "Sistem gerekliliklerini ayrı ayrı sapta.",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek"
+    },
+    {
+      "tip": "p",
+      "metin": "Mevcut binalara ilişkin yağmurlama hükümlerinde, ikiden fazla katlı ve yatak kapasitesi 200'ü aşan oteller için yağmurlama sistemi zorunluluğu öngörülmektedir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu kriter, bütün gerekliliklerin yalnızca yatak sayısından oluştuğu anlamına gelmez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Önemli ayrım",
+      "metin": "2025 olayının değerlendirilmesi ile daha sonraki YGU kontrol usulleri ayrı tutulmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "once-kontrolun-dayanagini-belirle",
+      "metin": "Önce kontrolün dayanağını belirle"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yapının onaylı kullanım amacı, geçerli mimari ve yangın güvenliği projeleri, ruhsat ve revizyon geçmişi ile uygulanabilir mevzuat kriterlerini belirle.",
+          "metin": ""
+        },
+        {
+          "baslik": "Sahadaki gerçek yapı, mevcut kullanım ve sistemleri incele.",
+          "metin": ""
+        },
+        {
+          "baslik": "Güncel muayene ve test kayıtlarının kapsamını değerlendir.",
+          "metin": ""
+        },
+        {
+          "baslik": "Uygulanabilir kriterlere göre sonuçları raporla.",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı proje referansının eksikliği sıradan cihaz uygunsuzluğu değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Fiilî kullanımın belgelenmiş kullanımdan farklı olması kontrolün temel dayanağını etkileyebilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu eğitim dosyasında otelin özgün onaylı yangın projeleri bulunmadığından gerçek proje-saha karşılaştırmasının tamamlandığı iddia edilmemektedir."
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-sistem-hangi-kanitla-degerlendirilir",
+      "metin": "Hangi sistem, hangi kanıtla değerlendirilir?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sistem",
+        "Proje referansı",
+        "Saha incelemesi",
+        "Teknik kanıt"
+      ],
+      "satirlar": [
+        [
+          "Kaçış düzeni",
+          "Mimari ve yangın projesi",
+          "Güzergâh ve çıkışlar",
+          "İlgili kontrol belgeleri."
+        ],
+        [
+          "Yangın kapıları",
+          "Konum ve gerekli nitelik",
+          "Kimlik ve fiziksel durum",
+          "Performans belgeleri."
+        ],
+        [
+          "Yangın bölmeleri",
+          "Bölme sınırları",
+          "Açıklıklar ve geçişler",
+          "Uygulama belgeleri."
+        ],
+        [
+          "Algılama",
+          "Cihaz ve sistem düzeni",
+          "Cihaz varlığı ve kimliği",
+          "Fonksiyon ve entegrasyon testleri."
+        ],
+        [
+          "Yağmurlama",
+          "Mekanik proje",
+          "Koruma kapsamı ve ekipman",
+          "Muayene ve performans kayıtları."
+        ],
+        [
+          "Duman kontrolü",
+          "Sistem tasarımı",
+          "Ekipman ve fiziksel düzen",
+          "Gerekli performans testleri."
+        ],
+        [
+          "Yangın su kaynağı",
+          "Tasarım kapasitesi",
+          "Sistem ve su seviyesi",
+          "Test ve muayene kayıtları."
+        ],
+        [
+          "Acil aydınlatma",
+          "Yerleşim ve besleme",
+          "Cihazlar ve durum",
+          "Fonksiyon ve süre testleri."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Her satır ilgili yapıya uygulanabilir koşullara göre değerlendirilir."
+    },
+    {
+      "tip": "h2",
+      "id": "eksik-calismiyor-ve-dogrulanamiyor-ayni-sey-degildir",
+      "metin": "Eksik, çalışmıyor ve doğrulanamıyor aynı şey değildir"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Gerekli sistemin bulunmaması",
+          "metin": "Gerekliliği geçerli proje veya mevzuatla belirlenen sistem sahada yoktur."
+        },
+        {
+          "baslik": "Mevcut sistemin işlevsel olmaması",
+          "metin": "Sistem vardır ancak gerekli işlevini yerine getiremediği belirlenmiştir."
+        },
+        {
+          "baslik": "Performansın doğrulanamaması",
+          "metin": "Sistem vardır fakat yeterli teknik kanıt sunulmamıştır."
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kanıt yetersizliği sistemin kesinlikle çalışmadığını göstermez; ancak kanıtsız biçimde uygun kabul edilmesine de dayanak olmaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Denetim ve inceleme kayıtlarında bulunmayan sistemler ile mevcut fakat faal olmayan sistemler ayrı ele alınmıştır."
+    },
+    {
+      "tip": "h2",
+      "id": "somut-tespit-ve-teknik-dayanak",
+      "metin": "Somut tespit ve teknik dayanak"
+    },
+    {
+      "tip": "p",
+      "metin": "Aşağıdaki ifadeler YGU eğitim örnekleridir; Grand Kartal Oteli’ne ait gerçek YGU raporu değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1 — Otomatik yağmurlama sistemi"
+    },
+    {
+      "tip": "p",
+      "metin": "Yapı için uygulanabilir gereklilik, geçerli yapı bilgileri ve mevzuat üzerinden belirlenmiştir. Sistemin mevcut saha uygulamasında bulunmadığı tespit edilmiştir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2 — Yangın algılama ve uyarı"
+    },
+    {
+      "tip": "p",
+      "metin": "İncelenen teknik kayıtlarda gerekli fonksiyonların yerine getirilemediği belirtilmiştir; kapsam ve mevcut sistemle ilişki raporda açıklanmıştır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 3 — Yangın kapısı performansı"
+    },
+    {
+      "tip": "p",
+      "metin": "Geçerli projede öngörülen yangına dayanım ve duman sızdırmazlık niteliklerini doğrulayacak yeterli teknik kanıt sunulamamıştır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç",
+      "metin": "Gözlem, belge, teknik değerlendirme ve takip ihtiyacı birbirinden ayrılmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "tespit-edilen-eksiklik-giderildi-mi",
+      "metin": "Tespit edilen eksiklik giderildi mi?"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın güvenlik raporu",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idarenin işlemi ve gerektiğinde süre vermesi",
+          "metin": ""
+        },
+        {
+          "baslik": "Eksikliklerin giderilmesi",
+          "metin": ""
+        },
+        {
+          "baslik": "Teknik kanıtların sunulması",
+          "metin": ""
+        },
+        {
+          "baslik": "Uygunluk kontrolü",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yeni sistem kurulmuş olması veya eksikliğin giderildiğinin bildirilmesi, gerekli doğrulamanın tamamlandığını tek başına göstermez."
+    },
+    {
+      "tip": "p",
+      "metin": "YGU ilgili idarenin yerine nihai idari onay veya ret kararı vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "uygulama-1",
+      "metin": "Uygulama 1"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/002-12.webp",
+      "aciklama": "Üstte yangın tesisatının işlendiği kat planı, altta sahadaki pompa odası; ikisi karşılaştırma için birbirine bağlanmıştır.",
+      "genislik": 1400,
+      "yukseklik": 1635
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Onaylı proje, sahadaki mevcut düzenle karşılaştırılır.",
+        "Farklılıklar tek başına sistemin performansını kanıtlamaz.",
+        "Güncel test ve muayene kayıtları ayrıca değerlendirilir."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "uygulama-2",
+      "metin": "Uygulama 2"
+    },
+    {
+      "tip": "p",
+      "metin": "Bakım, test ve muayene kayıtları ekipmanın güncel durumunu gösterir."
+    },
+    {
+      "tip": "p",
+      "metin": "Kayıt kapsamı, sahadaki sistemle eşleştirilmelidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik kanıt, doğrulama ihtiyacını açık bırakır."
+    },
+    {
+      "tip": "h2",
+      "id": "uygulama-3",
+      "metin": "Uygulama 3"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Bulgu kaydı",
+          "metin": "Bir bulgu, proje ve saha koşullarıyla birlikte kayda alınır."
+        },
+        {
+          "baslik": "Düzeltme",
+          "metin": "Düzeltme adımı sorumlu ve kanıtla ilişkilendirilir."
+        },
+        {
+          "baslik": "Doğrulama",
+          "metin": "Tamamlanma, doğrulama kaydıyla gösterilir."
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangın güvenliği tek bir ekipmanın varlığıyla doğrulanmaz.",
+        "Proje, fiilî durum ve güncel kanıt birlikte incelenir.",
+        "Sınırlar ve belirsizlikler açıkça belirtilir."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "teknik-kanit-nasil-guncel-tutulur",
+      "metin": "Teknik kanıt nasıl güncel tutulur?"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Bakım, test ve muayene kayıtları düzenli olarak toplanır.",
+        "Kayıtlar ilgili sistem ve ekipmanla eşleştirilir.",
+        "Değişiklikler ve doğrulamalar tarihleriyle izlenir."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-ve-kanitin-son-kontrolu",
+      "metin": "Proje, saha ve kanıtın son kontrolü"
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Proje",
+          "metin": "Onaylı proje ile mevcut uygulama karşılaştırılır."
+        },
+        {
+          "baslik": "Saha",
+          "metin": "Kontrol bulguları kayıtlarla desteklenir."
+        },
+        {
+          "baslik": "Kanıt",
+          "metin": "Açık kalan konular takip için işaretlenir."
+        }
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "kaynaklarin-kullanim-siniri",
+      "metin": "Kaynakların kullanım sınırı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kaynaklar, kendi kapsamları içinde değerlendirilir.",
+        "Teknik tespitler ile adli veya hukuki sonuçlar birbirinden ayrılır.",
+        "Eksik bilgi, kesin sonuç gibi sunulmaz."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kaynakların kapsamı, teknik değerlendirme ile sınırlıdır."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "TMMOB Elektrik, İnşaat, Makina Mühendisleri ve Mimarlar Odaları, Grand Kartal Otel Yangını Raporu, Şubat 2025."
+    },
+    {
+      "metin": "TBMM Kartalkaya otel yangını araştırma komisyonu, 4 Mart 2025 toplantısı."
+    },
+    {
+      "metin": "Bolu Belediyesi İtfaiye Müdürlüğü denetimi, 16 Aralık 2024 (bilirkişi raporunda aktarıldığı kapsamda)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik (19 Aralık 2007, RG 26735); Bina Yangın Yönetmeliği (27 Kasım 2026, RG 33443)."
+    }
+  ],
+  "not": "Teknik değerlendirmeler ilgili mevzuat, proje ve güncel belgelere dayanır. Vaka içeriği eğitim amacıyla sunulur. Gerçek yapı için yetkili uzman değerlendirmesi gerekir. Teknik eğitim içeriği, yetkili incelemenin yerini tutmaz."
+}

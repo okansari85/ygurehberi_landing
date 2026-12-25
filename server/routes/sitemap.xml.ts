@@ -5,7 +5,7 @@ import { SITE, SUREC, CALISMA_ALANLARI, ANA_CALISMA, VAKALAR, REHBERLER, SEVIYEL
 import { KONULAR } from '../../data/konular'
 import { GOREVLER_SAYFA } from '../../data/gorevler'
 import { MAKALELER } from '../../data/makaleler'
-import { VAKA_SAYFA } from '../../data/vakalar'
+import { VAKA_SAYFA, vakaYolu } from '../../data/vakalar'
 import { YGU_KATEGORILER, YGU_MAKALELER, kategoriMakaleleri, konuYolu } from '../../data/yguBilgi'
 import { EGITIM_MAKALELERI, EGITIM_BILGILERI, EGITIM_YAYIN, EGITIM_ASIL_SAYFA, egitimMakaleYolu } from '../../data/egitim'
 
@@ -31,9 +31,10 @@ const SAYFALAR: Sayfa[] = [
   },
   {
     yol: '/vakalarla-ogren',
-    guncelleme: '2026-10-18',
+    guncelleme: VAKA_SAYFA.liste.map((v) => v.yayin ?? '').sort().at(-1) || '2026-10-18',
     gorseller: ['vakalar-hero', ...VAKA_SAYFA.liste.map((v) => v.gorsel)]
   },
+  ...VAKA_SAYFA.liste.flatMap((v) => (v.yol ? [{ yol: vakaYolu(v)!, guncelleme: v.yayin!, gorseller: [v.gorsel] }] : [])),
   {
     yol: '/calisma-alanlari',
     guncelleme: '2026-11-01',

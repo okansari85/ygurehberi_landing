@@ -1,6 +1,6 @@
 // Vakalarla Öğren sayfası (/vakalarla-ogren). Metinler, sıra ve görseller kullanıcının 18 Ekim 2026 tasarımından BİREBİR
 // (kullanıcı: "yazılar veriler resimler aynen"). Görseller tasarım görselinden kesildi (public/img/vaka-*.webp, vakalar-hero.webp).
-// Detay sayfası yok (kullanıcı vaka ayrıntı sayfası istemedi); kartlar bağlantısız. Süzgeç etiketleri tasarımda yok, içerikten atandı.
+// `yol` olan kart kendi sayfasına gider (/vakalarla-ogren/<yol>, gövde data/vakaIcerik.ts; kullanıcı 25 Aralık 2026). Süzgeç etiketleri tasarımda yok, içerikten atandı.
 import type { Ikon } from './icerik'
 
 export type VakaEtiket = 'pompa' | 'alarm' | 'kacis' | 'tadilat' | 'denetim' | 'sprinkler' | 'depolama' | 'kapi'
@@ -17,7 +17,9 @@ export const VAKA_SUZGECLER: { id: VakaEtiket; ad: string; ikon: Ikon; ek?: bool
   { id: 'kapi', ad: 'Yangın Kapıları', ikon: 'kapi', ek: true }
 ]
 
-export type VakaKart = { no: string; baslik: string; yer: string; ozet: string; gorsel: string; alt: string; etiketler: VakaEtiket[] }
+export type VakaKart = { no: string; baslik: string; yer: string; ozet: string; gorsel: string; alt: string; etiketler: VakaEtiket[]; yol?: string; yayin?: string }
+
+export const vakaYolu = (v: VakaKart) => (v.yol ? `/vakalarla-ogren/${v.yol}` : undefined)
 
 export const VAKA_SAYFA = {
   baslik: 'Gerçek Vakalarla',
@@ -36,12 +38,14 @@ export const VAKA_SAYFA = {
     {
       no: '01', baslik: 'Projede Dizel Yedek Pompa, Sahada İkinci Elektrikli Pompa: Hangi Sistem Geçerli?', yer: 'Türkiye',
       ozet: 'Onaylı projede dizel yedek pompa öngörülmesine rağmen sahada ikinci bir elektrikli pompa bulunması durumunda hangi sistemin geçerli olduğu ve nasıl değerlendirileceği ele alınmaktadır.',
-      gorsel: 'vaka-dizel-pompa', alt: 'Yangın pompası dairesinde kırmızı pompalar ve borular', etiketler: ['pompa', 'denetim']
+      gorsel: 'vaka-dizel-pompa', alt: 'Yangın pompası dairesinde kırmızı pompalar ve borular', etiketler: ['pompa', 'denetim'],
+      yol: 'yangin-pompasi-proje-saha-farki', yayin: '2026-12-25'
     },
     {
       no: '02', baslik: 'Grand Kartal Otel Yangını: Mevcut Yapıda Yangın Güvenliği Tedbirleri Nerede Koptu?', yer: 'Kartalkaya / Bolu, 2025',
       ozet: "Grand Kartal Otel'de meydana gelen yangın, mevcut yapıda yangın güvenliği tedbirlerinin hangi aşamalarda yetersiz kaldığını, bilirkişi raporları ve yargı süreci üzerinden incelemektedir.",
-      gorsel: 'vaka-grand-kartal-yangin', alt: 'Karlı dağlar önünde yanmış otel binası', etiketler: ['kacis', 'denetim']
+      gorsel: 'vaka-grand-kartal-yangin', alt: 'Karlı dağlar önünde yanmış otel binası', etiketler: ['kacis', 'denetim'],
+      yol: 'grand-kartal-otel-yangini', yayin: '2026-12-25'
     },
     {
       no: '03', baslik: 'Gayrettepe Gece Kulübü Yangını: Tadilat, Kullanım ve Kaçış Güvenliği Aynı Anda Değişirse Ne Olur?', yer: 'İstanbul, 2024',
@@ -71,7 +75,8 @@ export const VAKA_SAYFA = {
     {
       no: '08', baslik: 'Yangın Kapısı Raporu Var; Ama Raporun Kendisi 8 Kapıda Kusur Söylüyor', yer: 'Complete Care at Holiday City – Vaka 198',
       ozet: 'Yangın kapıları için hazırlanmış raporun, 8 kapıda kusur tespit etmesine rağmen yapının genel uygunluğunun nasıl değerlendirileceği ele alınmaktadır.',
-      gorsel: 'vaka-yangin-kapisi', alt: 'Üzerinde Yangın Kapısı yazan çelik kapı', etiketler: ['kapi', 'denetim']
+      gorsel: 'vaka-yangin-kapisi', alt: 'Üzerinde Yangın Kapısı yazan çelik kapı', etiketler: ['kapi', 'denetim'],
+      yol: 'yangin-kapisi-raporu-8-kapida-kusur', yayin: '2026-12-25'
     },
     {
       no: '09', baslik: 'Altı Sprinkler Sisteminden Yalnız İkisi Test Edilmiş: Bu Rapor Tüm Sistemi Kanıtlar mı?', yer: 'LATAM Building 709 – Vaka 211',

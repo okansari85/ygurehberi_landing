@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vakalar-hero.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-dizel-pompa.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-grand-kartal-yangin.webp</image:loc></image:image>
@@ -50,6 +50,21 @@
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yangin-kapisi.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-sprinkler.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-acik-depo.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/yangin-pompasi-proje-saha-farki</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-dizel-pompa.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/grand-kartal-otel-yangini</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-grand-kartal-yangin.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/yangin-kapisi-raporu-8-kapida-kusur</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-yangin-kapisi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/calisma-alanlari</loc>

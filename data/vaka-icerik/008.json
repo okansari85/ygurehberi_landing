@@ -1,0 +1,1079 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Dokuz rapor hazırdı. Sekizi “eksik veya kırık parça var” diyordu."
+    },
+    {
+      "tip": "p",
+      "metin": "New Jersey’de bir bakım evinin yıllık yangın kapısı raporları denetçinin önüne kondu. Kayıt vardı. Denetçi tarihe bakmakla yetinmedi, raporların dördüncü satırını okudu."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/008-1.webp",
+      "aciklama": "Dokuz yangın kapısı raporu: sekizinde 4. satır kırmızıyla işaretli, birinde “?” var. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 835
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "9 kapı için rapor vardı",
+        "8 raporda 4. satır “EVET”",
+        "0 kusur için yazılan açıklama"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Dosyada güncel görünen bir muayene raporu varsa, kapının uygun olduğu kanıtlanmış olur mu?"
+    },
+    {
+      "tip": "p",
+      "metin": "Sayfadaki rapor görselleri temsilîdir. 9 kapıdan biri için 4. satırın nasıl işaretlendiği resmî belgede yazmıyor; bu yüzden “?” ile gösterildi."
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Complete Care at Holiday City, Toms River, New Jersey (ABD). Tek katlı, 1990’larda yapılmış, tamamı sprinkler korumalı bir bakım evi. 180 yatak kapasitesi var, denetim günü 106 kişi kalıyordu."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "1 Mart 2022: Raporların tarihi",
+          "metin": "Tesisin denetçiye sunduğu dokuz yangın kapısı raporu bu tarihi taşıyor."
+        },
+        {
+          "baslik": "30 Haziran 2022: Tesisin sonradan bildirdiği muayene",
+          "metin": "Düzeltme planında yıllık muayenenin bu tarihte bir yüklenici tarafından yapıldığı yazıyor."
+        },
+        {
+          "baslik": "28 Mart 2023: Belge incelemesi",
+          "metin": "Denetçi, bakım müdüründen ve bölge tesis sorumlusundan yıllık kapı muayene kayıtlarını istiyor. Dokuz raporun sekizinde “eksik veya kırık parça var mı?” sorusuna EVET denmiş, açıklama alanı boş bırakılmış."
+        },
+        {
+          "baslik": "29 Mart 2023: Kapanış toplantısı",
+          "metin": "Bulgu, tesis yöneticisine bildiriliyor. Kayıt K 211 (kaçış yolları, genel) başlığı altında açılıyor."
+        },
+        {
+          "baslik": "21 Nisan 2023: Düzeltme planının tamamlanma tarihi",
+          "metin": "Yeni form, eğitim ve yönetici onayı taahhüt ediliyor."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Tesis yetkililerinin açıklaması",
+      "metin": "Bakım müdürü, son muayeneyi kendisinden önceki müdürün yaptığını söyledi. İki yetkili de raporlarda “eksik veya kırık parça” yazdığını fark etmediklerini belirtti."
+    },
+    {
+      "tip": "p",
+      "metin": "Tutanaktaki SS=F derecesi, ABD bakım evi denetim sisteminde yaygın bir eksikliği anlatır: gerçekleşmiş zarar yoktur, asgariden fazla zarar olasılığı vardır."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Vaka tek bir resmî denetim tutanağına dayanıyor. Tutanakta yazanı, bizim yorumumuzu ve bilinmeyeni ayırmadan doğru ders çıkmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Tutanakta yazan"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Raporlar 1 Mart 2022 tarihli.",
+        "9 raporun 8’inde 4. madde “EVET”.",
+        "Bu 8 raporda açıklama alanı boş.",
+        "Yetkililer ek bilgi veremedi.",
+        "Bulgu 8/9 kapı için yazıldı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Tutanakta yazmayan"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Hangi parçanın eksik veya kırık olduğu",
+        "Kapıların numarası ve yeri",
+        "Dokuzuncu kapıda 4. maddenin cevabı",
+        "Parçaların sonradan onarılıp onarılmadığı",
+        "“EVET” işaretinin yanlışlıkla konup konmadığı"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Aynı belgede iki farklı muayene tarihi"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Birinci tarih",
+        "İkinci tarih"
+      ],
+      "satirlar": [
+        [
+          "Tarih",
+          "1 Mart 2022",
+          "30 Haziran 2022"
+        ],
+        [
+          "Nerede geçiyor?",
+          "Denetçinin gördüğü raporlar",
+          "Tesisin düzeltme planı"
+        ],
+        [
+          "Denetim gününe uzaklığı",
+          "392 gün (1 yılı aşmış)",
+          "271 gün (1 yıl dolmamış)"
+        ],
+        [
+          "4. madde sonucu",
+          "8 raporda EVET",
+          "Belgede yazmıyor"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Nasıl okumalıyız?"
+    },
+    {
+      "tip": "p",
+      "metin": "İki tarih birbirini çürütmez; iki ayrı muayene de olabilir. Ama ikinci muayenenin raporu tutanakta değerlendirilmemiş. Elde olmayan rapora dayanarak “kapılar uygundu” da “uygun değildi” de denemez."
+    },
+    {
+      "tip": "h3",
+      "metin": "Proje–saha farkı var mı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Tutanak onaylı projeyle saha arasında bir fark bildirmiyor. Bu vakadaki fark belge ile belgenin sonucu arasındadır: muayene kaydı var, bildirilen kusurun ele alındığını gösteren kayıt yok."
+    },
+    {
+      "tip": "h2",
+      "id": "ters-yonlu-soru",
+      "metin": "Gözden kaçıran form: ters yönlü soru"
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı adı taşıyan ve Iowa eyaletinin yayımladığı bir formda 12 soru var. On soruda “EVET” iyi haberdir. İki soruda ise “EVET” bir uyarıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "No",
+        "Soru (özetlenerek çevrildi)",
+        "“EVET” ne anlama gelir?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Yüzeylerde delik ve kırık yok mu?",
+          "Sorun yok"
+        ],
+        [
+          "2",
+          "Cam, çerçeve ve çıtalar sağlam mı?",
+          "Sorun yok"
+        ],
+        [
+          "3",
+          "Kanat, menteşe, kasa, donanım ve eşik çalışır durumda mı?",
+          "Sorun yok"
+        ],
+        [
+          "4",
+          "Eksik veya kırık parça var mı?",
+          "KUSUR VAR"
+        ],
+        [
+          "5",
+          "Kanat–kasa boşluğu sınır içinde mi?",
+          "Sorun yok"
+        ],
+        [
+          "6",
+          "Kapı altı boşluğu sınır içinde mi?",
+          "Sorun yok"
+        ],
+        [
+          "7",
+          "Kanat tam açıkken bırakılınca tamamen kapanıyor mu?",
+          "Sorun yok"
+        ],
+        [
+          "8",
+          "Çift kanatta kapanma sırası doğru mu?",
+          "Sorun yok"
+        ],
+        [
+          "9",
+          "Kilit dili kapıyı kapalı tutuyor mu?",
+          "Sorun yok"
+        ],
+        [
+          "10",
+          "Çalışmayı engelleyen ek donanım yok mu?",
+          "Sorun yok"
+        ],
+        [
+          "11",
+          "Kapı montajdan sonra değiştirilmiş mi?",
+          "İNCELENMELİ"
+        ],
+        [
+          "12",
+          "Conta ve fitiller kontrol edildi mi?",
+          "Sorun yok"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Tuzak nasıl çalışıyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Formun altındaki kural yalnız “HAYIR” cevaplarının açıklanmasını ister. Bu yüzden 4. maddede işaretlenen “EVET” hem kusuru bildirir hem de açıklama zorunluluğunu doğurmaz. Sütuna yukarıdan aşağı bakan kişi baştan sona “EVET” görür ve raporu temiz sanır."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu bir eğitim çıkarımıdır. Tesisin formunun adı ve 4. maddesi bu formla aynı; ancak tamamının aynı olduğu tutanakta yazmıyor. Kusurun gözden kaçma nedeni olarak kayda geçmiş bir tespit de yok."
+    },
+    {
+      "tip": "h2",
+      "id": "yangin-kapisi-tek-parca-degildir",
+      "metin": "Yangın kapısı tek parça değildir"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın kapısı; kanat, kasa, donanım ve sızdırmazlık parçalarının birlikte çalıştığı bir takımdır. “Eksik parça” bu yüzden yalnız görüntü kusuru sayılamaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/008-2.webp",
+      "aciklama": "Yangın kapısının parçaları: kapatıcı, menteşe, etiket, kanat, kasa, cam ve çıtaları, kilit dili, fitil / conta. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 1060
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Kapatıcı",
+          "metin": "Açılan kanadı geri çeker."
+        },
+        {
+          "baslik": "Menteşe",
+          "metin": "Kanadı taşır, hizada tutar."
+        },
+        {
+          "baslik": "Etiket",
+          "metin": "Kapının kimliğini ve dayanım sınıfını verir."
+        },
+        {
+          "baslik": "Kanat",
+          "metin": "Isı ve alevi geciktirir."
+        },
+        {
+          "baslik": "Kasa",
+          "metin": "Kanadın oturduğu çerçeve. Duvara sıkı bağlanır."
+        },
+        {
+          "baslik": "Cam ve çıtaları",
+          "metin": "Dayanımı kapıyla uyumlu olmalıdır."
+        },
+        {
+          "baslik": "Kilit dili",
+          "metin": "Kanadı kapalı konumda tutar."
+        },
+        {
+          "baslik": "Fitil / conta",
+          "metin": "Kanat ile kasa arasındaki boşluğu kapatır."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Eksik parça",
+        "İlk sonuç",
+        "Yangında etkisi"
+      ],
+      "satirlar": [
+        [
+          "Kapatıcı",
+          "Kapı açık kalır.",
+          "Kanat yerinde olsa da bölme açıktır."
+        ],
+        [
+          "Kilit dili / karşılık",
+          "Kapı kapanır, kapalı tutulmaz.",
+          "Basınç veya hava akımı kanadı aralar."
+        ],
+        [
+          "Fitil / conta",
+          "Kapı kapalıdır, çevresi açıktır.",
+          "Duman kenardan geçer."
+        ],
+        [
+          "Menteşe / vida",
+          "Kanat düşer, sürtünür.",
+          "Kapatıcı çalışsa bile kapı oturmaz."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik parçanın bunlardan hangisi olduğu tutanakta yazmıyor. Tablo, sorunun neden cevapsız bırakılamayacağını gösterir."
+    },
+    {
+      "tip": "h2",
+      "id": "dort-adimda-koruma",
+      "metin": "Kapının koruması dört adımda oluşur"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın kapısı çoğu zaman açılıp kapanan sıradan bir geçittir. Koruma, kapı bırakıldıktan sonra sırayla gerçekleşen dört hareketle ortaya çıkar."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/008-3.webp",
+      "aciklama": "Kapının kapanma sırası: kanat bırakılır, kapatıcı çeker, dil karşılığa girer, boşluk kapanır. Temsilî teknik çizim. Kapı üstten görünüyor.",
+      "genislik": 1600,
+      "yukseklik": 725
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Kanat bırakılır",
+          "metin": "Geçiş biter. Kapı takozla veya eşyayla açık tutulmamalıdır."
+        },
+        {
+          "baslik": "Kapatıcı çeker",
+          "metin": "Yay veya hidrolik düzen kanadı kasaya getirir."
+        },
+        {
+          "baslik": "Dil karşılığa girer",
+          "metin": "Kapı artık itilerek açılmaz, kol gerekir."
+        },
+        {
+          "baslik": "Boşluk kapanır",
+          "metin": "Conta soğuk dumanı, ısıyla şişen fitil sıcak gazı tutar."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Neden tek eksik parça bütün kapıyı etkiler?"
+    },
+    {
+      "tip": "p",
+      "metin": "Zincirin bir halkası koparsa sonrakiler çalışmaz. Kapatıcısı eksik kapıda dil karşılığa ulaşamaz. Dili eksik kapıda conta, kanadı yerinde tutamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Dil kapıyı tutmazsa ne olur?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/008-4.webp",
+      "aciklama": "Solda mandallı, sağda mandalsız kapıda dumanın davranışı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 496
+    },
+    {
+      "tip": "p",
+      "metin": "Sıcak gazın itmesi kanadı açamaz, duman yangın tarafında kalır.",
+      "vurgu": "Mandallı kapı:"
+    },
+    {
+      "tip": "p",
+      "metin": "Isınan gaz genişler, kanadı aralar. Duman üstten yan bölüme geçer, alttan serin hava çekilir.",
+      "vurgu": "Mandalsız kapı:"
+    },
+    {
+      "tip": "h2",
+      "id": "bakim-evinde-kapi",
+      "metin": "Bakım evinde kapı neden daha kritiktir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yatağa bağlı veya yardımla yürüyen kişi binadan hızla çıkarılamaz. İlk hedef çoğu zaman dışarısı değil, aynı kattaki güvenli bölümdür. O bölümü ayıran şey duvar ve kapısıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/008-5.webp",
+      "aciklama": "Yangın bölümündeki hastanın yangın kapısından geçirilerek aynı kattaki güvenli bölüme taşınması. Temsilî teknik çizim. Complete Care binasının gerçek planı değildir.",
+      "genislik": 1600,
+      "yukseklik": 751
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Kapı açık kalırsa",
+          "metin": "Duman koridordan güvenli bölüme geçer. Sığınılacak yer kalmaz."
+        },
+        {
+          "baslik": "Kapı zor açılırsa",
+          "metin": "Yatak ve tekerlekli sandalye geçemez. Tahliye kapıda durur."
+        },
+        {
+          "baslik": "Kapı doğru çalışırsa",
+          "metin": "Personel kişileri bölüm bölüm taşır, zaman kazanır."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Olay kendi ülkesinin kuralıyla değerlendirildi",
+      "metin": "ABD’de sağlık yapılarındaki yangın kapısı takımlarının her yıl NFPA 80’e göre muayene ve test edilmesi istenir. Aynı standart, bulunan kusurun gecikmeden giderilmesini de ister. Tutanak bu iki adımın ikisine de bakıyor: muayene yapıldı mı, sonucu işlendi mi?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Vaka bağlantısı",
+      "metin": "Tesiste 106 kişi kalıyordu. Düzeltme planında “bütün sakinler etkilenebilir” ifadesi var. Buna rağmen kapıların binadaki yeri belgede yazmıyor; bu nedenle hangi bölümün etkileneceğini söyleyemeyiz."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’deki yıllık kapı muayenesi Türkiye’ye doğrudan taşınamaz. Bizdeki dayanak iki dönemde ayrı okunur."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hk. Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Yangın kapısı nedir?",
+          "Kapalı tutulduğunda duman, ısı ve alevi belirli süre geçirmeyen kapı",
+          "Aynı tanıma “kendiliğinden kapanan” ifadesi eklendi"
+        ],
+        [
+          "Yangın duvarındaki kapı",
+          "Duvar süresinin en az yarısı kadar dayanıklı, kendiliğinden kapanır ve duman sızdırmaz",
+          "Duvarla en az aynı süre dayanımlı yangın kapısı"
+        ],
+        [
+          "Kaçış merdiveni ve yangın güvenlik holü kapısı",
+          "Duman sızdırmaz, kendiliğinden kapanır. En az 60 dk; bodruma ve 4’ten fazla kata hizmet ediyorsa 90 dk",
+          "Kat sayısı ve yüksekliğe göre en az 60 veya 90 dk. Koşullar çakışırsa yetkili idareden görüş alınır"
+        ],
+        [
+          "Bakım evi",
+          "300 m²’den büyük yatılan kat en az iki yangın kompartımanına ayrılır veya korunumlu yatay tahliye alanı kurulur",
+          "Aynı yaklaşım sürüyor; eşik yine 300 m²’nin üzeri"
+        ],
+        [
+          "Bakım ve kontrol",
+          "Her sistem, cihaz ve ekipman periyodik kontrol, test ve bakıma tabidir",
+          "Yapı için periyodik kontrol ve yangın güvenlik raporu gelir"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Önce yapının dönemini belirle",
+      "metin": "Yapının hangi hükme tabi olduğu ruhsat tarihine ve geçiş hükümlerine göre belirlenir. Yeni kural eski kapıya kendiliğinden uygulanmaz. Önce onaylı projede kapıdan ne istendiğine bakılır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) kapı kriterleri",
+      "metin": "Kapıda işlevi azaltan sıkışma, gevşeme, paslanma, kırılma, aşınma veya deformasyon olmamalı. Kapı, boşluk kalmadan tam kapanmalı. Kendiliğinden kapanma düzeni çalışmalı."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kapıyı onarmaz, dayanım deneyi yapmaz. Projedeki kapıyı sahada bulur, belgeyle eşleştirir ve üçü arasındaki kopukluğu yazar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Onaylı proje",
+          "metin": "Hangi kapı yangın kapısı? Dayanım süresi ve duman sızdırmazlık isteği ne? Proje kapıyı işaretlemiyorsa kontrolün ölçütü eksiktir."
+        },
+        {
+          "baslik": "Sahadaki kapı",
+          "metin": "Projedeki kapı aynı yerde mi? Etiketi okunuyor mu? Hangi yöne açılıyor? Kapıya numara ver; fotoğrafı numarayla çek."
+        },
+        {
+          "baslik": "Gözle kontrol",
+          "metin": "Kanat bırakılınca kapanıyor mu, dil oturuyor mu? Parça eksik mi, kırık mı? Kapıyı farklı açıklıklardan bırakıp izle."
+        },
+        {
+          "baslik": "Muayene kaydı",
+          "metin": "Raporun numarası bu kapıya mı ait? Her cevap ne anlama geliyor? Ters yönlü soruları ayrı işaretle."
+        },
+        {
+          "baslik": "Rapor",
+          "metin": "Uygun, uygun değil veya doğrulanamadı. Her kararın yanında dayanağı ve fotoğrafı bulunur."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projede yazan ile sahadakini karşılaştırır.",
+        "Raporun sonucunu ve açık kusurunu okur.",
+        "Doğrulanamayanı “uygun” saymaz.",
+        "Tespiti kapı numarası ve kanıtla yazar."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapıyı söküp içindeki malzemeyi araştırmaz.",
+        "Yangın dayanım süresini gözle belirlemez.",
+        "Eksik parçayı kendisi takmaz.",
+        "Muayene kuruluşunun yerine rapor üretmez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "belge-nasil-okunur",
+      "metin": "Test ve muayene belgesi nasıl okunur?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Rapor var mı?” ilk sorudur, son soru değildir. Altı soruyu Complete Care dosyasına uygulayalım."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Soru",
+        "Complete Care dosyasındaki cevap",
+        "Durum"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Hangi kapı? Rapor tek bir kapıyı tanımlıyor mu?",
+          "Dokuz ayrı rapor var. Kapı kimlikleri tutanağa yazılmamış.",
+          "Belirsiz"
+        ],
+        [
+          "2",
+          "Ne zaman? Tarih geçerli dönemin içinde mi?",
+          "1 Mart 2022 tarihli raporlar denetimde 392 günlük.",
+          "Süre aşılmış"
+        ],
+        [
+          "3",
+          "Kim yaptı? Yapan kişi ve yetkinliği belli mi?",
+          "Yetkili, önceki müdürün yaptığını söylüyor. Plan ise yüklenici adı veriyor.",
+          "Netleşmemiş"
+        ],
+        [
+          "4",
+          "Neyi kapsıyor? Hangi parça ve işlevlere bakılmış?",
+          "Form kapıyı madde madde soruyor. Tutanakta yalnız 4. madde aktarılmış.",
+          "Kısmen belli"
+        ],
+        [
+          "5",
+          "Sonuç ne? Cevaplar tek tek okunduğunda ne çıkıyor?",
+          "Sekiz kapıda eksik veya kırık parça bildirilmiş.",
+          "Kusur var"
+        ],
+        [
+          "6",
+          "Kapanış var mı? Kusurun giderildiği gösterilmiş mi?",
+          "Açıklama boş, onarım kaydı sunulmamış.",
+          "Kanıt yok"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Üç ayrı şey, üç ayrı kanıt",
+      "metin": "Raporun varlığı yalnız muayenenin yapıldığını gösterir. Kapının uygunluğunu raporun sonucu, kusurun giderildiğini ise kapanış kaydı gösterir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kapsam hatasını yakalamanın kısa yolu"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Sayıları eşleştir. Projede kaç yangın kapısı varsa o kadar satır veya rapor olmalı.",
+        "Cevabı soruyla birlikte oku. Sütunun tamamının aynı olması iyi haber değildir.",
+        "Boş açıklamaya dur. Kusur bildirip nedenini yazmayan rapor tamamlanmamıştır.",
+        "Sonraki kaydı iste. İş emri, değişen parça ve tekrar muayene aynı kapı numarasını taşımalı."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı kapı için iki farklı cümle kurulabilir. Biri sahada görülen kusuru, öteki belgede eksik kalan kanıtı anlatır. İkisi karıştırılmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Sahada görülen kusur (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "YK-04 numaralı yangın kapısı 90° açıklıktan bırakıldığında kapanmıyor. Kapatıcı kolu yerinde yok.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı kendiliğinden kapanmadığı için iki bölüm arasındaki ayırma sağlanmıyor.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı proje, kat planı: YK-04 yangın kapısı. EK-6 kapı kriterleri: kendiliğinden kapanma, tam kapanma.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı numarasını gösteren genel fotoğraf, kapatıcı yakın çekimi, kapanma denemesinin kaydı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Raporda açık kalan sonuç (Kanıt eksik)"
+    },
+    {
+      "tip": "p",
+      "metin": "YK-07 kapısının muayene raporunda “eksik veya kırık parça” sorusuna EVET denmiş. Açıklama alanı boş, onarım kaydı sunulmadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene kaydı kapının uygunluğunu göstermiyor",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Sahada gözle eksik parça görülmedi. Raporun neyi kastettiği anlaşılamadı; muayeneyi yapandan yazılı açıklama ve gerekiyorsa tekrar muayene gerekir.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene raporu, 4. madde. EK-6 kapı kriterleri.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Raporun ilgili sayfası, kapının güncel fotoğrafları, istenen belgenin yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "“Kapı bozuk” ile “kapının sağlam olduğu gösterilemedi” aynı şey değildir. İkisi de rapora girer, ama ayrı cümleyle."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amaçlıdır. Kapı numaraları kurgusaldır, Complete Care kapılarına ait değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "kusur-nasil-kapanir",
+      "metin": "Sonraki süreç: kusur nasıl kapanır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene döngünün başlangıcıdır. Kusur, aynı kapı yeniden kontrol edilip kaydı eklenince kapanır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Muayene",
+          "metin": "Kusur kapı numarasıyla yazılır"
+        },
+        {
+          "baslik": "İş emri",
+          "metin": "Sorumlu ve tarih belirlenir"
+        },
+        {
+          "baslik": "Onarım",
+          "metin": "Uygun parça takılır, kaydedilir"
+        },
+        {
+          "baslik": "Tekrar kontrol",
+          "metin": "Kapanma ve mandal denenir"
+        },
+        {
+          "baslik": "Kapanış",
+          "metin": "Kayıt aynı dosyaya girer"
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Complete Care dosyasında ilk halka görülüyor. Kırmızı halkaların kaydı tutanakta yok."
+    },
+    {
+      "tip": "h3",
+      "metin": "Tesisin düzeltme planı neyi kapsıyor?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Plan maddesi",
+        "Tutanaktaki durum"
+      ],
+      "satirlar": [
+        [
+          "Yeni ve daha açık bir muayene formu",
+          "Var"
+        ],
+        [
+          "Bakım müdürünün yeni form konusunda eğitilmesi",
+          "Var"
+        ],
+        [
+          "Raporun yöneticiye verilmesi, 12 ay kalite toplantısında izlenmesi",
+          "Var"
+        ],
+        [
+          "Sekiz kapıda neyin eksik veya kırık olduğu",
+          "Belgede yazmıyor"
+        ],
+        [
+          "Parçaların değiştirildiğini gösteren kayıt",
+          "Belgede yazmıyor"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sistem düzeltmesi ile kapı düzeltmesi farklıdır",
+      "metin": "Form ve eğitim, kusurun bir daha gözden kaçmasını önler. Mevcut kusuru kapatmaz. İyi bir düzeltme planı iki soruya birden cevap verir: Bu kapı onarıldı mı? Aynı hata nasıl önlenecek?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen yol"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici düzeltir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-raporu-oku",
+      "metin": "Sen YGU olsaydın? Raporu oku"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir yurtta dört yangın kapısının muayene özeti önünde. Hangi kapılar için ek belge istersin?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kapı",
+        "Yüzeylerde delik, kırık yok mu?",
+        "Eksik veya kırık parça var mı?",
+        "Kanat tam kapanıyor mu?",
+        "Montajdan sonra değiştirilmiş mi?",
+        "Açıklama"
+      ],
+      "satirlar": [
+        [
+          "YK-01",
+          "EVET",
+          "HAYIR",
+          "EVET",
+          "HAYIR",
+          "(boş)"
+        ],
+        [
+          "YK-02",
+          "EVET",
+          "EVET",
+          "EVET",
+          "HAYIR",
+          "(boş)"
+        ],
+        [
+          "YK-03",
+          "EVET",
+          "HAYIR",
+          "EVET",
+          "EVET",
+          "Kol yenilendi, belgesi ektedir"
+        ],
+        [
+          "YK-04",
+          "EVET",
+          "HAYIR",
+          "HAYIR",
+          "HAYIR",
+          "Kapatıcı ayarlandı, tekrar denendi, kapandı"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız YK-04. Tek “HAYIR” kapanma sorusunda.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "YK-02. Kusur bildirilmiş, ne olduğu ve giderildiği yazılmamış.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "YK-02 ve YK-03. İkisinde de “EVET” ters anlam taşıyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Dört kapının da raporu var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kapı",
+        "Gerekçe"
+      ],
+      "satirlar": [
+        [
+          "YK-01",
+          "Olumlu sorular EVET, ters sorular HAYIR. Açıklama gerekmiyor."
+        ],
+        [
+          "YK-02",
+          "Ters soruya EVET denmiş, parça ve onarım bilgisi yok. Açık kusur."
+        ],
+        [
+          "YK-03",
+          "Kolun yenilendiği yazılmış, belgesi eklenmiş. Belge kapıya uygunsa kayıt tamamdır."
+        ],
+        [
+          "YK-04",
+          "Kapanmama kusuru bulunmuş, ayar ve tekrar deneme yazılmış. Kapanış kaydı var."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Cevabı sütundan değil, sorunun yönünden okuma. A “HAYIR” sözcüğüne, C “EVET” sözcüğüne takılır; ikisi de açıklamayı okumaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-rapor-ve-saha",
+      "metin": "Sen YGU olsaydın? Rapor ve saha çelişiyor"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu kez belge ile göz aynı şeyi söylemiyor. Verilere bak, sonra karar ver."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Muayene raporu",
+          "metin": "8 ay önce düzenlenmiş. “Eksik veya kırık parça var mı?”: EVET. Açıklama boş."
+        },
+        {
+          "baslik": "Saha gözlemi",
+          "metin": "Kapı bırakılınca kapanıyor, dil karşılığa giriyor. Gözle eksik parça görünmüyor."
+        },
+        {
+          "baslik": "Yönetici beyanı",
+          "metin": "“Onarılmıştı galiba.” İş emri ve fatura bulunamadı."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Rapora hangisini yazarsın?"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun. Kapı gözümün önünde çalıştı, eski rapor önemsiz.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil. Raporda kusur yazıyor, sahaya bakmaya gerek yok.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun. Yönetici onarıldığını söyledi, beyanı esas alırım.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Gözlemi ve rapordaki açık kusuru ayrı yazar, açıklama veya tekrar muayene kaydı isterim.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "D"
+    },
+    {
+      "tip": "p",
+      "metin": "Gözle bakış fitilin, gizli vidanın veya kilit gövdesinin durumunu göstermeyebilir. Rapordaki kusurun ne olduğu bilinmeden “görmedim” yeterli değildir.",
+      "vurgu": "A neden zayıf?"
+    },
+    {
+      "tip": "p",
+      "metin": "Sekiz aylık rapor bugünkü durumu tek başına kanıtlamaz. Arada onarım yapılmış olabilir, işaret yanlış da konmuş olabilir.",
+      "vurgu": "B neden zayıf?"
+    },
+    {
+      "tip": "p",
+      "metin": "Beyan, kayıt yerine geçmez. “Galiba” sözü kapanış kanıtı değildir.",
+      "vurgu": "C neden zayıf?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilineni ve bilinmeyeni ayırır, eksik kanıtı adıyla ister. Okuyan kişi ne yapılacağını anlar.",
+      "vurgu": "D neden güçlü?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "İki kanıt çeliştiğinde birini susturma. Çelişkiyi yaz ve onu çözecek belgeyi iste."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır; Complete Care tutanağındaki açık kusur durumundan esinlenmiştir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Sağlam olup olmadığı raporun içindedir.",
+      "vurgu": "Rapor, kapının sağlam olduğunu değil; kapıya bakıldığını gösterir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Raporu sütun sütun değil, soru soru oku.",
+        "Kusur bildiren ama açıklaması boş rapor açık iştir.",
+        "Kusur, aynı kapının tekrar kontrol kaydıyla kapanır.",
+        "Görev değiştiğinde açık kusur listesi yeni sorumluya devredilir.",
+        "Görülen kusur ile kanıt eksikliği ayrı cümleyle yazılır."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Birincil kaynak: New Jersey Department of Health / CMS, Statement of Deficiencies and Plan of Correction, Complete Care at Holiday City, Event ID RC4X21, 28–29.03.2023, K 211.",
+      "url": "https://healthapps.nj.gov/facilities/documents/RC4X21.pdf"
+    },
+    {
+      "metin": "CMS, S&C 17-38-LSC, Fire and Smoke Door Annual Testing Requirements in Health Care Occupancies, 28.07.2017."
+    },
+    {
+      "metin": "Iowa Department of Inspections, Appeals and Licensing, Annual Inspection of Swinging Fire Door Assemblies (form; NFPA 80, 2010 esaslı).",
+      "url": "https://dial.iowa.gov/media/7412"
+    },
+    {
+      "metin": "NFPA 80, Standard for Fire Doors and Other Opening Protectives: yıllık muayene ve kusurun gecikmeden giderilmesi (ikincil kaynaklar üzerinden okundu)."
+    },
+    {
+      "metin": "SS=F derecesinin anlamı: CMS bakım evi kapsam–şiddet sınıflaması (ikincil kaynaktan okundu: mylivingchoice.com).",
+      "url": "https://mylivingchoice.com"
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 4, 25, 47, 49, 85."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 4, 25, 47, 49, 133. Yürürlük: 01.01.2028."
+    }
+  ],
+  "not": "Vaka, resmî denetim kaydından eğitim amacıyla hazırlandı. Kişi ve kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara erişim: 25.12.2026."
+}

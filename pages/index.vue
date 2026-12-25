@@ -4,6 +4,9 @@ import {
   SITE, ON_KAYIT, HERO_ETIKETLER, HERO_KART, HERO_SERIT, HIZLI_KARTLAR, SUREC, CALISMA_ALANLARI, ANA_CALISMA,
   YGU_YOLU, ANA_YGU_NEDIR, ANA_GOREVLER, ANA_SERBEST, KONTROL_SURELERI, KONTROL_ARACI, VAKALAR, REHBERLER, YGU_NEDIR, NASIL_OLUNUR
 } from '~/data/icerik'
+import { VAKA_SAYFA, vakaYolu } from '~/data/vakalar'
+
+const vakaSayfasi = (no: string) => vakaYolu(VAKA_SAYFA.liste.find((v) => v.no === no)!)
 import { ANA_EGITIM, EGITIM_REHBERI } from '~/data/egitim'
 
 const sure = (s: string) => s.replace(' Yıl', ' yılda bir')
@@ -308,7 +311,7 @@ onBeforeUnmount(() => window.removeEventListener('resize', uclariGuncelle))
           </div>
           <div class="vaka-alt">
             <span class="etiket">{{ v.etiket }}</span>
-            <h3>{{ v.baslik }}</h3>
+            <h3><NuxtLink v-if="vakaSayfasi(v.no)" :to="vakaSayfasi(v.no)" class="vaka-bag">{{ v.baslik }}</NuxtLink><template v-else>{{ v.baslik }}</template></h3>
             <p>{{ v.altBaslik }}</p>
             <span class="yakinda"><span class="vaka-yer"><Ikon ad="konum" />{{ v.yer }} | <time :datetime="v.tarih">{{ v.tarihMetin }}</time></span><Ikon ad="ok" /></span>
           </div>
@@ -626,10 +629,13 @@ a.hizli-kart:hover .hizli-dugme{background:var(--amber)}
 
 /* VAKALAR */
 .vakalar{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.vaka-kart{overflow:hidden;display:flex;flex-direction:column;color:#111}
+.vaka-bag{color:inherit;text-decoration:none}
+.vaka-bag::after{content:"";position:absolute;inset:0} /* bütün kart tıklanır; fotoğraf atfı üstte kalır */
+.vaka-bag:hover{text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:3px}
+.vaka-kart{position:relative;overflow:hidden;display:flex;flex-direction:column;color:#111}
 .vaka-gorsel{position:relative}
 .vaka-kart img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.vaka-kaynak{position:absolute;right:6px;bottom:6px;font-size:10px;line-height:1.3;color:#fff;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:4px;text-decoration:none}
+.vaka-kaynak{z-index:1;position:absolute;right:6px;bottom:6px;font-size:10px;line-height:1.3;color:#fff;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:4px;text-decoration:none}
 .vaka-alt p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.45}
 .vaka-yer{display:inline-flex;align-items:center;gap:5px}
 .vaka-alt{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}

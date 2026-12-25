@@ -4,7 +4,7 @@ import { HIZLI_KARTLAR, CALISMA_ALANLARI, YGU_YOLU, GOREVLER, SEVIYELER, REHBERL
 import { KONULAR } from '~/data/konular'
 import { konuYolu } from '~/data/yguBilgi'
 import { GOREVLER_SAYFA } from '~/data/gorevler'
-import { VAKA_SAYFA } from '~/data/vakalar'
+import { VAKA_SAYFA, vakaYolu } from '~/data/vakalar'
 import { YGU_KATEGORILER, YGU_MAKALELER, yguKategori } from '~/data/yguBilgi'
 import { EGITIM_REHBERI, EGITIM_MAKALELERI, EGITIM_BILGILERI, egitimMakaleYolu } from '~/data/egitim'
 
@@ -18,7 +18,7 @@ const DIZIN = [
   ...GOREVLER.liste.map((g) => ({ baslik: g.baslik, metin: g.metin, to: '/ygu-hakkinda#gorevler' })),
   ...SEVIYELER.liste.map((s) => ({ baslik: s.ad, metin: s.metin, to: '/ygu-hakkinda#seviyeler' })),
   ...KONTROL_SURELERI.sureler.map((s) => ({ baslik: `${s.sure} — ${s.metin}`, metin: 'Periyodik kontrol süreleri (taslak)', to: '/#kontrol-sureleri' })),
-  ...VAKA_SAYFA.liste.map((v) => ({ baslik: v.baslik, metin: `${v.yer} · ${v.ozet}`, to: '/vakalarla-ogren' })),
+  ...VAKA_SAYFA.liste.map((v) => ({ baslik: v.baslik, metin: `${v.yer} · ${v.ozet}`, to: vakaYolu(v) ?? '/vakalarla-ogren' })),
   ...REHBERLER.liste.map((r) => ({ baslik: r.baslik, metin: 'Kısa rehber', to: '/#rehberler' })),
   ...Object.entries(KONULAR).flatMap(([y, k]) => [
     { baslik: k.baslik, metin: k.aciklama, to: konuYolu(y) },

@@ -1,0 +1,326 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Projede dizel yedek pompa, sahada ikinci elektrikli pompa"
+    },
+    {
+      "tip": "giris",
+      "metin": "Sistem çalışıyor görünüyorsa gerçekten uygun mudur?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/001-1.webp",
+      "aciklama": "Sahadaki yangın pompa odası: jokey pompa, elektrikli ana pompa, sahada eklenen elektrikli yedek pompa ve elektrikli pano.",
+      "genislik": 1600,
+      "yukseklik": 975
+    },
+    {
+      "tip": "h3",
+      "metin": "Projede: Dizel yedek pompa"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bağımsız güç kaynağı",
+        "Elektrik kesintisinden etkilenmez",
+        "Uzun süreli yangın senaryoları için güvenilir çözüm"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Sahada: İkinci elektrikli pompa"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Aynı elektrik kaynağına bağlı",
+        "Elektrik kesintisinde çalışamaz",
+        "Standartlara aykırı olabilir",
+        "Gerçek yedeklilik sağlamaz"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın pompa odasında onaylı proje ile saha düzeninin farklı olduğunun gözlemsel olarak ortaya çıkması."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/001-2.webp",
+      "aciklama": "Pompa odasının saha düzeni: jokey pompa ve iki büyük elektrik motorlu pompa.",
+      "genislik": 1600,
+      "yukseklik": 976
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Q = 100 m³/h",
+        "H = 73 mSS",
+        "P = 25 HP",
+        "n = 3000 rpm"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Onaylı proje"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Ana pompa – 126 m³/h @ 60 mSS – Elektrik motorlu",
+        "Yedek pompa – 126 m³/h @ 60 mSS – Dizel motorlu",
+        "Jokey pompa – 5 m³/h @ 70 mSS"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Sahada"
+    },
+    {
+      "tip": "p",
+      "metin": "İki büyük elektrik motorlu pompa"
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje-saha farkı"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/001-3.webp",
+      "aciklama": "Onaylı proje ile sahadaki pompa grubunun şeması: projede dizel yedek pompa, sahada elektrikli yedek pompa.",
+      "genislik": 1600,
+      "yukseklik": 940
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Proje",
+        "Saha"
+      ],
+      "satirlar": [
+        [
+          "Dizel yedek pompa",
+          "Elektrikli yedek pompa"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kesin tespit",
+      "metin": "Onaylı projedeki pompa grubu ile sahadaki mevcut pompa grubunun tahrik düzeni aynı değildir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Ayrıca incelenecek hususlar",
+      "metin": "Pompa etiketindeki 100 m³/h değeri tek başına pompanın 126 m³/h @ 60 mSS çalışma noktasını sağlayamadığını kanıtlamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Proje-saha uyumsuzluğu ≠ Performansın doğrulanması"
+    },
+    {
+      "tip": "p",
+      "metin": "Tahrik tipi farkı, proje ile saha arasındaki uyumsuzluğu gösterir."
+    },
+    {
+      "tip": "p",
+      "metin": "Pompa performansı ayrıca güncel teknik kanıtla doğrulanmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "teknik-onem",
+      "metin": "Teknik önem"
+    },
+    {
+      "tip": "h3",
+      "metin": "Ekipman yedekliliği ≠ Enerji kaynağı yedekliliği"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/001-4.webp",
+      "aciklama": "Ekipman yedekliliği (iki pompa) ile enerji kaynağı yedekliliğinin (elektrik ve dizel) karşılaştırması.",
+      "genislik": 1600,
+      "yukseklik": 874
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Ekipman yedekliliği",
+        "Enerji kaynağı yedekliliği"
+      ],
+      "satirlar": [
+        [
+          "İki pompa bulunması",
+          "Elektrik + dizel gibi farklı enerji kaynakları"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı şey değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Pompa performans eğrisi"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/001-5.webp",
+      "aciklama": "Pompa eğrisi, sistem eğrisi ve çalışma noktası; yatay eksen debi (m³/h), dikey eksen basma yüksekliği (m). Örnek değerler temsilîdir.",
+      "genislik": 1600,
+      "yukseklik": 1187
+    },
+    {
+      "tip": "p",
+      "metin": "Sistem eğrisi ile pompa eğrisinin kesişimidir. (Örnek değerler temsilîdir.)",
+      "vurgu": "Çalışma noktası:"
+    },
+    {
+      "tip": "p",
+      "metin": "Etiket değeri ≠ tek başına gerçek çalışma noktası sonucu"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir pompanın performansı yalnız etiket değeri üzerinden kesin olarak değerlendirilemez. Pompa eğrisi ve uygun test sonucu birlikte değerlendirilmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolde onaylı yangın güvenliği projeleri, sahadaki mevcut uygulama ve güncel periyodik muayene kayıtları birlikte değerlendirilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Onaylı proje",
+          "metin": ""
+        },
+        {
+          "baslik": "Saha gözlemi",
+          "metin": ""
+        },
+        {
+          "baslik": "Ekipman kimliği",
+          "metin": ""
+        },
+        {
+          "baslik": "Güncel muayene / test kanıtı",
+          "metin": ""
+        },
+        {
+          "baslik": "Rapor",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kontrol listesi"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "pompa sayısı",
+        "tahrik tipi",
+        "görünür etiket bilgisi",
+        "proje-saha eşleşmesi",
+        "güncel muayene/test kaydı"
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU ne yapmaz?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "yeni pompa seçmez",
+        "hidrolik hesabı yeniden yapmaz",
+        "kendi başına debi/basınç performans testi yapmaz",
+        "daha iyi sistem diyerek proje farkını yok saymaz"
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "h3",
+      "metin": "Bulgu 1 — Proje-saha uyumsuzluğu"
+    },
+    {
+      "tip": "not",
+      "etiket": "Tahrik farkı",
+      "metin": "Onaylı yangın söndürme projesinde yedek yangın pompası dizel motorlu olarak gösterilmiş olmasına rağmen sahada mevcut yedek pompanın elektrik motorlu olduğu gözlemsel olarak tespit edilmiştir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bulgu 2 — Performansın doğrulanması"
+    },
+    {
+      "tip": "p",
+      "metin": "Mevcut yangın pompasının projede öngörülen çalışma noktasındaki performansını doğrulayan güncel test/muayene kaydı ayrıca değerlendirilmelidir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Tespit",
+          "metin": ""
+        },
+        {
+          "baslik": "Yangın güvenlik raporu",
+          "metin": ""
+        },
+        {
+          "baslik": "Düzeltme",
+          "metin": ""
+        },
+        {
+          "baslik": "Kanıt",
+          "metin": ""
+        },
+        {
+          "baslik": "Uygunluk kontrolü",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Sistemin çalışıyor olması, projeye uygun olduğu anlamına gelmez."
+    },
+    {
+      "tip": "p",
+      "metin": "Projeden farklı olması da tek başına performansının yetersiz olduğunu kanıtlamaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Proje, saha ve kanıt arasındaki ilişkiyi doğrular.",
+      "vurgu": "YGU tahmin etmez."
+    }
+  ],
+  "kaynaklar": [],
+  "not": ""
+}

@@ -272,8 +272,9 @@ export const KONTROL_ARACI = {
 
 // Gerçek vakalar: başlık/alt başlık/yer/tarih/özet kullanıcının 14 Ekim metinlerinden (değiştirilmez, uydurulmaz).
 // Görseller: Grand Kartal = Commons CC BY-SA 3.0 (atıf zorunlu), Gayrettepe = Commons kamu malı (VOA Türkçe),
-// Davutpaşa = temsili (telifsiz gerçek fotoğraf yok). Kartlar bağlantısız; detay sayfası istenmedi.
+// Davutpaşa = temsili (telifsiz gerçek fotoğraf yok). `no`: data/vakalar.ts'deki vaka; sayfası varsa kart oraya gider.
 export type Vaka = {
+  no: string
   etiket: string; baslik: string; altBaslik: string; yer: string; tarih: string; tarihMetin: string; ozet: string
   gorsel: string; alt: string; kaynak: string; kaynakUrl?: string
 }
@@ -284,7 +285,7 @@ export const VAKALAR = {
   metin: "Dünyada ve Türkiye'de yaşanmış yangınları, teknik bakış açısıyla inceliyor, hatalardan dersler çıkarıyoruz.",
   liste: [
     {
-      etiket: 'Konaklama Tesisi', baslik: 'Grand Kartal Otel Yangını',
+      no: '02', etiket: 'Konaklama Tesisi', baslik: 'Grand Kartal Otel Yangını',
       altBaslik: 'Mevcut Yapıda Yangın Güvenliği Tedbirleri Nerede Koptu?',
       yer: 'Kartalkaya / Bolu', tarih: '2025-01-21', tarihMetin: '21 Ocak 2025',
       ozet: "Grand Kartal Otel'de meydana gelen yangın, mevcut yapıda yangın güvenliği tedbirlerinin hangi aşamalarda yetersiz kaldığının, bilirkişi raporları ve yargı süreci üzerinden incelenmesi amacıyla ele alınmaktadır.",
@@ -292,7 +293,7 @@ export const VAKALAR = {
       kaynak: 'Foto: Melih Rüştü Çalıkoğlu, CC BY-SA 3.0', kaynakUrl: 'https://commons.wikimedia.org/wiki/File:Grand_Kartal_Hotel_in_Kartalkaya_(flatter_cropped).jpg'
     },
     {
-      etiket: 'Eğlence Mekânı', baslik: 'Gayrettepe Gece Kulübü Yangını',
+      no: '03', etiket: 'Eğlence Mekânı', baslik: 'Gayrettepe Gece Kulübü Yangını',
       altBaslik: 'Tadilat, Kullanım ve Kaçış Güvenliği Aynı Anda Değişirse Ne Olur?',
       yer: 'İstanbul', tarih: '2024-04-02', tarihMetin: '2 Nisan 2024',
       ozet: 'Tadilat sırasında meydana gelen ve 29 kişinin yaşamını yitirdiği yangın, ruhsat, tadilat ve yangın güvenliği ilişkisinin aynı anda değişmesi durumunda ortaya çıkan riskleri göstermektedir.',
@@ -300,7 +301,7 @@ export const VAKALAR = {
       kaynak: 'Foto: Umut Çolak / VOA Türkçe, kamu malı', kaynakUrl: 'https://commons.wikimedia.org/wiki/File:2024_Gayrettepe_nightclub_fire.png'
     },
     {
-      etiket: 'İş Merkezi', baslik: 'Davutpaşa Patlaması',
+      no: '05', etiket: 'İş Merkezi', baslik: 'Davutpaşa Patlaması',
       altBaslik: 'Yapının Gerçek Kullanımı Denetim Sisteminin Dışına Çıkarsa Ne Olur?',
       yer: 'İstanbul', tarih: '2008-01-31', tarihMetin: '31 Ocak 2008',
       ozet: "Davutpaşa'da meydana gelen patlama, ruhsat, kullanım ve denetim zincirinin dışına çıkılmasının yarattığı riskleri ve sorumluluk tartışmalarını ele almaktadır.",

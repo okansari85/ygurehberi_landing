@@ -22,7 +22,8 @@ YGU Rehberi (ygurehberi.com): Yangın Güvenlik Uzmanlığı (YGU) bilgi sitesi.
 - 1 Kasım 2026: "YGU'nun Görevleri" bölümü `design/ana-sayfa-gorevler.jpeg`'den (metinler `ANA_GOREVLER`, görseller `ana-gorev-*.webp`, kesilmiş).
 - Ana sayfada "YGU'nun Görevleri" (4 görselli kart → görevler sayfası) ve "Serbest Çalışma İmkânı" bandı (→ serbest çalışma) YGU Olma Yolu ile Kontrol Süreleri arasında (kullanıcı 15 Ekim ekran görüntüsü; `ANA_GOREVLER`, `ANA_SERBEST`).
 - 2 Kasım 2026: "Serbest Çalışma İmkânı" bandı `design/ana-sayfa-serbest.jpeg`'den (metinler `ANA_SERBEST`; arka plan `bg-serbest-calisma.webp` aynı görselden, gömülü yazılar silinerek).
-- `design/vakalarla-ogren.jpeg` → `pages/vakalarla-ogren.vue` (18 Ekim 2026), veri `data/vakalar.ts`. Kullanıcı: "yazılar veriler resimler aynen" → 10 vaka kartının metinleri ve görselleri tasarımdan birebir; görseller tasarım görselinden kesildi (`vakalar-hero`, `vaka-*.webp`, düşük çözünürlük). Süzgeç çipleri istemci tarafında; etiketler tasarımda yok, içerikten atandı; "⋯" açılır menüsünde Yangın Kapıları. Kartlar bağlantısız (detay sayfası yok), alt banttaki düğme süzgeci sıfırlar. Ana sayfadaki 3 vakalık bölüm (`VAKALAR`) ayrı, olduğu gibi duruyor; menü ve "Tüm Vaka Analizlerini Gör" bu sayfaya gider.
+- `design/vakalarla-ogren.jpeg` → `pages/vakalarla-ogren.vue` (18 Ekim 2026), veri `data/vakalar.ts`. Kullanıcı: "yazılar veriler resimler aynen" → 10 vaka kartının metinleri ve görselleri tasarımdan birebir; görseller tasarım görselinden kesildi (`vakalar-hero`, `vaka-*.webp`, düşük çözünürlük). Süzgeç çipleri istemci tarafında; etiketler tasarımda yok, içerikten atandı; "⋯" açılır menüsünde Yangın Kapıları. Alt banttaki düğme süzgeci sıfırlar. Ana sayfadaki 3 vakalık bölüm (`VAKALAR`) ayrı, olduğu gibi duruyor; menü ve "Tüm Vaka Analizlerini Gör" bu sayfaya gider.
+- Vaka sayfaları (25 Aralık 2026, kullanıcı: "makaleler gibi sayfa olacak", PDF bağlantısı yok): `/vakalarla-ogren/<yol>` → `pages/vakalarla-ogren/[yol].vue`, görünüm teknik makale sayfasıyla aynı. Gövde Oğuz'un "YGU Vaka NNN" PDF'lerinden birebir `data/vaka-icerik/NNN.json` (dizin `data/vakaIcerik.ts`), çizimler PDF'ten kesilen `public/img/vaka/NNN-n.webp` (fotoğraf gibi görünenler alınmaz). Yeni vaka: JSON + `vakaIcerik.ts` + `data/vakalar.ts` kartına `yol` ve `yayin`; prerender, sitemap, llms.txt, arama kendiliğinden. `yol` olmayan kart açılmaz.
 - `YguBolumSeridi` görünümü Vakalarla Öğren süzgeç çipleriyle aynı (ikonlu çipler, seçili amber; kullanıcı 18 Ekim). Sığmazsa alt satıra iner.
 - Tüm "Ön Kayıt" düğmeleri `/on-kayit`'e gider; alt bilgideki ön kayıt bandı o sayfada gizlenir.
 - "Hangi Yapılarda Görev Alır?" = BYKHY'nin 9 kullanım sınıfı, 3×3 kart; metinler kullanıcının 13 Ekim'de gönderdiği 9 kartlı görselden.
@@ -51,7 +52,7 @@ YGU Rehberi (ygurehberi.com): Yangın Güvenlik Uzmanlığı (YGU) bilgi sitesi.
 
 ## İçerik
 - Mevzuat bilgisi uydurulmaz; YGU düzenlemesi taslak — kontrol süreleri "taslaktaki örnek değerler" notuyla gösterilir.
-- Vakalar: 3 gerçek vaka (Grand Kartal, Gayrettepe, Davutpaşa); başlık/alt başlık/yer/tarih/özet kullanıcının metinleri, `data/icerik.ts` VAKALAR. Detay sayfası İSTENMİYOR (kullanıcı: "vaka ayrıntı sayfasını yapma"). Özetler yalnız llms.txt'de. Haber ajansı fotoğrafı kullanılmaz; serbest lisanslı yoksa temsili.
+- Vakalar: 3 gerçek vaka (Grand Kartal, Gayrettepe, Davutpaşa); başlık/alt başlık/yer/tarih/özet kullanıcının metinleri, `data/icerik.ts` VAKALAR. Vaka sayfası olan kart o sayfaya gider (`no` ile eşleşir). Haber ajansı fotoğrafı kullanılmaz; serbest lisanslı yoksa temsili.
 - Rehberler henüz yazılmadı: kartlar "PDF · Yakında".
 - Site içi arama (`SiteArama`) istemci tarafında `data/icerik.ts`'i tarar.
 

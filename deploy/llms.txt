@@ -21022,11 +21022,835 @@ Yer: Türkiye
 
 Onaylı projede dizel yedek pompa öngörülmesine rağmen sahada ikinci bir elektrikli pompa bulunması durumunda hangi sistemin geçerli olduğu ve nasıl değerlendirileceği ele alınmaktadır.
 
+Sayfa: https://ygurehberi.com/vakalarla-ogren/yangin-pompasi-proje-saha-farki
+
+Projede dizel yedek pompa, sahada ikinci elektrikli pompa
+
+Sistem çalışıyor görünüyorsa gerçekten uygun mudur?
+
+![Sahadaki yangın pompa odası: jokey pompa, elektrikli ana pompa, sahada eklenen elektrikli yedek pompa ve elektrikli pano.](https://ygurehberi.com/img/vaka/001-1.webp)
+
+#### Projede: Dizel yedek pompa
+
+- Bağımsız güç kaynağı
+- Elektrik kesintisinden etkilenmez
+- Uzun süreli yangın senaryoları için güvenilir çözüm
+
+#### Sahada: İkinci elektrikli pompa
+
+- Aynı elektrik kaynağına bağlı
+- Elektrik kesintisinde çalışamaz
+- Standartlara aykırı olabilir
+- Gerçek yedeklilik sağlamaz
+
+### Olay
+
+Yangın pompa odasında onaylı proje ile saha düzeninin farklı olduğunun gözlemsel olarak ortaya çıkması.
+
+![Pompa odasının saha düzeni: jokey pompa ve iki büyük elektrik motorlu pompa.](https://ygurehberi.com/img/vaka/001-2.webp)
+
+- Q = 100 m³/h
+- H = 73 mSS
+- P = 25 HP
+- n = 3000 rpm
+
+#### Onaylı proje
+
+- Ana pompa – 126 m³/h @ 60 mSS – Elektrik motorlu
+- Yedek pompa – 126 m³/h @ 60 mSS – Dizel motorlu
+- Jokey pompa – 5 m³/h @ 70 mSS
+
+#### Sahada
+
+İki büyük elektrik motorlu pompa
+
+### Proje-saha farkı
+
+![Onaylı proje ile sahadaki pompa grubunun şeması: projede dizel yedek pompa, sahada elektrikli yedek pompa.](https://ygurehberi.com/img/vaka/001-3.webp)
+
+| Proje | Saha |
+| --- | --- |
+| Dizel yedek pompa | Elektrikli yedek pompa |
+
+> Kesin tespit: Onaylı projedeki pompa grubu ile sahadaki mevcut pompa grubunun tahrik düzeni aynı değildir.
+
+> Ayrıca incelenecek hususlar: Pompa etiketindeki 100 m³/h değeri tek başına pompanın 126 m³/h @ 60 mSS çalışma noktasını sağlayamadığını kanıtlamaz.
+
+#### Proje-saha uyumsuzluğu ≠ Performansın doğrulanması
+
+Tahrik tipi farkı, proje ile saha arasındaki uyumsuzluğu gösterir.
+
+Pompa performansı ayrıca güncel teknik kanıtla doğrulanmalıdır.
+
+### Teknik önem
+
+#### Ekipman yedekliliği ≠ Enerji kaynağı yedekliliği
+
+![Ekipman yedekliliği (iki pompa) ile enerji kaynağı yedekliliğinin (elektrik ve dizel) karşılaştırması.](https://ygurehberi.com/img/vaka/001-4.webp)
+
+| Ekipman yedekliliği | Enerji kaynağı yedekliliği |
+| --- | --- |
+| İki pompa bulunması | Elektrik + dizel gibi farklı enerji kaynakları |
+
+Aynı şey değildir.
+
+#### Pompa performans eğrisi
+
+![Pompa eğrisi, sistem eğrisi ve çalışma noktası; yatay eksen debi (m³/h), dikey eksen basma yüksekliği (m). Örnek değerler temsilîdir.](https://ygurehberi.com/img/vaka/001-5.webp)
+
+**Çalışma noktası:** Sistem eğrisi ile pompa eğrisinin kesişimidir. (Örnek değerler temsilîdir.)
+
+Etiket değeri ≠ tek başına gerçek çalışma noktası sonucu
+
+Bir pompanın performansı yalnız etiket değeri üzerinden kesin olarak değerlendirilemez. Pompa eğrisi ve uygun test sonucu birlikte değerlendirilmelidir.
+
+### Mevzuattaki karşılığı
+
+Periyodik kontrolde onaylı yangın güvenliği projeleri, sahadaki mevcut uygulama ve güncel periyodik muayene kayıtları birlikte değerlendirilir.
+
+#### YGU ne yapar?
+
+1. Onaylı proje
+2. Saha gözlemi
+3. Ekipman kimliği
+4. Güncel muayene / test kanıtı
+5. Rapor
+
+#### Kontrol listesi
+
+- pompa sayısı
+- tahrik tipi
+- görünür etiket bilgisi
+- proje-saha eşleşmesi
+- güncel muayene/test kaydı
+
+#### YGU ne yapmaz?
+
+- yeni pompa seçmez
+- hidrolik hesabı yeniden yapmaz
+- kendi başına debi/basınç performans testi yapmaz
+- daha iyi sistem diyerek proje farkını yok saymaz
+
+### Rapora nasıl girer?
+
+#### Bulgu 1 — Proje-saha uyumsuzluğu
+
+> Tahrik farkı: Onaylı yangın söndürme projesinde yedek yangın pompası dizel motorlu olarak gösterilmiş olmasına rağmen sahada mevcut yedek pompanın elektrik motorlu olduğu gözlemsel olarak tespit edilmiştir.
+
+#### Bulgu 2 — Performansın doğrulanması
+
+Mevcut yangın pompasının projede öngörülen çalışma noktasındaki performansını doğrulayan güncel test/muayene kaydı ayrıca değerlendirilmelidir.
+
+1. Tespit
+2. Yangın güvenlik raporu
+3. Düzeltme
+4. Kanıt
+5. Uygunluk kontrolü
+
+Sistemin çalışıyor olması, projeye uygun olduğu anlamına gelmez.
+
+Projeden farklı olması da tek başına performansının yetersiz olduğunu kanıtlamaz.
+
+**YGU tahmin etmez.** Proje, saha ve kanıt arasındaki ilişkiyi doğrular.
+
 ### 02. Grand Kartal Otel Yangını: Mevcut Yapıda Yangın Güvenliği Tedbirleri Nerede Koptu?
 
 Yer: Kartalkaya / Bolu, 2025
 
 Grand Kartal Otel'de meydana gelen yangın, mevcut yapıda yangın güvenliği tedbirlerinin hangi aşamalarda yetersiz kaldığını, bilirkişi raporları ve yargı süreci üzerinden incelemektedir.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/grand-kartal-otel-yangini
+
+### Yangın güvenliği zinciri nerede koptu?
+
+Bir otelde yangın merdiveni, yangın kapıları, algılama cihazları ve söndürme ekipmanları bulunabilir. Ancak bu sistemlerin varlığı, binanın yangın sırasında güvenli olduğunu tek başına kanıtlamaz.
+
+Yangın güvenliği, farklı görevleri yerine getiren koruma sistemlerinin birlikte çalışmasına bağlıdır.
+
+Grand Kartal Otel yangını, sistemlerin bütünleşik değerlendirilmesinin önemini gösteren bir vakadır.
+
+Bu vakada yangının yayılmasının sınırlandırılması, korunmuş kaçış yolları, algılama ve uyarı, otomatik söndürme, tahliye ile denetim ve kanıt sürekliliği ele alınır.
+
+![Bir otelin düşey kesiti: katlarda odalar, kaçış merdiveni, yağmurlama başlıkları ve zemin kattaki pompa grubu. Temsilî teknik eğitim çizimidir. Gerçek yapının onaylı projesi değildir.](https://ygurehberi.com/img/vaka/002-1.webp)
+
+Bir binadaki yangın güvenliği tedbirleri, yangın başladığında birlikte çalışmaya hazır mı?
+
+- Yangının yayılmasının sınırlandırılması
+- Korunmuş kaçış yolları
+- Algılama, uyarı ve entegrasyon
+- Otomatik söndürme
+- Tahliye
+- Denetim ve kanıt sürekliliği
+
+### Grand Kartal’da ne yaşandı?
+
+21 Ocak 2025 tarihinde Bolu’nun Kartalkaya Kayak Merkezi’ndeki Grand Kartal Otel’de yangın meydana geldi. Olayda 78 kişi hayatını kaybetti.
+
+Yangın sonrasında yapının yangın güvenliği tedbirleri, tesisatları, kaçış düzeni, önceki denetimleri ve işletme koşulları çeşitli teknik ve adli incelemelere konu oldu.
+
+İncelemelerde yangının başlangıç nedeni kadar büyümesini ve tahliye imkânlarını etkileyen koşullar da ele alındı.
+
+Bu vaka çalışması adli kusur ve sorumlulukları yeniden değerlendirmeyi amaçlamaz; amacı teknik bulgulardan hareketle yangın güvenliğinin nasıl değerlendirileceğini öğretmektir.
+
+### Teknik kanıtların kaynağı
+
+Grand Kartal Otel yangınına ilişkin bilgiler farklı inceleme ve değerlendirme süreçlerinden gelmektedir.
+
+- Yangın öncesi denetimler: Olay öncesi güvenlik koşullarına ilişkin kayıtlar.
+- Yangın sonrası olay yeri incelemeleri: Fiziksel durum, hasar ve mevcut sistem bulguları.
+- Bilirkişi değerlendirmeleri: Teknik nedenler, yangının gelişimi ve tedbirlerin etkileri.
+- Meslek odalarının teknik raporları: Yangın güvenliği sistemlerine ilişkin mühendislik değerlendirmeleri.
+- TBMM Komisyonu ve mahkeme kayıtları: Kurum açıklamaları, uzman görüşleri ve adli inceleme delilleri.
+
+Teknik yorum ile doğrudan fiziksel tespit aynı kesinlik düzeyinde değerlendirilmemelidir.
+
+### Denetim yapılmış olması yeterli midir?
+
+16 Aralık 2024 tarihli itfaiye denetiminde belirlenen eksiklikler daha sonraki yargılama sürecine de yansımıştır.
+
+- Tahliye çıkışları
+- Acil aydınlatma ve yönlendirme
+- Elektrik tesisatı
+- Duman kontrolü
+- Yangın söndürme
+- Yağmurlama
+- Algılama ve alarm
+- Yangın ve acil çıkış kapıları
+
+#### Denetimin üç aşaması
+
+1. Eksikliğin belirlenmesi. Denetim bulgusu
+2. Eksikliğin giderilmesi. Düzeltme kaydı
+3. Giderimin doğrulanması. Doğrulama kanıtı
+
+Birinci aşamanın tamamlanması, diğer iki aşamanın tamamlandığını göstermez.
+
+### Önce hangi binayı değerlendiriyoruz?
+
+Yangın güvenliği gereklilikleri bütün binalar için aynı değildir.
+
+Otel değerlendirmesinde yapı ve bina yüksekliği, kat sayısı, yatak kapasitesi, kullanım alanları, ruhsat geçmişi ve kullanım sınıfı önemlidir.
+
+TMMOB teknik değerlendirmesinde Grand Kartal Otel, bilinen ruhsat geçmişi ve yapı özellikleri bakımından mevcut yapı ve yüksek bina kapsamında ele alınmıştır.
+
+Bina yüksekliği ile yapı yüksekliği aynı kavram değildir.
+
+#### Kontrol başlıkları
+
+1. Geçerli ruhsat ve proje
+2. Kullanım sınıfı
+3. Mevcut bina statüsü
+4. İlgili yükseklik tanımları
+5. Yatak ve kullanıcı kapasitesi
+6. Sonradan yapılan değişiklikler
+
+### Konaklama yapılarının özel koşulları
+
+1. Bir otelde misafir odaları, restoranlar, mutfaklar, teknik hacimler, depolar ve ortak alanlar farklı yangın tehlikeleri oluşturabilir.
+2. Konaklayan kişiler binanın düzenini çalışanlar kadar iyi bilmeyebilir.
+3. Gece ve uyku koşullarında yangının fark edilmesi ve tahliyenin başlaması gecikebilir.
+
+![Bir otel kesitinde kullanım alanları: misafir odası, restoran, mutfak, ortak alan, teknik hacim ve depo.](https://ygurehberi.com/img/vaka/002-2.webp)
+
+- Yangının başlamasını önlemek
+- Yangın ve dumanın yayılmasını sınırlandırmak
+- Konaklayanları güvenli güzergâhlardan tahliye etmek
+
+### Tek bir sistem bütün binayı koruyamaz
+
+**Önleyici tedbirler** yangının başlama ihtimalini azaltır.
+
+**Pasif yangın güvenliği** yayılımı sınırlar.
+
+**Aktif yangın güvenliği** algılama, uyarı, söndürme ve duman yönetimini destekler.
+
+**Kaçış güvenliği** kullanıcıların güvenli alana ulaşmasını sağlar.
+
+**İşletme ve organizasyon** bakım, eğitim, tatbikat ve düzeltme süreçlerini kapsar.
+
+Bir katmanın işlevini yerine getirmemesi diğer katmanların önemini artırabilir; ancak bir sistem başka bir sistemdeki eksikliği otomatik olarak telafi etmez.
+
+### Otel mutfağı neden ayrı bir teknik alandır?
+
+Otel mutfaklarında yüksek sıcaklıkta çalışan pişirme ekipmanları, elektrik tesisatları, gaz sistemleri ve yanıcı maddeler bir arada bulunabilir.
+
+#### Kontrol alanları
+
+- Pişirme ekipmanlarının güvenliği
+- Gaz tesisatı ve gaz algılama
+- Enerji kesme düzeni
+- Davlumbaz ve egzoz kanalları
+- Yağ birikiminin kontrolü
+- Uygun taşınabilir söndürme cihazları
+- Gerekli otomatik söndürme sistemi
+- Bakım ve temizlik kayıtları
+
+> Sonuç: Genel yangın söndürme ekipmanının bulunması, pişirme ekipmanları ve davlumbazla ilgili bütün tehlikelerin kontrol edildiğini göstermez.
+
+### Mutfakta özel söndürme sistemi neden gerekir?
+
+- Dağıtım boruları
+- Boşaltma nozulları
+- Söndürücü madde deposu
+- Algılama ve aktivasyon düzeni
+- Manuel aktivasyon
+- Gerektiğinde enerji ve yakıt kesme bağlantıları
+
+Sistemin fiziksel olarak mevcut olması, doğru ekipmanı koruduğunu veya işlevlerini yerine getirdiğini tek başına kanıtlamaz.
+
+#### Kontrol
+
+- Proje ve teknik belgeler
+- Sahadaki pişirme ekipmanları
+- Güncel test kayıtları
+
+> Vaka bağlantısı: Meslek odalarının teknik değerlendirmesinde gerekli mutfak otomatik söndürme ve ilgili gaz güvenliği sistemlerinde eksiklikler bulunduğu belirtilmiştir.
+
+### Algılamak ve enerjiyi kesmek farklı işlevlerdir
+
+Gaz algılama sistemi tehlikeli gazın varlığını belirler.
+
+Gaz kesme düzeni, belirlenmiş koşullarda gaz akışını keser.
+
+Sesli veya ışıklı uyarı kullanıcıları tehlikeden haberdar eder.
+
+#### Kontrol soruları
+
+- Algılama cihazları doğru yerde mi?
+- Sistem uygun gaz türü için tasarlanmış mı?
+- Gerekli kesme düzeni mevcut mu?
+- Alarm ve kesme fonksiyonları test edilmiş mi?
+- Güncel test kaydı bütünleşik sistemi kapsıyor mu?
+
+YGU, yetkili teknik muayene kuruluşunun yerine geçmez; proje, saha ve test kanıtları arasındaki tutarlılığı değerlendirir.
+
+### Malzemeler yangının gelişimini nasıl etkiler?
+
+- Yangın yükü: Bir hacimdeki yanıcı maddelerin potansiyel yanma enerjisiyle ilişkili büyüklük.
+- Isı açığa çıkarma hızı: Yangının belirli bir anda ne kadar hızlı enerji açığa çıkardığı.
+- Yangına tepki: Malzemenin yangının başlamasına ve gelişimine katkısıyla ilişkili performans.
+- Yangına dayanım: Yapı elemanının belirlenmiş yangın etkileri altında gerekli işlevlerini sürdürme performansı.
+
+> Vaka bağlantısı: Grand Kartal Oteli hakkındaki teknik raporlarda iç ve dış kaplama malzemeleri yangının gelişimi bakımından değerlendirilmiştir.
+
+### Cephe sadece mimari bir kaplama değildir
+
+Bir dış cephe sistemi; dış kaplama, yalıtım, bağlantılar, taşıyıcı düzen ve varsa hava boşluğundan oluşabilir.
+
+Cephe yangın davranışı tek bir malzemenin özelliğinden daha kapsamlıdır.
+
+![Dış cephe kesiti: kaplama, yalıtım, hava boşluğu ve kat döşemeleri; oklar alevin boşlukta yukarı ve katlara doğru ilerleyişini gösterir. Temsilî teknik eğitim çizimidir. Gerçek yapının onaylı projesi değildir.](https://ygurehberi.com/img/vaka/002-3.webp)
+
+#### Kontrol alanları
+
+- Kaplama malzemesinin yangına tepki özellikleri
+- Yalıtım
+- Cephe boşlukları
+- Gerekli yangın kesiciler
+- Açıklıklarla ilişki
+- Teknik belgeler
+- Sonradan yapılan değişiklikler
+
+> Vaka bağlantısı: TMMOB teknik raporunda Grand Kartal Oteli’nin ahşap dış kaplaması ve XPS yalıtımı hakkında değerlendirmeler bulunmaktadır.
+
+### Yangının yayılması nasıl sınırlandırılır?
+
+Yangın bölmeleri, yangın ve dumanın yapı içinde belirli sınırlar boyunca yayılmasını geciktirmeye hizmet eder.
+
+Bütünlük yalnızca duvar veya döşemeden oluşmaz; kapılar, tesisat geçişleri, birleşimler, şaftlar ve açıklıklar da performansı etkiler.
+
+![Yangın bölmesinin parçaları: yangına dayanıklı döşeme, yangına dayanıklı duvar, gerekli yangın kapıları, gerekli yangın ve duman damperleri, tesisat geçişlerinde uygun kapatma.](https://ygurehberi.com/img/vaka/002-4.webp)
+
+Duvarın gerekli performansı, kontrolsüz bir açıklığın etkisini ortadan kaldırmaz.
+
+### Duvar var ama yangın bölmesi tam mı?
+
+- Elektrik kablosu geçişi
+- Metal boru geçişi
+- Plastik boru geçişi
+- Havalandırma kanalı geçişi
+
+Her geçiş için aynı malzeme veya kapatma yöntemi uygun olmayabilir.
+
+Uygulama, geçiş tipi, yapı elemanı ve gerekli performansla uyumlu olmalıdır.
+
+> YGU açıklaması: Mevcut açıklıklar, tesisat değişiklikleri ve teknik belgeler incelenir; yalnızca görünüşe bakarak yangına dayanım süresi tayin edilmez.
+
+### Düşey bağlantılar neden önemlidir?
+
+Merdiven boşlukları, asansör kuyuları, tesisat şaftları ve diğer düşey bağlantılar yangın ve dumanın bina içindeki hareketini etkileyebilir.
+
+Değerlendirmede çevreleyen yapı elemanları, açıklıklar, kapılar ve duman kontrolü birlikte ele alınır.
+
+Tesisat şaftı ile kaçış merdiveni aynı işlevi taşımaz.
+
+![Bina kesitinde düşey bağlantılar: tesisat şaftı, asansör kuyusu ve korunmuş merdiven.](https://ygurehberi.com/img/vaka/002-5.webp)
+
+Meslek odaları değerlendirmesinde merdiven hacmindeki tesisatlar ve duman etkisi incelenmiştir.
+
+### Kapı, bölmenin koruyucu parçasıdır
+
+Yangın kapıları hem kullanıcı geçişi hem de yangın ve duman yayılımını sınırlandırma bakımından görev üstlenebilir.
+
+Performans yalnızca kanat malzemesine bağlı değildir; kasa, menteşe, kapatıcı, kilit, conta ve montaj düzeni birlikte değerlendirilir.
+
+1. Gerekli performans
+2. Proje konumu
+3. Saha kimliği
+4. Sistem bütünlüğü
+5. Açılabilirlik ve kapanma
+6. Teknik belgeler
+
+4 Mart 2025 tarihli TBMM komisyon toplantısında sunulan inceleme sonuçlarında kaçış yolu kapılarının gerekli yangına dayanım ve duman sızdırmazlık özelliklerini taşımadığı belirtilmiştir.
+
+> Dikkat: Kapının sürekli açık kalması veya kapanma özelliğinin bozulması koruyucu işlevi etkileyebilir.
+
+### Koridor ile merdiven arasındaki koruma
+
+Yangın güvenlik holü, gerektiği yerlerde kaçış merdivenini yangın ve duman etkilerinden korumaya hizmet eden özel geçiş hacmidir.
+
+İşlevi yalnızca iki kapı arasındaki boşluk olmasından kaynaklanmaz.
+
+#### Kontrol alanları
+
+- Geçerli projedeki konum
+- Hacmin gerekli boyutları
+- Yangına dayanıklı sınırlar
+- Kapıların teknik nitelikleri
+- Başka amaçla kullanılmaması
+- Gerekli duman kontrolü
+
+> Vaka bağlantısı: TMMOB raporunda Grand Kartal Oteli’nin yangın güvenlik holü bakımından eksiklik taşıdığı değerlendirilmiştir.
+
+### İki çıkış bulunması neden önemli olabilir?
+
+Bir güzergâh yangın veya duman nedeniyle kullanılamayabilir.
+
+Gerekli alternatif kaçış güzergâhları kullanıcıların tek bir yola bağımlı kalmasını önlemeye hizmet eder.
+
+İki merdiven veya çıkış bulunması, gerekli bağımsızlık ve kullanılabilirliği tek başına kanıtlamaz.
+
+![Kat planında koridorun iki ucundaki merdivenler ve yeşil ile kırmızı oklarla gösterilen iki ayrı kaçış güzergâhı.](https://ygurehberi.com/img/vaka/002-6.webp)
+
+#### Kontrol
+
+- Projede çıkış sayısı
+- Sahadaki varlık
+- Çıkışların ilişkisi
+- Gerekli kapasite
+- Güzergâhların kullanılabilirliği
+- Güvenli alana devamlılık
+
+> Vaka bağlantısı: Meslek odalarının teknik raporunda Grand Kartal Oteli’nin kaçış merdiveni sayısı ve korunmuş kaçış koşulları hakkında olumsuz değerlendirmeler yer almaktadır.
+
+### Merdivenin varlığı mı, korunması mı?
+
+Kaçış merdiveni, kullanıcıların farklı katlardan güvenli çıkışa ulaşmasına hizmet eder.
+
+Merdivenin yangın ve duman etkilerinden korunması tahliye güvenliği açısından önemlidir.
+
+#### Kontrol kapsamı
+
+- Merdiven yuvasının koruyucu özellikleri
+- Kat bağlantı kapıları
+- Gerekli yangın güvenlik holleri
+- Uygulanabilir havalandırma ve basınçlandırma
+- Fiziksel engeller
+- Güvenli alana çıkış
+
+> Sonuç: Merdivenin mevcut olması bu özellikleri karşıladığını göstermez. YGU, onaylı proje, saha düzeni ve teknik kanıtları değerlendirir.
+
+### Duman kontrolü: Yangın sırasında duman neden ayrı yönetilir?
+
+Duman ve sıcak gazlar görüş mesafesini, solunum koşullarını ve kaçış güzergâhlarının kullanılabilirliğini etkileyebilir.
+
+![Soldan sağa üç bina kesiti: doğal havalandırma, mekanik duman tahliyesi ve merdivenin basınçlandırılması.](https://ygurehberi.com/img/vaka/002-7.webp)
+
+**Doğal havalandırma** uygun açıklık ve hava hareketinden yararlanır.
+
+**Mekanik duman tahliyesi** dumanı ilgili hacimden uzaklaştırmaya hizmet eder.
+
+**Basınçlandırma** korunacak hacimde basınç farkı oluşturarak duman girişini sınırlandırmayı amaçlar.
+
+Bu sistemlerin görevleri ve tasarım kriterleri aynı değildir; her otelde üçünün birden zorunlu olduğu anlamına gelmez.
+
+### Basınçlandırma fanı varsa sistem uygun mudur?
+
+Basınçlandırma, korunması gereken hacimde belirli koşullarda basınç farkı oluşturmayı amaçlar.
+
+Bir fanın bulunması gerekli performansın sağlandığını kanıtlamaz.
+
+#### Değerlendirme
+
+- Fan ve ekipman kimliği
+- Hava besleme ve dağıtım
+- Kontrol ve algılama bağlantıları
+- Kapıların sistemle ilişkisi
+- Çalışma senaryoları
+- Güncel performans testinin kapsamı
+
+YGU yeniden tasarım veya yetkili performans testi yapmaz; proje, saha ve muayene kanıtlarını değerlendirir.
+
+> Vaka bağlantısı: TMMOB değerlendirmesinde merdiven havalandırması ve basınçlandırma koşullarında eksiklikler bulunduğu belirtilmiştir.
+
+### Yangını algılamak ne demektir?
+
+Yangın algılama sistemi yangın belirtilerini belirlemek ve gerekli sistem işlevlerini başlatmak için kullanılır.
+
+#### Bileşenler
+
+- Dedektörler
+- Manuel ihbar butonları
+- Kontrol paneli
+- Uyarı cihazları
+- Devreler ve bağlantı elemanları
+
+#### Kontrol
+
+- Cihaz doğru tipte mi?
+- Doğru yerde mi?
+- Devreye bağlı mı?
+- Panelde tanımlı mı?
+- Fonksiyonu doğrulanmış mı?
+- Gerekli alanların tümü korunuyor mu?
+
+> Vaka bağlantısı: Kamuya açıklanan incelemelerde algılama ve uyarı sistemlerinin bulunması ile çalışır durumda olması arasındaki fark görülmektedir.
+
+### Panel açıksa sistem çalışıyor mu?
+
+![Üç panel ekranı: normal (sistem normal, tüm devreler aktif), alarm (yangın alarmı, ilgili işlevler başlatıldı) ve arıza (devre arızası, teknik bildirim).](https://ygurehberi.com/img/vaka/002-8.webp)
+
+- Normal durum: Sistemin belirlenmiş izleme koşullarındaki durumu.
+- Alarm durumu: Yangın sinyalinin algılanması ve gerekli işlevlerin başlatılması.
+- Arıza durumu: Bir bölümün beklenen çalışma koşullarını sağlayamamasına ilişkin teknik bildirim.
+
+Sistem gözetimi, ilgili devre ve ekipman durumlarının izlenmesiyle ilişkilidir.
+
+Alarm fonksiyonunun çalışması, bütün arıza gözetim fonksiyonlarını doğrulamaz.
+
+YGU, panel durumunu proje ve yetkili test kayıtlarıyla karşılaştırır.
+
+### Bir alarm sinyali hangi sistemleri etkiler?
+
+Yangın algılama sistemi onaylı tasarıma göre başka güvenlik sistemleriyle bağlantılı olabilir.
+
+![Yangın alarm sinyalinin etkileyebileceği sistemler: kullanıcı uyarısı, asansör yangın senaryoları, duman kontrolü, basınçlandırma, yangın ve duman damperleri, kapı tutma düzenleri, güvenlik ve otomasyon.](https://ygurehberi.com/img/vaka/002-9.webp)
+
+Bütün bu bağlantılar her yapıda aynı şekilde bulunmaz.
+
+Sebep-sonuç matrizi, hangi giriş sinyalinin hangi çıkış işlevini başlatacağını tanımlar.
+
+> Kontrol sorusu: Güncel test kayıtları gerekli bütünleşik sistem davranışlarını kapsıyor mu, yoksa yalnızca tek tek cihazları mı?
+
+### Normal kullanım ile yangın kullanımı aynı değildir
+
+#### Asansör davranışı
+
+Asansörlerin yangın sırasındaki davranışı asansör türü ve onaylı tasarıma göre belirlenir.
+
+#### Farklı görevler
+
+Normal yolcu asansörleri ile özel yangın güvenliği işlevi bulunan asansörlerin görevleri farklı olabilir.
+
+#### Değerlendirme
+
+- Kullanım amacı
+- Algılama sistemiyle ilişki
+- Gerekli yangın kontrol işlevleri
+- Elektrik beslemesi
+- Güncel fonksiyon ve entegrasyon testleri
+
+Normal kullanımda çalışması, yangın senaryosunda gerekli davranışı kanıtlamaz.
+
+Grand Kartal Oteli’ne ilişkin teknik raporlarda asansörler ile algılama sistemi entegrasyonu değerlendirilmiştir.
+
+### Sprinkler sisteminin koruma kapsamı
+
+Yağmurlama sisteminin güvenlik işlevi, korunması gereken alanların uygun biçimde kapsanmasına bağlıdır.
+
+Sahadaki başlıkları saymak tek başına yeterli değildir.
+
+![Kat planında yağmurlama başlıkları ve her başlığın koruduğu alanı gösteren daireler.](https://ygurehberi.com/img/vaka/002-10.webp)
+
+#### Proje-saha-kanıt kontrol noktaları
+
+- Onaylı sistem projesi
+- Korunacak alanlar
+- Başlıkların sahadaki konumu
+- Sonradan oluşmuş engeller
+- Ekipman kimliği
+- Vana ve su beslemesi
+- Güncel muayene ve test kayıtları
+
+YGU hidrolik tasarımı yeniden yapmaz; mevcut saha düzeninin geçerli projeyle uyumunu ve performans kanıtlarını değerlendirir.
+
+### Bir dolabın duvarda bulunması yeterli midir?
+
+#### Temel bilgi
+
+Yangın dolapları ve sabit boru tesisatları, tasarım koşullarına göre yangına müdahale amacıyla su kullanımını destekler.
+
+#### Kontrol
+
+- Onaylı projedeki konum
+- Dolap ve hortumun fiziksel durumu
+- Vana ve bağlantılar
+- Su kaynağı
+- İşletme durumu
+- Güncel performans ve muayene kayıtları
+
+> Vaka bağlantısı: Meslek odalarının raporunda yangın dolapları, su kaynağı ve sabit boru tesisatı bakımından eksiklikler değerlendirilmektedir.
+
+> Sonuç: Dolap, boru tesisatı ve su kaynağı gerekli güvenlik işlevini birlikte oluşturur.
+
+### Su deposu varsa su beslemesi doğrulanmış mıdır?
+
+Sulu söndürme sistemlerinde su kaynağı, boru ağı, pompa grubu ve kontrol elemanları birbiriyle ilişkilidir.
+
+Depo bulunması gerekli kullanılabilir suyun mevcut olduğunu tek başına kanıtlamaz.
+
+![Yangın pompa odası: su kaynağı, pompa grubu, kontrol elemanları ve dağıtım ağı.](https://ygurehberi.com/img/vaka/002-11.webp)
+
+#### Kontrol
+
+- Geçerli projedeki kaynak
+- Kullanılabilir kapasite
+- Mevcut su seviyesi
+- Besleme bağlantıları
+- Vana ve izleme düzenleri
+- Pompa ve tesisat performans kanıtları
+
+> Önemli: YGU yeni depo kapasitesi veya pompa çalışma noktası hesaplamaz; geçerli tasarım, saha ve kanıtların uyumunu değerlendirir.
+
+### Çıkış var ama görülebiliyor mu?
+
+Acil aydınlatma ve acil yönlendirme farklı işlevlere sahiptir.
+
+Acil aydınlatma kaçış güzergâhlarının görülebilirliğini destekler.
+
+Acil yönlendirme uygun çıkış yönünün belirlenmesine yardımcı olur.
+
+#### Kontrol
+
+- Projede yerleşim
+- Gerekli alanların kapsanması
+- Cihazların durumu
+- Acil enerji beslemesi
+- Çalışma süresi
+- İşaretlerin doğruluğu
+- Fonksiyon ve süre testleri
+
+> Vaka bağlantısı: Grand Kartal Oteli hakkındaki teknik değerlendirmelerde acil aydınlatma ve yönlendirme eksiklikleri bildirilmiştir.
+
+### Söndürme cihazının varlığı yeterli midir?
+
+Taşınabilir söndürme cihazları uygun koşullarda başlangıç aşamasındaki yangınlara müdahale için kullanılır.
+
+**İşlev;** tehlikeye uygun tür, uygun konum, erişilebilirlik, fiziksel durum, güncel bakım ve kullanıcı eğitimi koşullarına bağlıdır.
+
+**Teknik sınır:** Taşınabilir cihazlar gerektiğinde otomatik söndürme sistemlerinin yerine geçmez.
+
+Müdahale, kişilerin güvenli tahliyesini geciktirmemelidir.
+
+TBMM'ye sunulan inceleme sonuçlarında taşınabilir söndürücülerin erişilebilirliği ve uygunluğu bakımından eksiklikler belirtilmiştir.
+
+### Yangına dışarıdan müdahale koşulları
+
+Bina çevresinin itfaiye araçlarının erişim ve müdahale ihtiyaçlarını karşılaması yangın güvenliğinin önemli unsurudur.
+
+Eğimli arazi, çevre düzeni, yaklaşma koşulları ve fiziksel engeller erişimi etkileyebilir.
+
+#### Kontrol alanları
+
+- Onaylı vaziyet planı
+- İtfaiye ulaşım yolları
+- Araç yaklaşma ve manevra koşulları
+- Su verme bağlantıları
+- Bağlantıların erişilebilirliği
+- Sonradan oluşmuş engeller
+
+> Vaka bağlantısı: TMMOB değerlendirmesinde çevresel müdahale erişimi ve su bağlantıları bakımından sorunlar belirtilmiştir.
+
+Bu vaka tek bir ekipman arızası mıydı, yoksa birbirine bağlı yangın güvenliği katmanlarının birlikte değerlendirilmesi gereken bir sistem problemi miydi?
+
+### Teknik sistemler işletme organizasyonuyla tamamlanır
+
+Yangın güvenliği sistemleri bakım ve kontrolün yanı sıra doğru işletme organizasyonu gerektirir.
+
+#### İşletme organizasyonu
+
+- Güncel acil durum planı
+- Görevli ekipler
+- Personel eğitimi
+- Uyarı ve haberleşme
+- Misafir bilgilendirmesi
+- Tahliye organizasyonu, tatbikat ve değerlendirme kayıtları
+
+Planın dosyada bulunması, personelin görevlerini bildiğini veya uygulamanın doğrulandığını göstermez.
+
+TBMM komisyonuna sunulan iş müfettişi değerlendirmelerinde planın güncelliği, ekip görevlendirmeleri ve eğitim konularında eksiklikler bildirilmiştir.
+
+YGU kontrolü ile iş güvenliği uzmanının 6331 sayılı Kanun kapsamındaki görevleri karıştırılmamalıdır.
+
+### Belge adı değil, belgenin kanıtı önemlidir
+
+**Bakım kaydı:** gerçekleştirilen bakım işlemleri.
+
+**Fonksiyon test kaydı:** belirli cihaz veya sistem işlevlerinin test edilmesi.
+
+**Performans test kaydı:** gerekli performans özelliklerinin değerlendirilmesi.
+
+**Periyodik muayene raporu:** muayene kapsamındaki inceleme ve sonuçlar.
+
+| Kanıt kapsamı | Bakım kaydı | Fonksiyon test kaydı | Performans test kaydı | Periyodik muayene raporu |
+| --- | --- | --- | --- | --- |
+| Tarih | ✓ | ✓ | ✓ | ✓ |
+| Kapsam | ✓ | ✓ | ✓ | ✓ |
+| Düzenleyici | ✓ | ✓ | ✓ | ✓ |
+| Ekipman kimliği | ✓ | ✓ | ✓ | ✓ |
+| Test yöntemi ve sonucu | — | ✓ | ✓ | ✓ |
+| Açık kusurlar | — | — | ✓ | ✓ |
+| Mevcut sistemle uyum | — | — | ✓ | ✓ |
+
+Bir bakım formu bütün performans ve entegrasyon testlerinin tamamlandığını kendiliğinden kanıtlamaz.
+
+> Kontrol: Tarih; kapsam; düzenleyici; ekipman kimliği; test yöntemi ve sonucu; açık kusurlar; mevcut sistemle uyum.
+
+### Eski bina, yangın güvenliğinden muaf değildir
+
+Olayın değerlendirilmesinde olay tarihinde geçerli mevzuat ve yapının ruhsat geçmişi önemlidir.
+
+Mevcut bina statüsü bütün güvenlik tedbirlerinden muafiyet anlamına gelmez.
+
+#### Neler yapılmalı?
+
+1. Ruhsat ve kullanım geçmişini belirle.
+2. Uygulanabilir mevcut bina hükümlerini ve kullanım değişikliğini değerlendir.
+3. Sistem gerekliliklerini ayrı ayrı sapta.
+
+#### Örnek
+
+Mevcut binalara ilişkin yağmurlama hükümlerinde, ikiden fazla katlı ve yatak kapasitesi 200'ü aşan oteller için yağmurlama sistemi zorunluluğu öngörülmektedir.
+
+Bu kriter, bütün gerekliliklerin yalnızca yatak sayısından oluştuğu anlamına gelmez.
+
+> Önemli ayrım: 2025 olayının değerlendirilmesi ile daha sonraki YGU kontrol usulleri ayrı tutulmalıdır.
+
+### Önce kontrolün dayanağını belirle
+
+1. Yapının onaylı kullanım amacı, geçerli mimari ve yangın güvenliği projeleri, ruhsat ve revizyon geçmişi ile uygulanabilir mevzuat kriterlerini belirle.
+2. Sahadaki gerçek yapı, mevcut kullanım ve sistemleri incele.
+3. Güncel muayene ve test kayıtlarının kapsamını değerlendir.
+4. Uygulanabilir kriterlere göre sonuçları raporla.
+
+Onaylı proje referansının eksikliği sıradan cihaz uygunsuzluğu değildir.
+
+Fiilî kullanımın belgelenmiş kullanımdan farklı olması kontrolün temel dayanağını etkileyebilir.
+
+Bu eğitim dosyasında otelin özgün onaylı yangın projeleri bulunmadığından gerçek proje-saha karşılaştırmasının tamamlandığı iddia edilmemektedir.
+
+### Hangi sistem, hangi kanıtla değerlendirilir?
+
+| Sistem | Proje referansı | Saha incelemesi | Teknik kanıt |
+| --- | --- | --- | --- |
+| Kaçış düzeni | Mimari ve yangın projesi | Güzergâh ve çıkışlar | İlgili kontrol belgeleri. |
+| Yangın kapıları | Konum ve gerekli nitelik | Kimlik ve fiziksel durum | Performans belgeleri. |
+| Yangın bölmeleri | Bölme sınırları | Açıklıklar ve geçişler | Uygulama belgeleri. |
+| Algılama | Cihaz ve sistem düzeni | Cihaz varlığı ve kimliği | Fonksiyon ve entegrasyon testleri. |
+| Yağmurlama | Mekanik proje | Koruma kapsamı ve ekipman | Muayene ve performans kayıtları. |
+| Duman kontrolü | Sistem tasarımı | Ekipman ve fiziksel düzen | Gerekli performans testleri. |
+| Yangın su kaynağı | Tasarım kapasitesi | Sistem ve su seviyesi | Test ve muayene kayıtları. |
+| Acil aydınlatma | Yerleşim ve besleme | Cihazlar ve durum | Fonksiyon ve süre testleri. |
+
+Her satır ilgili yapıya uygulanabilir koşullara göre değerlendirilir.
+
+### Eksik, çalışmıyor ve doğrulanamıyor aynı şey değildir
+
+- Gerekli sistemin bulunmaması: Gerekliliği geçerli proje veya mevzuatla belirlenen sistem sahada yoktur.
+- Mevcut sistemin işlevsel olmaması: Sistem vardır ancak gerekli işlevini yerine getiremediği belirlenmiştir.
+- Performansın doğrulanamaması: Sistem vardır fakat yeterli teknik kanıt sunulmamıştır.
+
+Kanıt yetersizliği sistemin kesinlikle çalışmadığını göstermez; ancak kanıtsız biçimde uygun kabul edilmesine de dayanak olmaz.
+
+Denetim ve inceleme kayıtlarında bulunmayan sistemler ile mevcut fakat faal olmayan sistemler ayrı ele alınmıştır.
+
+### Somut tespit ve teknik dayanak
+
+Aşağıdaki ifadeler YGU eğitim örnekleridir; Grand Kartal Oteli’ne ait gerçek YGU raporu değildir.
+
+#### Örnek 1 — Otomatik yağmurlama sistemi
+
+Yapı için uygulanabilir gereklilik, geçerli yapı bilgileri ve mevzuat üzerinden belirlenmiştir. Sistemin mevcut saha uygulamasında bulunmadığı tespit edilmiştir.
+
+#### Örnek 2 — Yangın algılama ve uyarı
+
+İncelenen teknik kayıtlarda gerekli fonksiyonların yerine getirilemediği belirtilmiştir; kapsam ve mevcut sistemle ilişki raporda açıklanmıştır.
+
+#### Örnek 3 — Yangın kapısı performansı
+
+Geçerli projede öngörülen yangına dayanım ve duman sızdırmazlık niteliklerini doğrulayacak yeterli teknik kanıt sunulamamıştır.
+
+> Sonuç: Gözlem, belge, teknik değerlendirme ve takip ihtiyacı birbirinden ayrılmalıdır.
+
+### Tespit edilen eksiklik giderildi mi?
+
+1. Yangın güvenlik raporu
+2. İlgili idarenin işlemi ve gerektiğinde süre vermesi
+3. Eksikliklerin giderilmesi
+4. Teknik kanıtların sunulması
+5. Uygunluk kontrolü
+
+Yeni sistem kurulmuş olması veya eksikliğin giderildiğinin bildirilmesi, gerekli doğrulamanın tamamlandığını tek başına göstermez.
+
+YGU ilgili idarenin yerine nihai idari onay veya ret kararı vermez.
+
+### Uygulama 1
+
+![Üstte yangın tesisatının işlendiği kat planı, altta sahadaki pompa odası; ikisi karşılaştırma için birbirine bağlanmıştır.](https://ygurehberi.com/img/vaka/002-12.webp)
+
+- Onaylı proje, sahadaki mevcut düzenle karşılaştırılır.
+- Farklılıklar tek başına sistemin performansını kanıtlamaz.
+- Güncel test ve muayene kayıtları ayrıca değerlendirilir.
+
+### Uygulama 2
+
+Bakım, test ve muayene kayıtları ekipmanın güncel durumunu gösterir.
+
+Kayıt kapsamı, sahadaki sistemle eşleştirilmelidir.
+
+Eksik kanıt, doğrulama ihtiyacını açık bırakır.
+
+### Uygulama 3
+
+1. Bulgu kaydı Bir bulgu, proje ve saha koşullarıyla birlikte kayda alınır.
+2. Düzeltme Düzeltme adımı sorumlu ve kanıtla ilişkilendirilir.
+3. Doğrulama Tamamlanma, doğrulama kaydıyla gösterilir.
+
+### Vakadan çıkarılacak ders
+
+- Yangın güvenliği tek bir ekipmanın varlığıyla doğrulanmaz.
+- Proje, fiilî durum ve güncel kanıt birlikte incelenir.
+- Sınırlar ve belirsizlikler açıkça belirtilir.
+
+### Teknik kanıt nasıl güncel tutulur?
+
+1. Bakım, test ve muayene kayıtları düzenli olarak toplanır.
+2. Kayıtlar ilgili sistem ve ekipmanla eşleştirilir.
+3. Değişiklikler ve doğrulamalar tarihleriyle izlenir.
+
+### Proje, saha ve kanıtın son kontrolü
+
+- Proje: Onaylı proje ile mevcut uygulama karşılaştırılır.
+- Saha: Kontrol bulguları kayıtlarla desteklenir.
+- Kanıt: Açık kalan konular takip için işaretlenir.
+
+### Kaynakların kullanım sınırı
+
+- Kaynaklar, kendi kapsamları içinde değerlendirilir.
+- Teknik tespitler ile adli veya hukuki sonuçlar birbirinden ayrılır.
+- Eksik bilgi, kesin sonuç gibi sunulmaz.
+
+Kaynakların kapsamı, teknik değerlendirme ile sınırlıdır.
 
 ### 03. Gayrettepe Gece Kulübü Yangını: Tadilat, Kullanım ve Kaçış Güvenliği Aynı Anda Değişirse Ne Olur?
 
@@ -21063,6 +21887,362 @@ Onaylı yangın alarm projesi bulunmayan bir yapıda, sistemin fiilen çalışı
 Yer: Complete Care at Holiday City – Vaka 198
 
 Yangın kapıları için hazırlanmış raporun, 8 kapıda kusur tespit etmesine rağmen yapının genel uygunluğunun nasıl değerlendirileceği ele alınmaktadır.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/yangin-kapisi-raporu-8-kapida-kusur
+
+Dokuz rapor hazırdı. Sekizi “eksik veya kırık parça var” diyordu.
+
+New Jersey’de bir bakım evinin yıllık yangın kapısı raporları denetçinin önüne kondu. Kayıt vardı. Denetçi tarihe bakmakla yetinmedi, raporların dördüncü satırını okudu.
+
+![Dokuz yangın kapısı raporu: sekizinde 4. satır kırmızıyla işaretli, birinde “?” var. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/008-1.webp)
+
+- 9 kapı için rapor vardı
+- 8 raporda 4. satır “EVET”
+- 0 kusur için yazılan açıklama
+
+> Bu vakanın sorusu: Dosyada güncel görünen bir muayene raporu varsa, kapının uygun olduğu kanıtlanmış olur mu?
+
+Sayfadaki rapor görselleri temsilîdir. 9 kapıdan biri için 4. satırın nasıl işaretlendiği resmî belgede yazmıyor; bu yüzden “?” ile gösterildi.
+
+### Olay
+
+Complete Care at Holiday City, Toms River, New Jersey (ABD). Tek katlı, 1990’larda yapılmış, tamamı sprinkler korumalı bir bakım evi. 180 yatak kapasitesi var, denetim günü 106 kişi kalıyordu.
+
+1. 1 Mart 2022: Raporların tarihi Tesisin denetçiye sunduğu dokuz yangın kapısı raporu bu tarihi taşıyor.
+2. 30 Haziran 2022: Tesisin sonradan bildirdiği muayene Düzeltme planında yıllık muayenenin bu tarihte bir yüklenici tarafından yapıldığı yazıyor.
+3. 28 Mart 2023: Belge incelemesi Denetçi, bakım müdüründen ve bölge tesis sorumlusundan yıllık kapı muayene kayıtlarını istiyor. Dokuz raporun sekizinde “eksik veya kırık parça var mı?” sorusuna EVET denmiş, açıklama alanı boş bırakılmış.
+4. 29 Mart 2023: Kapanış toplantısı Bulgu, tesis yöneticisine bildiriliyor. Kayıt K 211 (kaçış yolları, genel) başlığı altında açılıyor.
+5. 21 Nisan 2023: Düzeltme planının tamamlanma tarihi Yeni form, eğitim ve yönetici onayı taahhüt ediliyor.
+
+> Tesis yetkililerinin açıklaması: Bakım müdürü, son muayeneyi kendisinden önceki müdürün yaptığını söyledi. İki yetkili de raporlarda “eksik veya kırık parça” yazdığını fark etmediklerini belirtti.
+
+Tutanaktaki SS=F derecesi, ABD bakım evi denetim sisteminde yaygın bir eksikliği anlatır: gerçekleşmiş zarar yoktur, asgariden fazla zarar olasılığı vardır.
+
+### Kayıt ne söylüyor, ne söylemiyor?
+
+Vaka tek bir resmî denetim tutanağına dayanıyor. Tutanakta yazanı, bizim yorumumuzu ve bilinmeyeni ayırmadan doğru ders çıkmaz.
+
+#### Tutanakta yazan
+
+- Raporlar 1 Mart 2022 tarihli.
+- 9 raporun 8’inde 4. madde “EVET”.
+- Bu 8 raporda açıklama alanı boş.
+- Yetkililer ek bilgi veremedi.
+- Bulgu 8/9 kapı için yazıldı.
+
+#### Tutanakta yazmayan
+
+- Hangi parçanın eksik veya kırık olduğu
+- Kapıların numarası ve yeri
+- Dokuzuncu kapıda 4. maddenin cevabı
+- Parçaların sonradan onarılıp onarılmadığı
+- “EVET” işaretinin yanlışlıkla konup konmadığı
+
+#### Aynı belgede iki farklı muayene tarihi
+
+|  | Birinci tarih | İkinci tarih |
+| --- | --- | --- |
+| Tarih | 1 Mart 2022 | 30 Haziran 2022 |
+| Nerede geçiyor? | Denetçinin gördüğü raporlar | Tesisin düzeltme planı |
+| Denetim gününe uzaklığı | 392 gün (1 yılı aşmış) | 271 gün (1 yıl dolmamış) |
+| 4. madde sonucu | 8 raporda EVET | Belgede yazmıyor |
+
+#### Nasıl okumalıyız?
+
+İki tarih birbirini çürütmez; iki ayrı muayene de olabilir. Ama ikinci muayenenin raporu tutanakta değerlendirilmemiş. Elde olmayan rapora dayanarak “kapılar uygundu” da “uygun değildi” de denemez.
+
+#### Proje–saha farkı var mı?
+
+Tutanak onaylı projeyle saha arasında bir fark bildirmiyor. Bu vakadaki fark belge ile belgenin sonucu arasındadır: muayene kaydı var, bildirilen kusurun ele alındığını gösteren kayıt yok.
+
+### Gözden kaçıran form: ters yönlü soru
+
+Aynı adı taşıyan ve Iowa eyaletinin yayımladığı bir formda 12 soru var. On soruda “EVET” iyi haberdir. İki soruda ise “EVET” bir uyarıdır.
+
+| No | Soru (özetlenerek çevrildi) | “EVET” ne anlama gelir? |
+| --- | --- | --- |
+| 1 | Yüzeylerde delik ve kırık yok mu? | Sorun yok |
+| 2 | Cam, çerçeve ve çıtalar sağlam mı? | Sorun yok |
+| 3 | Kanat, menteşe, kasa, donanım ve eşik çalışır durumda mı? | Sorun yok |
+| 4 | Eksik veya kırık parça var mı? | KUSUR VAR |
+| 5 | Kanat–kasa boşluğu sınır içinde mi? | Sorun yok |
+| 6 | Kapı altı boşluğu sınır içinde mi? | Sorun yok |
+| 7 | Kanat tam açıkken bırakılınca tamamen kapanıyor mu? | Sorun yok |
+| 8 | Çift kanatta kapanma sırası doğru mu? | Sorun yok |
+| 9 | Kilit dili kapıyı kapalı tutuyor mu? | Sorun yok |
+| 10 | Çalışmayı engelleyen ek donanım yok mu? | Sorun yok |
+| 11 | Kapı montajdan sonra değiştirilmiş mi? | İNCELENMELİ |
+| 12 | Conta ve fitiller kontrol edildi mi? | Sorun yok |
+
+#### Tuzak nasıl çalışıyor?
+
+Formun altındaki kural yalnız “HAYIR” cevaplarının açıklanmasını ister. Bu yüzden 4. maddede işaretlenen “EVET” hem kusuru bildirir hem de açıklama zorunluluğunu doğurmaz. Sütuna yukarıdan aşağı bakan kişi baştan sona “EVET” görür ve raporu temiz sanır.
+
+Bu bir eğitim çıkarımıdır. Tesisin formunun adı ve 4. maddesi bu formla aynı; ancak tamamının aynı olduğu tutanakta yazmıyor. Kusurun gözden kaçma nedeni olarak kayda geçmiş bir tespit de yok.
+
+### Yangın kapısı tek parça değildir
+
+Yangın kapısı; kanat, kasa, donanım ve sızdırmazlık parçalarının birlikte çalıştığı bir takımdır. “Eksik parça” bu yüzden yalnız görüntü kusuru sayılamaz.
+
+![Yangın kapısının parçaları: kapatıcı, menteşe, etiket, kanat, kasa, cam ve çıtaları, kilit dili, fitil / conta. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/008-2.webp)
+
+- Kapatıcı: Açılan kanadı geri çeker.
+- Menteşe: Kanadı taşır, hizada tutar.
+- Etiket: Kapının kimliğini ve dayanım sınıfını verir.
+- Kanat: Isı ve alevi geciktirir.
+- Kasa: Kanadın oturduğu çerçeve. Duvara sıkı bağlanır.
+- Cam ve çıtaları: Dayanımı kapıyla uyumlu olmalıdır.
+- Kilit dili: Kanadı kapalı konumda tutar.
+- Fitil / conta: Kanat ile kasa arasındaki boşluğu kapatır.
+
+| Eksik parça | İlk sonuç | Yangında etkisi |
+| --- | --- | --- |
+| Kapatıcı | Kapı açık kalır. | Kanat yerinde olsa da bölme açıktır. |
+| Kilit dili / karşılık | Kapı kapanır, kapalı tutulmaz. | Basınç veya hava akımı kanadı aralar. |
+| Fitil / conta | Kapı kapalıdır, çevresi açıktır. | Duman kenardan geçer. |
+| Menteşe / vida | Kanat düşer, sürtünür. | Kapatıcı çalışsa bile kapı oturmaz. |
+
+Eksik parçanın bunlardan hangisi olduğu tutanakta yazmıyor. Tablo, sorunun neden cevapsız bırakılamayacağını gösterir.
+
+### Kapının koruması dört adımda oluşur
+
+Yangın kapısı çoğu zaman açılıp kapanan sıradan bir geçittir. Koruma, kapı bırakıldıktan sonra sırayla gerçekleşen dört hareketle ortaya çıkar.
+
+![Kapının kapanma sırası: kanat bırakılır, kapatıcı çeker, dil karşılığa girer, boşluk kapanır. Temsilî teknik çizim. Kapı üstten görünüyor.](https://ygurehberi.com/img/vaka/008-3.webp)
+
+1. Kanat bırakılır Geçiş biter. Kapı takozla veya eşyayla açık tutulmamalıdır.
+2. Kapatıcı çeker Yay veya hidrolik düzen kanadı kasaya getirir.
+3. Dil karşılığa girer Kapı artık itilerek açılmaz, kol gerekir.
+4. Boşluk kapanır Conta soğuk dumanı, ısıyla şişen fitil sıcak gazı tutar.
+
+#### Neden tek eksik parça bütün kapıyı etkiler?
+
+Zincirin bir halkası koparsa sonrakiler çalışmaz. Kapatıcısı eksik kapıda dil karşılığa ulaşamaz. Dili eksik kapıda conta, kanadı yerinde tutamaz.
+
+#### Dil kapıyı tutmazsa ne olur?
+
+![Solda mandallı, sağda mandalsız kapıda dumanın davranışı. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/008-4.webp)
+
+**Mandallı kapı:** Sıcak gazın itmesi kanadı açamaz, duman yangın tarafında kalır.
+
+**Mandalsız kapı:** Isınan gaz genişler, kanadı aralar. Duman üstten yan bölüme geçer, alttan serin hava çekilir.
+
+### Bakım evinde kapı neden daha kritiktir?
+
+Yatağa bağlı veya yardımla yürüyen kişi binadan hızla çıkarılamaz. İlk hedef çoğu zaman dışarısı değil, aynı kattaki güvenli bölümdür. O bölümü ayıran şey duvar ve kapısıdır.
+
+![Yangın bölümündeki hastanın yangın kapısından geçirilerek aynı kattaki güvenli bölüme taşınması. Temsilî teknik çizim. Complete Care binasının gerçek planı değildir.](https://ygurehberi.com/img/vaka/008-5.webp)
+
+- Kapı açık kalırsa: Duman koridordan güvenli bölüme geçer. Sığınılacak yer kalmaz.
+- Kapı zor açılırsa: Yatak ve tekerlekli sandalye geçemez. Tahliye kapıda durur.
+- Kapı doğru çalışırsa: Personel kişileri bölüm bölüm taşır, zaman kazanır.
+
+> Olay kendi ülkesinin kuralıyla değerlendirildi: ABD’de sağlık yapılarındaki yangın kapısı takımlarının her yıl NFPA 80’e göre muayene ve test edilmesi istenir. Aynı standart, bulunan kusurun gecikmeden giderilmesini de ister. Tutanak bu iki adımın ikisine de bakıyor: muayene yapıldı mı, sonucu işlendi mi?
+
+> Vaka bağlantısı: Tesiste 106 kişi kalıyordu. Düzeltme planında “bütün sakinler etkilenebilir” ifadesi var. Buna rağmen kapıların binadaki yeri belgede yazmıyor; bu nedenle hangi bölümün etkileneceğini söyleyemeyiz.
+
+### Mevzuattaki karşılığı
+
+ABD’deki yıllık kapı muayenesi Türkiye’ye doğrudan taşınamaz. Bizdeki dayanak iki dönemde ayrı okunur.
+
+| Konu | Bugün yürürlükte: Binaların Yangından Korunması Hk. Yönetmelik | 1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği |
+| --- | --- | --- |
+| Yangın kapısı nedir? | Kapalı tutulduğunda duman, ısı ve alevi belirli süre geçirmeyen kapı | Aynı tanıma “kendiliğinden kapanan” ifadesi eklendi |
+| Yangın duvarındaki kapı | Duvar süresinin en az yarısı kadar dayanıklı, kendiliğinden kapanır ve duman sızdırmaz | Duvarla en az aynı süre dayanımlı yangın kapısı |
+| Kaçış merdiveni ve yangın güvenlik holü kapısı | Duman sızdırmaz, kendiliğinden kapanır. En az 60 dk; bodruma ve 4’ten fazla kata hizmet ediyorsa 90 dk | Kat sayısı ve yüksekliğe göre en az 60 veya 90 dk. Koşullar çakışırsa yetkili idareden görüş alınır |
+| Bakım evi | 300 m²’den büyük yatılan kat en az iki yangın kompartımanına ayrılır veya korunumlu yatay tahliye alanı kurulur | Aynı yaklaşım sürüyor; eşik yine 300 m²’nin üzeri |
+| Bakım ve kontrol | Her sistem, cihaz ve ekipman periyodik kontrol, test ve bakıma tabidir | Yapı için periyodik kontrol ve yangın güvenlik raporu gelir |
+
+> Önce yapının dönemini belirle: Yapının hangi hükme tabi olduğu ruhsat tarihine ve geçiş hükümlerine göre belirlenir. Yeni kural eski kapıya kendiliğinden uygulanmaz. Önce onaylı projede kapıdan ne istendiğine bakılır.
+
+> Periyodik kontrol formundaki (EK-6) kapı kriterleri: Kapıda işlevi azaltan sıkışma, gevşeme, paslanma, kırılma, aşınma veya deformasyon olmamalı. Kapı, boşluk kalmadan tam kapanmalı. Kendiliğinden kapanma düzeni çalışmalı.
+
+Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır.
+
+### YGU ne yapar?
+
+YGU kapıyı onarmaz, dayanım deneyi yapmaz. Projedeki kapıyı sahada bulur, belgeyle eşleştirir ve üçü arasındaki kopukluğu yazar.
+
+1. Onaylı proje Hangi kapı yangın kapısı? Dayanım süresi ve duman sızdırmazlık isteği ne? Proje kapıyı işaretlemiyorsa kontrolün ölçütü eksiktir.
+2. Sahadaki kapı Projedeki kapı aynı yerde mi? Etiketi okunuyor mu? Hangi yöne açılıyor? Kapıya numara ver; fotoğrafı numarayla çek.
+3. Gözle kontrol Kanat bırakılınca kapanıyor mu, dil oturuyor mu? Parça eksik mi, kırık mı? Kapıyı farklı açıklıklardan bırakıp izle.
+4. Muayene kaydı Raporun numarası bu kapıya mı ait? Her cevap ne anlama geliyor? Ters yönlü soruları ayrı işaretle.
+5. Rapor Uygun, uygun değil veya doğrulanamadı. Her kararın yanında dayanağı ve fotoğrafı bulunur.
+
+#### YGU yapar
+
+- Projede yazan ile sahadakini karşılaştırır.
+- Raporun sonucunu ve açık kusurunu okur.
+- Doğrulanamayanı “uygun” saymaz.
+- Tespiti kapı numarası ve kanıtla yazar.
+
+#### YGU yapmaz
+
+- Kapıyı söküp içindeki malzemeyi araştırmaz.
+- Yangın dayanım süresini gözle belirlemez.
+- Eksik parçayı kendisi takmaz.
+- Muayene kuruluşunun yerine rapor üretmez.
+
+### Test ve muayene belgesi nasıl okunur?
+
+“Rapor var mı?” ilk sorudur, son soru değildir. Altı soruyu Complete Care dosyasına uygulayalım.
+
+|  | Soru | Complete Care dosyasındaki cevap | Durum |
+| --- | --- | --- | --- |
+| 1 | Hangi kapı? Rapor tek bir kapıyı tanımlıyor mu? | Dokuz ayrı rapor var. Kapı kimlikleri tutanağa yazılmamış. | Belirsiz |
+| 2 | Ne zaman? Tarih geçerli dönemin içinde mi? | 1 Mart 2022 tarihli raporlar denetimde 392 günlük. | Süre aşılmış |
+| 3 | Kim yaptı? Yapan kişi ve yetkinliği belli mi? | Yetkili, önceki müdürün yaptığını söylüyor. Plan ise yüklenici adı veriyor. | Netleşmemiş |
+| 4 | Neyi kapsıyor? Hangi parça ve işlevlere bakılmış? | Form kapıyı madde madde soruyor. Tutanakta yalnız 4. madde aktarılmış. | Kısmen belli |
+| 5 | Sonuç ne? Cevaplar tek tek okunduğunda ne çıkıyor? | Sekiz kapıda eksik veya kırık parça bildirilmiş. | Kusur var |
+| 6 | Kapanış var mı? Kusurun giderildiği gösterilmiş mi? | Açıklama boş, onarım kaydı sunulmamış. | Kanıt yok |
+
+> Üç ayrı şey, üç ayrı kanıt: Raporun varlığı yalnız muayenenin yapıldığını gösterir. Kapının uygunluğunu raporun sonucu, kusurun giderildiğini ise kapanış kaydı gösterir.
+
+#### Kapsam hatasını yakalamanın kısa yolu
+
+- Sayıları eşleştir. Projede kaç yangın kapısı varsa o kadar satır veya rapor olmalı.
+- Cevabı soruyla birlikte oku. Sütunun tamamının aynı olması iyi haber değildir.
+- Boş açıklamaya dur. Kusur bildirip nedenini yazmayan rapor tamamlanmamıştır.
+- Sonraki kaydı iste. İş emri, değişen parça ve tekrar muayene aynı kapı numarasını taşımalı.
+
+### Rapora nasıl girer?
+
+Aynı kapı için iki farklı cümle kurulabilir. Biri sahada görülen kusuru, öteki belgede eksik kalan kanıtı anlatır. İkisi karıştırılmaz.
+
+#### Örnek 1: Sahada görülen kusur (Uygun değil)
+
+**Tespit:** YK-04 numaralı yangın kapısı 90° açıklıktan bırakıldığında kapanmıyor. Kapatıcı kolu yerinde yok.
+
+**Durum:** Uygun değil
+
+**Açıklama:** Kapı kendiliğinden kapanmadığı için iki bölüm arasındaki ayırma sağlanmıyor.
+
+**Dayanak:** Onaylı proje, kat planı: YK-04 yangın kapısı. EK-6 kapı kriterleri: kendiliğinden kapanma, tam kapanma.
+
+**Kanıt:** Kapı numarasını gösteren genel fotoğraf, kapatıcı yakın çekimi, kapanma denemesinin kaydı
+
+#### Örnek 2: Raporda açık kalan sonuç (Kanıt eksik)
+
+**Tespit:** YK-07 kapısının muayene raporunda “eksik veya kırık parça” sorusuna EVET denmiş. Açıklama alanı boş, onarım kaydı sunulmadı.
+
+**Durum:** Muayene kaydı kapının uygunluğunu göstermiyor
+
+**Açıklama:** Sahada gözle eksik parça görülmedi. Raporun neyi kastettiği anlaşılamadı; muayeneyi yapandan yazılı açıklama ve gerekiyorsa tekrar muayene gerekir.
+
+**Dayanak:** Muayene raporu, 4. madde. EK-6 kapı kriterleri.
+
+**Kanıt:** Raporun ilgili sayfası, kapının güncel fotoğrafları, istenen belgenin yazısı
+
+“Kapı bozuk” ile “kapının sağlam olduğu gösterilemedi” aynı şey değildir. İkisi de rapora girer, ama ayrı cümleyle.
+
+Örnekler eğitim amaçlıdır. Kapı numaraları kurgusaldır, Complete Care kapılarına ait değildir.
+
+### Sonraki süreç: kusur nasıl kapanır?
+
+Muayene döngünün başlangıcıdır. Kusur, aynı kapı yeniden kontrol edilip kaydı eklenince kapanır.
+
+1. Muayene Kusur kapı numarasıyla yazılır
+2. İş emri Sorumlu ve tarih belirlenir
+3. Onarım Uygun parça takılır, kaydedilir
+4. Tekrar kontrol Kapanma ve mandal denenir
+5. Kapanış Kayıt aynı dosyaya girer
+
+Complete Care dosyasında ilk halka görülüyor. Kırmızı halkaların kaydı tutanakta yok.
+
+#### Tesisin düzeltme planı neyi kapsıyor?
+
+| Plan maddesi | Tutanaktaki durum |
+| --- | --- |
+| Yeni ve daha açık bir muayene formu | Var |
+| Bakım müdürünün yeni form konusunda eğitilmesi | Var |
+| Raporun yöneticiye verilmesi, 12 ay kalite toplantısında izlenmesi | Var |
+| Sekiz kapıda neyin eksik veya kırık olduğu | Belgede yazmıyor |
+| Parçaların değiştirildiğini gösteren kayıt | Belgede yazmıyor |
+
+> Sistem düzeltmesi ile kapı düzeltmesi farklıdır: Form ve eğitim, kusurun bir daha gözden kaçmasını önler. Mevcut kusuru kapatmaz. İyi bir düzeltme planı iki soruya birden cevap verir: Bu kapı onarıldı mı? Aynı hata nasıl önlenecek?
+
+#### Türkiye’de öngörülen yol
+
+1. Yangın Güvenlik Raporu (EK-7)
+2. İlgili idare süre verir
+3. Yapı sahibi veya yönetici düzeltir
+4. İtfaiye uygunluk kontrolü yapar
+
+Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez.
+
+### Sen YGU olsaydın? Raporu oku
+
+Bir yurtta dört yangın kapısının muayene özeti önünde. Hangi kapılar için ek belge istersin?
+
+| Kapı | Yüzeylerde delik, kırık yok mu? | Eksik veya kırık parça var mı? | Kanat tam kapanıyor mu? | Montajdan sonra değiştirilmiş mi? | Açıklama |
+| --- | --- | --- | --- | --- | --- |
+| YK-01 | EVET | HAYIR | EVET | HAYIR | (boş) |
+| YK-02 | EVET | EVET | EVET | HAYIR | (boş) |
+| YK-03 | EVET | HAYIR | EVET | EVET | Kol yenilendi, belgesi ektedir |
+| YK-04 | EVET | HAYIR | HAYIR | HAYIR | Kapatıcı ayarlandı, tekrar denendi, kapandı |
+
+**A)** Yalnız YK-04. Tek “HAYIR” kapanma sorusunda.
+
+**B)** YK-02. Kusur bildirilmiş, ne olduğu ve giderildiği yazılmamış.
+
+**C)** YK-02 ve YK-03. İkisinde de “EVET” ters anlam taşıyor.
+
+**D)** Hiçbiri. Dört kapının da raporu var.
+
+> En doğru seçenek: B
+
+| Kapı | Gerekçe |
+| --- | --- |
+| YK-01 | Olumlu sorular EVET, ters sorular HAYIR. Açıklama gerekmiyor. |
+| YK-02 | Ters soruya EVET denmiş, parça ve onarım bilgisi yok. Açık kusur. |
+| YK-03 | Kolun yenilendiği yazılmış, belgesi eklenmiş. Belge kapıya uygunsa kayıt tamamdır. |
+| YK-04 | Kapanmama kusuru bulunmuş, ayar ve tekrar deneme yazılmış. Kapanış kaydı var. |
+
+> Kazandığın beceri: Cevabı sütundan değil, sorunun yönünden okuma. A “HAYIR” sözcüğüne, C “EVET” sözcüğüne takılır; ikisi de açıklamayı okumaz.
+
+Uygulama kurgusaldır.
+
+### Sen YGU olsaydın? Rapor ve saha çelişiyor
+
+Bu kez belge ile göz aynı şeyi söylemiyor. Verilere bak, sonra karar ver.
+
+- Muayene raporu: 8 ay önce düzenlenmiş. “Eksik veya kırık parça var mı?”: EVET. Açıklama boş.
+- Saha gözlemi: Kapı bırakılınca kapanıyor, dil karşılığa giriyor. Gözle eksik parça görünmüyor.
+- Yönetici beyanı: “Onarılmıştı galiba.” İş emri ve fatura bulunamadı.
+
+#### Rapora hangisini yazarsın?
+
+**A)** Uygun. Kapı gözümün önünde çalıştı, eski rapor önemsiz.
+
+**B)** Uygun değil. Raporda kusur yazıyor, sahaya bakmaya gerek yok.
+
+**C)** Uygun. Yönetici onarıldığını söyledi, beyanı esas alırım.
+
+**D)** Gözlemi ve rapordaki açık kusuru ayrı yazar, açıklama veya tekrar muayene kaydı isterim.
+
+> En doğru seçenek: D
+
+**A neden zayıf?** Gözle bakış fitilin, gizli vidanın veya kilit gövdesinin durumunu göstermeyebilir. Rapordaki kusurun ne olduğu bilinmeden “görmedim” yeterli değildir.
+
+**B neden zayıf?** Sekiz aylık rapor bugünkü durumu tek başına kanıtlamaz. Arada onarım yapılmış olabilir, işaret yanlış da konmuş olabilir.
+
+**C neden zayıf?** Beyan, kayıt yerine geçmez. “Galiba” sözü kapanış kanıtı değildir.
+
+**D neden güçlü?** Bilineni ve bilinmeyeni ayırır, eksik kanıtı adıyla ister. Okuyan kişi ne yapılacağını anlar.
+
+> Kazandığın beceri: İki kanıt çeliştiğinde birini susturma. Çelişkiyi yaz ve onu çözecek belgeyi iste.
+
+Uygulama kurgusaldır; Complete Care tutanağındaki açık kusur durumundan esinlenmiştir.
+
+### Vakadan çıkarılacak ders
+
+**Rapor, kapının sağlam olduğunu değil; kapıya bakıldığını gösterir.** Sağlam olup olmadığı raporun içindedir.
+
+- Raporu sütun sütun değil, soru soru oku.
+- Kusur bildiren ama açıklaması boş rapor açık iştir.
+- Kusur, aynı kapının tekrar kontrol kaydıyla kapanır.
+- Görev değiştiğinde açık kusur listesi yeni sorumluya devredilir.
+- Görülen kusur ile kanıt eksikliği ayrı cümleyle yazılır.
 
 ### 09. Altı Sprinkler Sisteminden Yalnız İkisi Test Edilmiş: Bu Rapor Tüm Sistemi Kanıtlar mı?
 
