@@ -93,6 +93,12 @@ export const VAKA_SAYFA = {
       ozet: 'Projede açık depo olarak planlanan alanda sahada duvarlar ve raflarla kapalı bir alan oluşturulması durumunda, yangın alarm sisteminin aynı sistem olarak değerlendirilip değerlendirilemeyeceği ele alınmaktadır.',
       gorsel: 'vaka-acik-depo', alt: 'Sundurma altında raflı açık depo', etiketler: ['depolama', 'alarm', 'tadilat'],
       yol: 'acik-depoda-duvar-raf-yangin-alarmi', yayin: '2026-12-25'
+    },
+    {
+      no: '13', baslik: 'Yağmurlama Başlığı Yangında Neden Açılmadı?', yer: 'Gabriel House – Fall River / ABD, 2025',
+      ozet: 'On kişinin hayatını kaybettiği bakım evi yangını üzerinden, tavanda yerinde duran bir yağmurlama başlığının yangında neden açılmayabileceği ve durumu ile modelinin nasıl kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-yagmurlama-basligi', alt: 'Temsilî çizim: yangının başladığı odada açılmayan, koridorda su veren yağmurlama başlığı', etiketler: ['sprinkler', 'denetim'],
+      yol: 'yagmurlama-basligi-yanginda-neden-acilmadi', yayin: '2026-12-26'
     }
   ] as VakaKart[]
 }

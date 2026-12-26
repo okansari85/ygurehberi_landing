@@ -25355,6 +25355,360 @@ Mekân değiştiğinde cihaz yerinde dursa bile sistem aynı sistem değildir.
 - Ses için tek değere değil, ortamla arasındaki farka bak.
 - Kapanış sırası: proje, onay, cihaz, test.
 
+### 13. Yağmurlama Başlığı Yangında Neden Açılmadı?
+
+Yer: Gabriel House – Fall River / ABD, 2025
+
+On kişinin hayatını kaybettiği bakım evi yangını üzerinden, tavanda yerinde duran bir yağmurlama başlığının yangında neden açılmayabileceği ve durumu ile modelinin nasıl kontrol edileceği ele alınmaktadır.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/yagmurlama-basligi-yanginda-neden-acilmadi
+
+Başlık odanın tavanındaydı, ama yangında açılmadı.
+
+13 Temmuz 2025 gecesi, ABD’nin Fall River kentindeki Gabriel House yaşlı bakım evinde yangın çıktı. Binanın tamamında yağmurlama (sprinkler) sistemi vardı. Haberlere göre yangının başladığı odadaki başlık açılmadı. On kişi hayatını kaybetti.
+
+![Solda yangının başladığı oda ve açılmayan başlık, sağda su veren koridor başlığı. Temsilî teknik çizimdir; binanın gerçek planını göstermez.](https://ygurehberi.com/img/vaka/013-1.webp)
+
+- Yangından önce: Bakım evinin sözcüsüne göre sistem, yangından beş gün önce denendi ve çalışır durumda bulundu.
+- Yangın sırasında: Savcılığın açıklamasına göre onlarca başlık gerektiği gibi çalışmadı.
+
+> Bu vakanın sorusu: Tavandaki başlık yerinde duruyor ve sağlam görünüyorsa, yangında açılacağından emin olabilir miyiz?
+
+### Olay
+
+İtfaiyenin olay sonrası raporuna göre bina alarmından yangının bastırılmasına kadar 59 dakika geçti.
+
+#### Temmuz 2025, Gabriel House (Fall River, Massachusetts)
+
+1. 8 Temmuz – Yağmurlama sistemi denendi Bakım evinin sözcüsü, sistemin çalışır durumda bulunduğunu söyledi.
+2. 13 Temmuz 21.38 – Binanın yangın alarmı çaldı İlk ekipler bir dakika sonra yola çıkarıldı.
+3. 21.43 – İlk itfaiye yetkilisi binaya ulaştı İki dakika sonra ikinci kattaki ana girişte büyük alevler görüldü.
+4. 21.46 – Pencerelerde yardım bekleyenler görüldü Ekipler kurtarma çalışmasına başlamıştı.
+5. 21.53 – Üçüncü katta da mahsur kalanlar vardı Ekipler bu katta da büyük alevler olduğunu bildirdi.
+6. 22.37 – Yangın bastırıldı Ekipler binayı ikinci kez aramaya başladı.
+7. Sonuç – 53 kişi kurtarıldı, 10 kişi hayatını kaybetti Kurtarılanların 27’si merdivenle dışarıdan, 26’sı koridor ve merdivenlerden çıkarıldı.
+
+> Yangının nedeni hakkında ne biliniyor?: Yangının kesin nedeni belirlenemedi. Odadaki oksijen cihazının arızalanması veya sigara kullanımı üzerinde duruluyor.
+
+### Proje–saha farkı: başlığın durumu
+
+Yayımlanan kayıtlarda binanın onaylı yağmurlama projesi yok. Bu yüzden “projeye aykırıydı” diyemeyiz. Buradaki fark, başlığın yerinde bulunması ile yangında açılabilmesi arasındadır.
+
+| Bilinmesi gereken | Nereden öğrenilir? |
+| --- | --- |
+| Başlıkların yeri ve sayısı | Onaylı projede |
+| Başlığın markası, modeli ve üretim yılı | Başlığın üzerinde ve malzeme belgesinde |
+| Boya, toz, pas ve darbe izi | Yalnız sahada |
+| Üreticinin geri çağırma duyurusu | Üreticinin ve resmî kurumların yayınlarında |
+
+#### Gabriel House’un geçmişi
+
+| Tarih | Ne oldu? |
+| --- | --- |
+| 1963 | Bina ahşap taşıyıcılı olarak yapıldı. |
+| 1999 | Otel olarak kullanılan bina yaşlı bakım evine dönüştürüldü. |
+| 2001 | Başlık üreticisi Central Sprinkler, yaklaşık 35 milyon başlığı geri çağırdı. |
+| Eylül 2024 | Savcılığa göre bir denetim firması, binadaki çok sayıda başlığın paslandığını ve geri çağrılmış olduğunu işletmeye bildirdi. |
+| Temmuz 2025 | Yangın çıktı. Savcılığa göre bu başlıklar hâlâ değiştirilmemişti. |
+
+> Kullanım değişince ne yapılmalı?: Bir bina otelken bakım evine dönüşürse içindeki kişiler de değişir. Tek başına kaçamayan kişiler için yağmurlama sistemi daha da önemlidir. Bu yüzden sistem, yeni kullanıma göre yeniden değerlendirilmelidir.
+
+### Kayıt ne söylüyor, ne söylemiyor?
+
+Yangınla ilgili inceleme ve dava sürüyor. Bu yüzden kesinleşmiş bilgiler ile henüz kanıtlanmamış iddialar ayrı tutulmalıdır.
+
+> Dava sürüyor: Savcılık, 17 Aralık 2026’da işletme ve iki yetkilisi hakkında dava açıldığını duyurdu. Savunma suçlamaları reddediyor ve sistemin üç ayrı denetimde çalışır bulunduğunu söylüyor. Suçlamalar henüz kanıtlanmadı; bu çalışmada kimseye kusur yüklenmez.
+
+#### Kayıtta yazanlar
+
+- Binanın tamamında yağmurlama sistemi vardı.
+- Yangın sırasında sistemden su aktı.
+- Savcılığa göre onlarca başlık çalışmadı.
+
+#### Teknik değerlendirme
+
+- Odadaki başlık açılmazsa yangın ilk dakikalarda durdurulamaz.
+- Sistemin çalışması, her başlığın açılacağı anlamına gelmez.
+
+#### Eğitim çıkarımı
+
+- Başlığın modeline ve durumuna da bakılır.
+- Geri çağrılan ürünler araştırılır.
+- Eski uyarılar takip edilir.
+
+#### Kayıtlarda bulunmayan bilgiler
+
+- Hangi başlıklar açıldı, hangileri açılmadı? Kesin sayı ve yerleri açıklanmadı.
+- Yangından beş gün önceki denemede başlıkların modeline de bakıldı mı?
+- Eyalet Yangın Müdürlüğünün son raporu ne diyor? Bu rapor henüz yayımlanmadı.
+
+> İki kayıt arasındaki fark: İtfaiyenin raporu, yangın sırasında sistemden su aktığını yazıyor. Savcılık ise onlarca başlığın çalışmadığını söylüyor. Bu iki bilgi çelişmeyebilir; bazı başlıklar açılmış, bazıları açılmamış olabilir.
+
+### Bir başlık nasıl açılır?
+
+Yangında bütün başlıklar birden açılmaz. Her başlık kendi bulunduğu yerde ısınınca açılır ve yalnız altındaki alana su verir.
+
+![Üç başlık: normalde kapak suyu tutar; ısınınca tüp kırılır, su akar; kapak sıkışırsa su akmaz. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/013-2.webp)
+
+| Parça | Görevi nedir? | Bozulursa ne olur? |
+| --- | --- | --- |
+| Cam tüp | Isınınca kırılır ve kapağı serbest bırakır. | Üzerindeki boya veya toz, ısınmasını geciktirebilir. |
+| Kapak ve conta | Suyu tutar, tüp kırılınca yerinden çıkar. | Yerine yapışırsa tüp kırılsa bile su akmaz. |
+| Dağıtıcı | Suyu alana yayar. | Eğilir veya boyanırsa su düzgün dağılmaz. |
+| Rozet | Başlık ile tavan arasındaki boşluğu kapatır. | Eksikse sıcak hava tavan arasına kaçar, başlık geç ısınabilir. |
+
+> Sistem testi neyi dener?: Test sırasında vana, alarm ve su akışı denenir; tavandaki başlıklar açılmaz. Bu yüzden testin olumlu sonuçlanması, her başlığın yangında açılacağını kanıtlamaz.
+
+> Her başlıkta cam tüp var mı?: Bazı başlıklarda cam tüp yerine, ısınınca eriyen metal bir parça bulunur. Çalışma ilkesi aynıdır: ısı, kapağı tutan parçayı devreden çıkarır.
+
+### Geri çağrılan başlık nasıl tanınır?
+
+2001’de geri çağrılan başlıklarda lastik bir conta bulunuyordu. Sudaki tuz ve mineraller bu contayı zamanla bozabiliyor, başlık da yangında açılmayabiliyordu.
+
+![Yağmurlama başlığının parçaları: rozet, kapak ve conta, metal gövde, cam tüp, tüpün oturduğu yer, dağıtıcı. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/013-3.webp)
+
+| Neye bakılır? | Geri çağrılan başlıklarda ne bulunur? |
+| --- | --- |
+| Yazı ve işaret | “CENTRAL”, “STAR” veya “CSC” yazısı, üçgen içinde “G” harfi veya yıldız işareti |
+| İşaretin yeri | Başlığın metal gövdesi veya alttaki dağıtıcı |
+| Üretim yılı | 1970’lerin ortası ile Haziran 2001 arası |
+
+> Konu neden yeniden gündemde?: Ücretsiz değiştirme programı 2007’de sona erdi. ABD Tüketici Ürünleri Güvenliği Komisyonu (CPSC), 24 Eylül 2026’da uyarısını yeniledi ve bu başlıkların birçok binada hâlâ takılı olabileceğini bildirdi.
+
+> ABD’de kural değişiyor: ABD Ulusal Yangından Korunma Birliği (NFPA) standardını değiştirdi. 5 Ocak 2027’den itibaren geri çağrılan başlıkların değiştirilmesi gerekecek.
+
+> Türkiye için hangi dersi çıkarabiliriz?: Kayıtlarda bu başlıkların Türkiye’de kullanıldığına dair bir bilgi yok. Yine de aynı soru her binada sorulabilir: Başlığın markası, modeli ve üretim yılı biliniyor mu?
+
+### Gözle görülen kusurlar
+
+Bazı kusurlar yerden bakınca fark edilir. New Jersey’deki Llanfair House bakım merkezinde 10 Aralık 2015’te yapılan denetimde, dokuz ayrı yerde kusurlu başlık bulundu.
+
+![Dört başlık yan yana: boyalı, tozlu, yeşil tabakalı ve temiz. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/013-4.webp)
+
+| Kusur | Sayı | Nerede görüldü? |
+| --- | --- | --- |
+| Boya | 6 başlık | Fizik tedavi odasının karşısındaki banyo, ikinci kattaki iki hizmet odası, duş odası ve yemek salonu |
+| Toz | 9 başlık | Yemek salonu, 78 numaralı oda, zemin kattaki hemşire bölümü ve karşısındaki banyo |
+| Yeşil tabaka | 3 başlık | Duş odası ve ana giriş. Denetçi bunu oksitlenmenin başlangıcı olarak yazdı. |
+
+Duş odasındaki iki başlıkta hem boya hem yeşil tabaka vardı.
+
+> Denetimden sonra ne yapıldı?: Kusurlu başlıklar 5 Ocak 2016’da değiştirildi. Merkez, bundan sonra bütün başlıkları her ay kontrol edeceğini bildirdi.
+
+> Boyayı temizlemek çözüm değildir: Boyanmış veya paslanmış başlık kazınıp temizlenmez, yenisiyle değiştirilir. Kazımak, başlığın hassas parçalarına zarar verebilir.
+
+> Denetçinin raporundan ne öğreniyoruz?: Kayıtta başlıkların denendiğine dair bir bilgi yok. Denetçi “bu başlıklar yangında açılmaz” demedi; gördüğü kusuru, yerini ve sayısını yazdı.
+
+### Başlığın çevresine de bakılır
+
+Başlık sağlam olabilir, ama su yangına ulaşmayabilir. Bu yüzden başlıkla birlikte altına, yanına ve onu besleyen vanaya da bakılır.
+
+![Suyun yangına ulaşmasını engelleyen dört durum: 1 yüksek istif, 2 lamba veya kanal, 3 asılı süs veya eşya, 4 kapalı vana. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/013-5.webp)
+
+|  | Engel | Neden önemlidir? | Hangi soru sorulur? |
+| --- | --- | --- | --- |
+| 1 | Yüksek istif | Su koliye çarpar, çevreye yayılamaz. | Başlığın altı boş mu? |
+| 2 | Lamba veya kanal | Suyun önünü keser. | Başlığın yanında engel var mı? |
+| 3 | Asılı süs veya eşya | Başlığın ısınmasını ve suyun dağılmasını engeller. | Başlığa bir şey asılmış mı? |
+| 4 | Kapalı vana | Başlık açılsa bile su gelmez. | Vana açık mı, kapanınca haber veriliyor mu? |
+
+> Başlığın altında ne kadar boşluk olmalı?: ABD’de kullanılan NFPA 13 standardı, başlığın altında yaklaşık 45 cm (18 inç) boşluk istiyor. Bu ölçü Türkiye için bağlayıcı değildir. Türkiye’de onaylı projeye ve tasarımda kullanılan TS EN 12845 standardına bakılır.
+
+> Tadilattan sonra yeniden bakılır: Rafların, asma tavanın veya bölme duvarlarının yeri değişince başlıklar yanlış yerde kalabilir. Tadilattan sonra başlıkların yeni düzene uyup uymadığı kontrol edilmelidir.
+
+### Mevzuattaki karşılığı
+
+İki yönetmelik de sistemin yalnız kurulmasını değil, bina kullanıldığı sürece çalışır durumda tutulmasını istiyor.
+
+| Konu | Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik | 1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği |
+| --- | --- | --- |
+| Sistemin çalışması | Bina kullanıldığı sürece gereken hızda devreye girip görevini yapabilmelidir. | Kural değişmedi. |
+| Malzeme ve tasarım | Parçalar TS EN 12259’a, tasarım TS EN 12845’e uygun olmalıdır. Kullanılan ekipman sertifikalı olmalıdır. | Kural değişmedi. |
+| Vanalar | Boru hattındaki bütün vanaların sürekli açık kalması sağlanmalıdır. | Kural değişmedi. |
+| Yedek başlık | Hasar gören başlık hemen değiştirilmelidir. En az altı yedek başlık ve değiştirme anahtarı bulundurulmalıdır. | Yönetmelikte yedek başlık sayısı yazmıyor. Periyodik kontrol formu yedek başlık bulunmasını arıyor. |
+| Kontrol ve bakım | Bina sahibi, yöneticisi veya yazılı olarak görevlendirilen yetkili; kontrol, test ve bakımı yaptırmalıdır. | Yapı sahibi veya yazılı olarak görevlendirdiği yönetici ya da işletmeci periyodik muayeneyi yaptırmalıdır. Belgeler saklanmalıdır. |
+
+> Periyodik kontrol formundaki (EK-6) ölçütler: Başlığın çalışmasını engelleyen bir durum olmamalıdır. Hasarlı, yıpranmış, darbe almış veya paslanmış başlık bulunmamalıdır. Başlığın tipi uygun olmalı, yedek başlık bulunmalıdır.
+
+> Formun sormadığı bilgi: Formda üreticinin geri çağırma duyurusunu soran bir satır yok. YGU, başlığın tipini değerlendirirken marka, model ve üretim yılına da bakabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir.
+
+Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır.
+
+### YGU ne yapar?
+
+YGU başlığı sökmez, denemez ve temizlemez. Yerden bakarak gördüğü kusuru yazar, başlığın modelini ve bakım kayıtlarını araştırır.
+
+1. Projeyi aç Onaylı projede başlıkların yeri, sayısı ve tipi nasıl gösterilmiş? Kat planını yanında bulundur.
+2. Yerden bak Başlıkta boya, toz, pas, darbe izi veya eğilme var mı? Rozeti yerinde mi? Yüksek tavanda dürbün veya kamera kullan.
+3. Çevresini incele Başlığın altında istif, yanında engel, üzerinde asılı eşya var mı? Vana açık mı? Dolap ve depo içlerine de bak.
+4. Modelini öğren Başlığın markası, modeli ve üretim yılı hangi belgede yazıyor? Yedek başlığın üzerindeki yazıyı da oku.
+5. Eski raporları oku Önceki raporlarda başlıklarla ilgili bir uyarı var mı? Giderildiğini gösteren kayıt nerede? Yalnız son raporla yetinme.
+
+#### YGU yapar
+
+- Kusurlu başlığın yerini ve sayısını yazar.
+- Uzaktan ve yakından fotoğraf çeker.
+- Kapanmamış uyarıları rapora taşır.
+
+#### YGU yapmaz
+
+- Başlığa dokunmaz, boyasını kazımaz.
+- “Bu başlık yangında açılmaz” diye kesin hüküm vermez.
+- Kusurun sorumlusunu belirlemez.
+
+### Hangi belge neyi kanıtlar?
+
+Yağmurlama sistemiyle ilgili tek bir “uygun” raporu bütün soruları cevaplamaz. Her belgenin neyi kapsamadığına da bakılır.
+
+| Belge | Neyi gösterir? | Neyi göstermez? |
+| --- | --- | --- |
+| Sistem testi raporu | Vananın, alarmın ve su akışının çalıştığını | Her başlığın yangında açılacağını |
+| Malzeme belgesi | Başlığın markasını, modelini ve üretim yılını | Başlığın bugünkü durumunu |
+| Onaylı proje | Başlıkların yerini ve tipini | Sonradan boyandıklarını veya değiştirildiklerini |
+| Tarihli fotoğraf | Görünen boyayı, tozu ve pası | Başlığın içindeki contanın durumunu |
+| Geri çağırma duyurusu | Hangi modellerin sorunlu olduğunu | Bu modelin binada bulunup bulunmadığını |
+
+> Olumlu bir rapor, eski bir uyarıyı ortadan kaldırmaz: Savunmaya göre Gabriel House’taki sistem, yangından beş gün önce çalışır durumda bulunmuştu. Savcılığa göre ise sorunlu başlıklar aylar önce işletmeye bildirilmişti. Bu yüzden son raporla birlikte önceki uyarılar da okunur.
+
+#### Test raporunda hangi bilgiler aranır?
+
+| Bilgi | Aranacak soru |
+| --- | --- |
+| Kapsam | Yalnız vana ve alarm mı denenmiş, başlıklara da bakılmış mı? |
+| Başlıklar | Marka, model ve üretim yılı yazıyor mu? Boya, pas veya hasar notu var mı? |
+| Uyarılar | Raporun sonunda “değiştirilmeli” veya “tavsiye edilir” gibi bir not var mı? |
+| Sonuç | Uyarının giderildiğini gösteren fatura, fotoğraf veya ikinci bir rapor var mı? |
+
+> Numune testi nedir?: Eski başlıklardan birkaçı sökülüp laboratuvarda denenebilir. Bir başlığın açılıp açılmayacağını gösteren en doğrudan yöntem budur. Bu işi YGU değil, yetkili bir kuruluş yapar.
+
+### Rapora nasıl girer?
+
+“Sprinkler sistemi var” cümlesi, başlıkların durumunu anlatmaz. Kusurun ne olduğu, kaç başlıkta ve nerede görüldüğü yazılmalıdır.
+
+#### Örnek 1: Boyanmış başlıklar (Uygun değil)
+
+**Tespit:** 2. kat koridorundaki sekiz yağmurlama başlığından üçünün gövdesinde ve cam tüpünde tavan boyası görüldü.
+
+**Durum:** Uygun değil
+
+**Açıklama:** Boya, başlığın açılmasını geciktirebilir veya engelleyebilir. Koridor, on iki odanın kaçış yoludur.
+
+**Dayanak:** Başlığın çalışmasını engelleyen bir durum bulunmamalıdır (EK-6, Yağmurlama Sistemi, 2. ölçüt).
+
+**Kanıt:** Üç başlığın yakından çekilmiş fotoğrafı, koridorun genel fotoğrafı, yerleri işaretlenmiş kat planı
+
+#### Örnek 2: Modeli öğrenilemeyen başlıklar (Kontrol edilemedi)
+
+**Tespit:** Depodaki başlıklar yaklaşık 7 metre yüksekte. Hasar görülmedi, ama üzerlerindeki yazı okunamadı. Malzeme belgesi sunulamadı.
+
+**Durum:** Kontrol edilemedi
+
+**Açıklama:** Başlıkların tipinin projeye uygun olup olmadığı anlaşılamadı. Yönetimden malzeme belgesi istendi.
+
+**Dayanak:** Kullanılan başlıkların tipi uygun olmalıdır (EK-6, Yağmurlama Sistemi, 3. ölçüt).
+
+**Kanıt:** Tavanın fotoğrafı, belgenin istendiği tarih, yöneticinin yazılı cevabı
+
+İkinci örnekte başlıklar için “uygun” yazılmaz. Hasar görülmemesi, başlığın doğru tipte olduğunu göstermez.
+
+Örnekler eğitim amacıyla hazırlanmıştır; Gabriel House ve Llanfair House ile ilgisi yoktur.
+
+### Sonraki süreç: uyarı takip edilmeli
+
+Kusurlu başlığı bulmak ilk adımdır. Uyarı dosyada kalırsa tehlike sürer; bu yüzden başlık değiştirilene kadar takip edilir.
+
+1. Say Kusurlu başlıklar kat planında tek tek işaretlenir.
+2. Araştır Marka, model ve yıl için üreticinin duyurularına bakılır.
+3. Önlem al Sistem kapatılırsa bu süre için ek önlem belirlenir.
+4. Değiştir Yetkili firma, projeye uygun yeni başlık takar.
+5. Kaydet Yeni başlığın belgesi ve fotoğrafı dosyaya konur.
+
+| Yönetimden gelen cevap | Yönetime sorulacak soru |
+| --- | --- |
+| “Sistem geçen hafta testten geçti.” | Testte başlıkların durumuna ve modeline de bakıldı mı? |
+| “Biraz boya bulaşmış, sileriz.” | Boyalı başlıkları silmek yerine ne zaman değiştireceksiniz? |
+| “Firma bize bir şey söylemedi.” | Son iki raporun uyarı bölümünü birlikte okuyabilir miyiz? |
+| “Hepsini değiştirmek çok pahalı.” | Hangi başlıkların ne zaman değişeceğini yazılı bir planla gösterebilir misiniz? |
+
+> Uyarının sahibi ve tarihi olmalı: Savcılığa göre denetim firması sorunlu başlıkları yangından yaklaşık on ay önce bildirmişti. Bir uyarıyı yazmak yetmez; kimin, hangi tarihe kadar gidereceği de belirlenmelidir.
+
+#### Türkiye’de öngörülen süreç
+
+1. Yangın Güvenlik Raporu (EK-7)
+2. İlgili idare süre verir
+3. Yapı sahibi veya yönetici eksiği giderir
+4. İtfaiye uygunluk kontrolü yapar
+
+Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez.
+
+### Sen YGU olsaydın? Dört başlık
+
+Bir bakım evinde dört yağmurlama başlığı gördün. Yönetici, sistemin geçen ay testten geçtiğini söylüyor. Raporunda hangi başlıklar için bulgu yazarsın?
+
+![Numaralı dört başlık: 1 temiz, 2 boyalı, 3 tozlu, 4 temiz görünen. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/013-6.webp)
+
+1 numaralı başlık temiz ve modeli projeye uygun. 2 numaralı başlığa tavan boyası bulaşmış. 3 numaralı başlık kalın bir toz tabakasıyla kaplı. 4 numaralı başlık temiz görünüyor, ama malzeme belgesine göre üreticinin geri çağırdığı modellerden biri.
+
+**A)** Yalnız 2. Çünkü boya, açıkça görülen tek kusurdur.
+
+**B)** 2 ve 3. Çünkü ikisinin de kusuru gözle görülüyor.
+
+**C)** 2, 3 ve 4. Çünkü üçü de yangında açılmayabilir veya geç açılabilir.
+
+**D)** Hiçbiri. Çünkü sistem testten geçmiştir.
+
+> En doğru seçenek: C
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden eksik? | Kalın toz tabakasını ve geri çağrılan modeli hesaba katmaz. |
+| B neden eksik? | Yalnız görünen kusurlara bakar. 4 numaralı başlığın sorunu dışarıdan görülmez, belgeden anlaşılır. |
+| D neden yanlış? | Sistem testi başlıkları tek tek denemez. Olumlu sonuç, kusurlu başlığı uygun hâle getirmez. |
+| C neden doğru? | Görünen kusuru sahada, görünmeyen kusuru belgede arar ve ikisini de yazar. |
+
+> Kazandığın beceri: Bir başlığa bakarken iki soru sor: Durumu nasıl? Modeli ne? (Uygulama kurgusaldır.)
+
+### Sen YGU olsaydın? İki farklı rapor
+
+Periyodik kontrolde aynı sisteme ait iki rapor buldun. Raporlar birbirinden farklı şeyler söylüyor. Yağmurlama başlıkları için ne yazarsın?
+
+|  | Bilgi | Ne zamana ait, nasıl öğrendin? |
+| --- | --- | --- |
+| 1 | Yeni rapor: “Vana, alarm ve su akışı denendi. Sistem çalışır durumda.” | Beş gün önce hazırlanmış. |
+| 2 | Eski rapor: “Bazı başlıklar paslı ve üretici tarafından geri çağrılmış. Değiştirilmelidir.” | On ay önce hazırlanmış. |
+| 3 | Tavandaki başlıkların modeli, eski raporda yazan modelle aynı. | Bugün kendin gördün. |
+
+**A)** Uygun. En yeni rapor sistemin çalıştığını söylüyor.
+
+**B)** Uygun değil. Eski uyarı giderilmemiş, aynı başlıklar hâlâ tavanda duruyor.
+
+**C)** Uygun. Eski uyarıyı açıklama bölümüne yazmam yeterlidir.
+
+**D)** Sonuç yazmam. Raporlar farklı olduğu için üçüncü bir rapor beklerim.
+
+> En doğru seçenek: B
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden yanlış? | Yeni raporda başlıklara bakıldığı yazmıyor. O rapor, eski uyarının giderildiğini göstermez. |
+| C neden yanlış? | Değiştirilmesi gereken başlıklar yerinde duruyor. Bilinen bir kusur varken sonuç “uygun” olamaz. |
+| D neden yanlış? | İki rapor farklı konuları incelemiş. Bugün gördüğün başlıklar, sonuca varmak için yeterlidir. |
+| B neden doğru? | Kendi gözlemini iki raporla birlikte değerlendirir. Giderilmeyen uyarıyı bulguya dönüştürür. |
+
+> Kazandığın beceri: Yeni bir rapor okurken önce eskisini aç ve şu soruyu sor: “Önceki uyarı kapatılmış mı?”
+
+Uygulama kurgusaldır.
+
+### Vakadan çıkarılacak ders
+
+**Başlığın tavanda durması yeterli değildir.** Yangında açılabilecek durumda olmalıdır. Bunun için durumuna da modeline de bakılır.
+
+- Boya, toz, pas ve darbe izini yerden bakarak ara.
+- Başlığın markasını, modelini ve üretim yılını öğren.
+- Sistem testinin başlıkları denemediğini unutma.
+- Eski raporlardaki uyarıların kapatılıp kapatılmadığına bak.
+- Kusurlu başlık temizlenmez, değiştirilir.
+
 ## Yakında
 
 - Kısa rehberler: Yangın Kapıları Uygulama Rehberi; Acil Aydınlatma Uygulama Rehberi; Yangın Tatbikatı Planlama Rehberi; Endüstriyel Tesislerde Yangın Kontrol Listesi

@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vakalar-hero.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-dizel-pompa.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-grand-kartal-yangin.webp</image:loc></image:image>
@@ -50,6 +50,7 @@
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yangin-kapisi.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-sprinkler.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-acik-depo.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-yagmurlama-basligi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren/yangin-pompasi-proje-saha-farki</loc>
@@ -95,6 +96,11 @@
     <loc>https://ygurehberi.com/vakalarla-ogren/acik-depoda-duvar-raf-yangin-alarmi</loc>
     <lastmod>2026-12-25</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-acik-depo.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/yagmurlama-basligi-yanginda-neden-acilmadi</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-yagmurlama-basligi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/calisma-alanlari</loc>
