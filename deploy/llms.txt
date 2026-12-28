@@ -25355,6 +25355,719 @@ Mekân değiştiğinde cihaz yerinde dursa bile sistem aynı sistem değildir.
 - Ses için tek değere değil, ortamla arasındaki farka bak.
 - Kapanış sırası: proje, onay, cihaz, test.
 
+### 11. Çıkış Kapısının Önündeki Araç Yanarsa Ne Olur?
+
+Yer: Bronx ve Honolulu / ABD, 2026
+
+Kapının yanında duran bir elektrikli bisiklet ile bir mopedin yandığı iki daire yangını üzerinden, projede yeri doğru olan bir kapının neden çıkış olarak kullanılamayabileceği ve kaçış yolunun kapının iki tarafında nasıl kontrol edileceği ele alınmaktadır.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/cikis-kapisinin-onundeki-arac-yanarsa-ne-olur
+
+Kapı yerindeydi, ama yangın tam çıkış yolunun üzerindeydi.
+
+2026 yılının Ekim ayında, iki gün içinde iki ayrı şehirde birbirine benzeyen iki yangın çıktı. New York’ta elektrikli bir bisiklet, Honolulu’da ise bir moped (motorlu bisiklet) daire kapısının hemen yanında yandı. İçeridekiler kapıdan çıkamadı.
+
+![Kapının hemen içinde yanan elektrikli bisiklet, odalardan gelen kaçış yolunu kapatıyor. Temsilî teknik çizimdir; dairelerin gerçek planını göstermez.](https://ygurehberi.com/img/vaka/011-1.webp)
+
+- Bronx, New York: 28 Ekim 2026’da 13 katlı bir binanın 11. katındaki daire yandı. Elektrikli bisiklet, kapının hemen içindeki mutfakta duruyordu.
+- Punchbowl, Honolulu: 29 Ekim 2026’da 3 katlı bir binanın giriş katındaki daire yandı. Moped ve yanındaki eşyalar ön kapının yanındaydı.
+
+> Bu vakanın sorusu: Bir kapının yeri ve genişliği projeye uygun, kilidi de açık olsun. Önünde bir araç duruyorsa bu kapı yine de çıkış sayılır mı?
+
+### Olay
+
+Bu iki yangının birbiriyle ilgisi yoktur. Ortak noktaları, yanan aracın çıkış kapısının yanında bulunmasıdır.
+
+#### 28 Ekim 2026, Bronx (Patterson Houses, 320 Morris Avenue)
+
+1. 00.50 dolayı – İtfaiyeye ihbar geldi İlk ekip olay yerine 3 dakika 38 saniyede ulaştı.
+2. Varış – Ekipler kapıyı zorlayarak açtı Kapı açılınca şiddetli bir yangınla karşılaştılar. Kapının hemen arkasında bir kişi vardı.
+3. Arama – Ekipler yangının yanından sürünerek geçti Dairedeki diğer kişileri, yangına su sıkmadan önce dışarı çıkardılar.
+4. 02.00’ye kadar – Yangın kontrol altına alındı 11 yaşında bir çocuk hayatını kaybetti, dört kişi ağır yaralandı.
+
+#### 29 Ekim 2026, Honolulu (275 Auwaiolimu Street)
+
+1. 22.09 – İtfaiyeye ihbar geldi İlk ekip olay yerine 22.15’te ulaştı. Arka odada üç kişinin mahsur kaldığı bildirildi.
+2. Müdahale – Ön kapının yanında moped ve eşyalar yanıyordu Yangın dairenin içine yayılmıştı. Ekipler yangını bastırdı ve üç kişiyi kurtardı.
+3. 22.27 – Yangın kontrol altına alındı Yangın 22.36’da tamamen söndürüldü. Bitişik daire dumandan ve sudan zarar gördü.
+
+> Yangınların nedeni hakkında ne biliniyor?: New York İtfaiyesi (FDNY), Bronx’taki yangını elektrikli bisikletin lityum iyon bataryasının başlattığını açıkladı. Honolulu İtfaiyesi ise duyurusunu yayımladığında yangının çıkış yerini ve nedenini hâlâ araştırıyordu.
+
+### Proje–saha farkı: kapı var, yol kapalı
+
+Kayıtlarda iki binanın onaylı projesi bulunmuyor. Bu yüzden “projeye aykırıydı” diyemeyiz. Buradaki fark, kapının projede bulunması ile yangın anında kullanılabilmesi arasındadır.
+
+|  | Örnek | Nerede anlaşılır? |
+| --- | --- | --- |
+| Projede görünenler | Kapı, koridor ve merdiven | Onaylı projede |
+| Projede görünmeyenler | Kapının yanına konan araç, dolap veya koli | Yalnız sahada |
+| Yangında belirleyici olan | Kapıya giden yolun açık olması | Proje ile sahanın karşılaştırmasında |
+
+#### İki yangının karşılaştırması
+
+|  | Bronx | Honolulu |
+| --- | --- | --- |
+| Yanan araç | Elektrikli bisiklet | Moped ve yanındaki eşyalar |
+| Aracın yeri | Daire kapısının hemen içindeki mutfak | Ön kapının yanı |
+| Dairenin katı | 13 katlı binanın 11. katı | 3 katlı binanın giriş katı |
+| İçeride kalanlar | Bir kişi kapının arkasında, diğerleri dairenin içindeydi | Üç kişi arka odadaydı |
+| Yangının nedeni | Lityum iyon batarya | Duyuru tarihinde araştırılıyordu |
+
+> Giriş katında oturmak da yeterli olmadı: Dairelerden biri on birinci katta, diğeri giriş katındaydı. Giriş katında bulunmak da dışarı çıkmaya yetmedi. Çünkü her iki dairede de yangın çıkış kapısının yanındaydı.
+
+> Kaçış yolu nerede başlar?: Kaçış yolu merdivende değil, kişinin bulunduğu yerde başlar. Daire kapısı da bu yolun bir parçasıdır.
+
+### Kayıt ne söylüyor, ne söylemiyor?
+
+İki kayıt da yangınlardan hemen sonra yayımlandı. O gün bazı soruların cevabı henüz bilinmiyordu.
+
+#### Kayıtta yazanlar
+
+- Araçlar kapının yanındaydı.
+- Bronx’taki yangını batarya başlattı.
+- Yetkililere göre Bronx’taki araç, güvenli çıkışı olanaksız hâle getirdi.
+
+#### Teknik değerlendirme
+
+- Yangın, çıkışla aynı noktadaydı.
+- Batarya yangınları hızlı büyür.
+- Kaçmak için kalan süre kısalır.
+
+#### Eğitim çıkarımı
+
+- Kapının önü de kontrol edilir.
+- Araçlar için park yeri gösterilir.
+- Kaçış yolu her gün boş tutulur.
+
+#### Kayıtlarda bulunmayan bilgiler
+
+- Bronx’taki elektrikli bisiklet yangın sırasında şarjda mıydı? Bataryasının güvenlik belgesi var mıydı?
+- Honolulu’daki moped benzinli miydi, elektrikli miydi?
+- Dairelerde duman dedektörü var mıydı? Varsa uyarı verdi mi?
+- Kapıların ve koridorların onaylı projedeki ölçüleri neydi?
+
+> Kaynaklar arasındaki fark: New York Belediyesinin yayımladığı basın toplantısı metnine göre çocuk 11 yaşındaydı. Aynı toplantıda bir konuşmacı çocuktan “ergen” diye söz etti; bir haber kuruluşu ise yaşını 10 olarak yazdı. Bu çalışmada resmî açıklamadaki 11 yaş bilgisi kullanıldı.
+
+> Kayıtlardan çıkarılamayacak sonuçlar: Kayıtlarda kapının kilitli, şarj aletinin bozuk veya bina sakinlerinin kusurlu olduğuna dair bir bilgi yoktur. Bu yüzden böyle bir sonuca varılamaz.
+
+### Yangın kapıdaysa ne olur?
+
+Dairelerin çoğunda tek bir kapı vardır. Yangın başka bir odada çıkarsa içeridekiler bu kapıdan kaçabilir. Yangın kapının yanında çıkarsa kaçacak yer kalmaz.
+
+![Solda yangın arka odada ve çıkış yolu açık, sağda yangın kapının yanında ve çıkış yolu kapalı. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/011-2.webp)
+
+|  | Yangın arka odadaysa | Yangın kapının yanındaysa |
+| --- | --- | --- |
+| Çıkış | Kapı kullanılabilir. | Kapıya ulaşılamaz. |
+| Duman | Önce arka odada birikir. | Kısa sürede çıkış yolunu doldurur. |
+| Yapılması gereken | Dışarı çık, kapıyı arkandan kapat ve 112’yi ara. | Yangından uzak bir odaya geç, odanın kapısını kapat, 112’yi ara ve yerini bildir. |
+| İtfaiyenin girişi | Ekip kapıdan girer ve yangına ilerler. | Ekip kapıyı açar açmaz yangınla karşılaşır. |
+
+> Aracın yeri, markasından daha önemlidir: İki çizimde de daire ve yangın aynıdır; yalnız yangının çıktığı yer değişmiştir. Bu yüzden önce “Araç hangi marka?” diye değil, “Araç nerede duruyor?” diye sorulur.
+
+> Vakayla ilgisi: Bronx’ta ekipler kapıyı açınca şiddetli bir yangınla karşılaştı ve içeridekilere yangının yanından sürünerek ulaştı. Honolulu’da ise ekipler önce kapının yanındaki yangını bastırdı, sonra arka odadaki üç kişiyi kurtardı.
+
+### Batarya yangını neden hızlı büyür?
+
+Elektrikli bisiklet bataryasında yan yana dizilmiş onlarca küçük pil hücresi vardır. Bir hücre, çevresine verebildiğinden daha fazla ısı üretirse kendi kendine ısınmayı sürdürür. Buna ısıl kaçak denir.
+
+![Batarya yangınının üç aşaması: bir hücre aşırı ısınır, ısı komşu hücrelere geçer, bütün batarya yanar. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/011-3.webp)
+
+#### Bir deneyde ölçülen süreler
+
+![Duman görüldükten sonra geçen en uzun süre (saniye): alevin başlaması 10, alevlerin pencerelerden dışarı çıkması 40.](https://ygurehberi.com/img/vaka/011-4.webp)
+
+> Deney nasıl yapıldı?: ABD’deki Yangın Güvenliği Araştırma Enstitüsü (FSRI), oturaklı bir elektrikli skuteri tek katlı deney evinin salon girişinde yaktı. Bataryanın koruma devresi kapatıldı ve batarya bilerek aşırı şarj edildi. Ölçülen süreler normal bir şarjı değil, arızalı bir bataryadaki yangının ne kadar hızlı büyüdüğünü gösterir.
+
+| Durum | Neden tehlikelidir? |
+| --- | --- |
+| Batarya hasar görmüş veya ıslanmışsa | Hücrenin içinde kısa devre oluşabilir. |
+| Uygun olmayan şarj aleti kullanılıyorsa | Batarya aşırı şarj olabilir. |
+| Batarya sönmüş gibi görünüyorsa | İçinde enerji kalmış olabilir ve yeniden tutuşabilir. |
+
+> Bu yangınlar ne sıklıkta görülüyor?: New York’ta 2026’nın başından 28 Ekim’e kadar lityum iyon bataryaların yol açtığı 401 yangın kaydedildi. Bu yangınlarda 74 yaralanma ve 6 ölüm meydana geldi.
+
+### Kapının iki tarafına da bakılır
+
+Kapının açılıp kapandığını görmek yeterli değildir. Kapının iki tarafında ne bulunduğuna da bakmak gerekir.
+
+![Bakılacak üç bölüm: 1 kapının iç tarafı, 2 kapının dış tarafı, 3 ortak kaçış yolu. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/011-5.webp)
+
+| Bölüm | Neler bulunabilir? | Hangi soru sorulur? |
+| --- | --- | --- |
+| 1 İç taraf | Ayakkabılık, bisiklet, koli, şarj kablosu | Kapı tam açılıyor mu? Yanında yanabilecek bir eşya var mı? |
+| 2 Dış taraf | Koridora bırakılan araç, çocuk arabası, saksı | Kapıdan çıkan kişi koridora rahatça geçebiliyor mu? |
+| 3 Ortak yol | Sahanlıktaki moped, merdiven altındaki eşya | Bir dairenin eşyası, kattaki herkesin yolunu kapatıyor mu? |
+
+> 150 cm genişliğindeki koridora 65 cm yer kaplayan bir bisiklet bırakılırsa:: 150 − 65 = 85 cm geçiş kalır
+
+> Aracın yanından geçilebilmesi yeterli değildir: Ortak koridorların genişliği bugün en az 110 cm, yeni yönetmeliğe göre en az 120 cm olmalıdır. Kalan 85 cm ikisinin de altındadır. Koridor 200 cm olsaydı bile tehlike sürerdi; çünkü araç yandığında koridordan geçilemez.
+
+> Koridordan görünmeyen tehlike: Bronx’ta araç dairenin içindeydi; koridordan bakan biri onu göremezdi. Yalnız ortak alanları kontrol etmek bu tehlikeyi ortaya çıkarmaz. Bu yüzden bina sakinlerinin de bilgilendirilmesi gerekir.
+
+### Araç nereye konulmalı?
+
+“Aracı buraya koymayın” demek yeterli değildir. Başka bir yer gösterilmezse araç ertesi gün yine aynı yere bırakılır. New York’ta konut yöneticileri için hazırlanan rehber, uygun yerleri öncelik sırasına göre veriyor.
+
+- 1. Bina dışı: Yağmurdan ve güneşten korunan, güvenli bir alan
+- 2. Ayrı bir oda: Yalnız bu iş için kullanılan, çıkışlardan uzak bir oda
+- 3. Daire içi: Başka yer yoksa, kapıdan uzakta ve gözetim altında
+
+| Yer veya durum | Uygun mu? | Neden? |
+| --- | --- | --- |
+| Daire kapısının yanı | Hayır | Araç yanarsa tek çıkış kapanır. |
+| Kat koridoru ve sahanlık | Hayır | Araç yanarsa kattaki herkesin yolu kapanır. |
+| Merdiven altı ve merdiven evi | Hayır | Duman üst katlara yayılır. |
+| Yatak odası | Hayır | Uyuyan kişi yangını geç fark eder. |
+| Gece veya evde kimse yokken şarj | Hayır | Yangının başladığını gören olmaz. |
+| Bina dışındaki korunaklı alan | Evet | Yangın, binanın kaçış yolunu kapatmaz. |
+
+> Ayrı oda nasıl olmalı?: New York’taki kurala göre aynı yerde altı veya daha fazla araç şarj ediliyorsa o oda başka bir amaçla kullanılamaz. Odada yağmurlama (sprinkler) sistemi ve duman dedektörü bulunmalı, odaya yetkisiz kişiler girememeli, oda yangına bir saat dayanıklı bölmeyle ayrılmalıdır.
+
+> Bu ölçütler Türkiye için bağlayıcı değildir: Bu kurallar New York’ta geçerlidir. Türkiye’deki bina yönetimleri, araçlar için yer seçerken bunlardan iyi uygulama örneği olarak yararlanabilir.
+
+> Mopedler için ayrı bir kural var: Aynı rehbere göre New York’ta benzinli ve elektrikli mopedlerin daire içinde bulundurulması yasaktır.
+
+### Mevzuattaki karşılığı
+
+İki yönetmelikte de “bisiklet” veya “moped” sözcüğü geçmiyor. Bu bir eksiklik değildir; çünkü kural, eşyanın türüyle değil kaçış yolunun boş tutulmasıyla ilgilidir.
+
+| Konu | Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik | 1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği |
+| --- | --- | --- |
+| Kaçış yolu nerede başlar? | Binanın herhangi bir noktasından başlar. Odadan ve daireden çıkış da bu yolun parçasıdır. | Tanım değişmedi. |
+| Kapının önü | Kapılar açılabilir durumda olmalı, önlerinde engel bulunmamalıdır. | Kural değişmedi. |
+| Yol üzerindeki eşya | Kaçış yolu serbest ve engelsiz tutulmalıdır. | Kaçış yolunu engelleyen veya daraltan ürün, cihaz ve ekipman bulundurulamaz, kullanılamaz, depolanamaz. |
+| Kaçış merdiveni | Boş tutulmasından bina sahibi ve yöneticisi sorumludur. | Boş tutulmasından yapı sahibi, yöneticisi veya işletmecisi sorumludur. |
+| Koridor genişliği | Ortak koridor olarak da kullanılan kaçış yolu en az 110 cm olmalıdır. | Genel olarak en az 120 cm olmalıdır. |
+
+> Yeni yönetmelik üç davranışı açıkça yasaklıyor: Kaçış yolunu engelleyen veya daraltan eşya bu yolda bulundurulamaz, kullanılamaz ve depolanamaz. Koridorda şarj edilen veya geceleri koridora bırakılan araçlar da yolu daraltıyorsa bu yasağın kapsamına girer.
+
+> Periyodik kontrol formundaki (EK-6) ölçütler: Kaçış yolu kapılarının iki tarafında da eşya, ekipman veya benzeri bir engel bulunmamalıdır. Bütün kaçış yolları her an kullanılabilir durumda olmalıdır.
+
+Yeni yönetmelik, elektrikli araçların şarjını otoparklar için düzenliyor; elektrikli bisikletlerden ayrıca söz etmiyor. Formun hazırlık metninde daire içi için ayrı bir satır da yok. Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır.
+
+### YGU ne yapar?
+
+YGU bataryayı test etmez, aracı da yerinden kaldırmaz. Kaçış yolunu baştan sona yürür, gördüğü engelin yerini ve etkisini rapora yazar.
+
+1. Kaçış yolunu belirle Onaylı projede hangi koridor, hol ve merdiven kaçış yolu olarak gösterilmiş? Kapılar nerede? Yolu kat planının üzerinde işaretle.
+2. Yolu yürü En üst kattan bina dışına kadar yürü. Her kapının iki tarafına da bak. Merdiven altına ve sahanlıklara bakmayı unutma.
+3. İzlere bak Koridorda priz, uzatma kablosu veya şarj aleti var mı? Araç o anda orada olmasa bile priz ve kablo fikir verir.
+4. Yönetime sor Yönetim araçlar için yer ayırmış mı? Bu yeri bina sakinlerine duyurmuş mu? Cevabı kimin verdiğini de not et.
+5. Rapora yaz Engelin hangi katta ve hangi kapının yanında olduğunu, yolu nasıl etkilediğini yaz. Araç sahibinin adını yazma.
+
+#### YGU yapar
+
+- Kapının iki tarafını da kontrol eder.
+- Engelin yerini yazar ve fotoğrafını çeker.
+- Tehlikeyi yönetime aynı gün bildirir.
+
+#### YGU yapmaz
+
+- Bataryanın sağlam olup olmadığına karar vermez.
+- Eşyayı kendisi taşımaz.
+- Aracın kime ait olduğunu araştırmaz.
+
+### Hangi belge neyi kanıtlar?
+
+Muayene raporu, kaçış yolunun boş olduğunu kanıtlamaz. Yolun boş olduğu kontrol sırasında gözle görülür; boş kalması ise yönetimin düzenli takibine bağlıdır.
+
+| Belge | Neyi gösterir? | Neyi göstermez? |
+| --- | --- | --- |
+| Yangın kapısı muayene raporu | Kapının ve donanımının durumunu | Kapının önüne sonradan araç konulmadığını |
+| Duman dedektörü test kaydı | Dedektörün uyarı verdiğini | Uyarıyı duyan kişinin dışarı çıkabildiğini |
+| Tatbikat tutanağı | Yolun o gün kullanılabildiğini | Yolun ertesi gün de boş kaldığını |
+| Yönetim duyurusu | Kuralın bildirildiğini | Kurala uyulduğunu |
+| Tarihli fotoğraf | Çekildiği andaki durumu | Başka bir gündeki durumu |
+
+> Raporu olumlu olan kapının yolu kapalı olabilir: Bir kapının muayene raporu kusursuz olabilir; aynı kapının önünde bir moped de durabilir. Bu iki bilgi birbiriyle çelişmez. Çünkü rapor kapının, gözlem ise yolun durumunu gösterir.
+
+#### Hangi fotoğraflar çekilmeli?
+
+|  | Fotoğraf | Ne işe yarar? |
+| --- | --- | --- |
+| 1 | Koridorun tamamını gösteren uzak çekim | Aracın kaçış yolunun neresinde durduğunu gösterir. |
+| 2 | Kapıyı ve aracı birlikte gösteren yakın çekim | Hangi kapının etkilendiğini gösterir. |
+| 3 | Priz, kablo veya şarj aletinin yakın çekimi | Aracın orada şarj edildiğini düşündüren izleri gösterir. |
+
+> Kişisel bilgiler görünmemeli: Fotoğrafta kişilerin yüzü, kapıdaki isimler ve dairelerin içi görünmemelidir. Raporun konusu kişiler değil, kaçış yolunun durumudur.
+
+### Rapora nasıl girer?
+
+“Koridorda eşya var” cümlesi, okuyana engelin yerini anlatmaz. Engelin ne olduğu, nerede durduğu ve hangi yolu etkilediği birlikte yazılmalıdır.
+
+#### Örnek 1: Koridorda şarj edilen araç (Uygun değil)
+
+**Tespit:** 4. kat koridorunda, 12 numaralı dairenin kapısının yanında prize bağlı bir elektrikli bisiklet görüldü. Araç, projede 150 cm gösterilen koridor genişliğinin yarıya yakınını kaplıyor.
+
+**Durum:** Uygun değil
+
+**Açıklama:** Bu koridor iki dairenin ortak kaçış yoludur. Araç yolu daraltıyor; yanarsa yolu tamamen kapatabilir.
+
+**Dayanak:** Kaçış yolları her an engelsiz olmalı, kaçış yolu kapılarının iki tarafında da engel bulunmamalıdır.
+
+**Kanıt:** Tarihli üç fotoğraf, kat ve kapı numarası, onaylı kat planı
+
+#### Örnek 2: Kilitli bisiklet odası (Kontrol edilemedi)
+
+**Tespit:** Zemin katta, merdiven holüne açılan bisiklet odası kilitliydi. Yönetici kontrol günü odanın anahtarını bulamadı.
+
+**Durum:** Kontrol edilemedi
+
+**Açıklama:** Odada kaç araç bulunduğu ve şarj yapılıp yapılmadığı görülemedi. Merdiven holünde engel yoktu.
+
+**Dayanak:** Onaylı kat planına göre oda, kaçış yolu üzerindeki hole açılıyor. Bu nedenle odanın da görülmesi gerekir.
+
+**Kanıt:** Kapının fotoğrafı, anahtarın istendiği saat, yöneticinin yazılı açıklaması
+
+İkinci örnekte “uygun” da “uygun değil” de yazılmaz. Odanın içi görülemediği için raporda bu durum açıkça belirtilir.
+
+Örnekler eğitim amacıyla hazırlanmıştır; Bronx ve Honolulu’daki binalarla ilgisi yoktur.
+
+### Sonraki süreç: araç geri gelmemeli
+
+Aracı kaldırmak birkaç dakika sürer. Asıl önemli olan, aracın ertesi gün yine aynı yere bırakılmamasıdır.
+
+1. Yolu boşalt Araç aynı gün kaldırılır.
+2. Yer göster Bina dışında veya ayrı bir odada park yeri belirlenir.
+3. Şarjı önle Koridordaki prizler araç şarjı için kullanılmaz.
+4. Duyur Kural ve yeni park yeri yazılı olarak bildirilir.
+5. Takip et Yönetim yolu düzenli kontrol eder ve kaydeder.
+
+| Yönetimden gelen cevap | Yönetime sorulacak soru |
+| --- | --- |
+| “Aracı kaldırdık.” | Nereye kaldırdınız? Başka bir katın koridoruna mı? |
+| “Duyuru astık.” | Araçlar için başka bir yer de gösterdiniz mi? |
+| “Herkes yasak olduğunu biliyor.” | Yazılı bir kural var mı? Koridorları en son ne zaman kontrol ettiniz? |
+| “Dışarı koyarsak çalınır.” | Bu kaygınız yerinde. Dışarıda kilitli ve korunaklı bir yer ayırabilir misiniz? |
+
+> Yasaklamak neden tek başına yetmez?: Başka bir yer gösterilmezse araç koridordan dairenin içine, belki de kapının hemen yanına taşınır. Bronx’taki araç da dairenin içindeydi. Böyle bir yasak tehlikeyi ortadan kaldırmaz, yalnız yerini değiştirir.
+
+#### Türkiye’de öngörülen süreç
+
+1. Yangın Güvenlik Raporu (EK-7)
+2. İlgili idare süre verir
+3. Yapı sahibi veya yönetici eksiği giderir
+4. İtfaiye uygunluk kontrolü yapar
+
+Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez.
+
+### Sen YGU olsaydın? Dört araç
+
+Bir apartmanın zemin katında dört araç gördün. Hangileri için “uygun değil” yazarsın?
+
+![Zemin kat planında numaralı dört araç: 1 koridorda, 2 merdivenin önünde, 3 bisiklet odasında, 4 son çıkışın yanında. Temsilî teknik çizim. Yeşil çizgi kaçış yolunu gösterir.](https://ygurehberi.com/img/vaka/011-6.webp)
+
+1 numaralı araç koridorda duruyor, yanından geçilebiliyor. 2 numaralı araç merdivenin ilk basamaklarının önünde. 3 numaralı araç, projede de gösterilen ayrı bir odada; odanın kapısı kapalı. 4 numaralı araç son çıkışın yanında, şarj edilmiyor.
+
+**A)** Yalnız 2. Çünkü merdiveni kapatan tek araç odur.
+
+**B)** 2 ve 4. Çünkü biri merdivenin önünde, diğeri son çıkışın yanındadır.
+
+**C)** Dördü de. Çünkü bina içinde araç bulundurulamaz.
+
+**D)** 1, 2 ve 4. Çünkü üçü de kaçış yolunun üzerindedir.
+
+> En doğru seçenek: D
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A ve B neden eksik? | 1 numaralı aracı, yanından geçilebildiği için hesaba katmaz. Oysa kural, yolun geçilebilir olmasını değil boş olmasını ister. |
+| C neden yanlış? | 3 numaralı araç kaçış yolunun üzerinde değil, kendisine ayrılmış odadadır. Yanlış bir bulgu, rapordaki doğru bulgulara duyulan güveni de azaltır. |
+| D neden doğru? | Aracın türüne değil durduğu yere bakar. 4 numaralı aracın şarj edilmemesi onu uygun hâle getirmez. |
+
+> Kazandığın beceri: Önce planda kaçış yolunu çiz, sonra eşyaların yerini işaretle. Kaçış yolunun üzerinde kalan her eşya bir bulgudur. (Uygulama kurgusaldır.)
+
+### Sen YGU olsaydın? Boş koridor
+
+Periyodik kontrolde 5. kat koridorunun tamamen boş olduğunu gördün. Ancak bu koridorla ilgili üç bilgi daha edindin:
+
+|  | Bilgi | Ne zamana ait, nasıl öğrendin? |
+| --- | --- | --- |
+| 1 | Kapıların yanında üç priz, zeminde lastik izleri var. | Bugün kendin gördün. |
+| 2 | Yönetici, aynı koridorda üç elektrikli bisikletin şarj edildiğini gösteren bir fotoğraf verdi. | Fotoğraf bir ay önce çekilmiş. |
+| 3 | Yönetici “Hepsini kaldırdık, artık getirmiyorlar.” dedi. | Bugün yöneticiden duydun. Yazılı kural ve ayrılmış park yeri yok. |
+
+**A)** Kaçış yolu bugün uygun. Prizleri ve araçlar için yer ayrılmadığını açıklamaya yazarım.
+
+**B)** Uygun değil. Bir ay önce çekilen fotoğraf bunun için yeterli kanıttır.
+
+**C)** Uygun. Koridor boş olduğu için başka bir şey yazmam gerekmez.
+
+**D)** Sonuç yazmam. Araçların yeniden getirildiği bir gün tekrar gelirim.
+
+> En doğru seçenek: A
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| B neden yanlış? | Geçmişteki durumu bugünkü bulgu gibi yazar. Oysa rapor, kontrol günündeki durumu anlatmalıdır. |
+| C neden eksik? | Gördüğü izleri rapora yazmaz. Yönetim de sorunun yeniden ortaya çıkabileceğini öğrenemez. |
+| D neden yanlış? | Kontrol günü gördüğü durumu rapora geçirmez. YGU’nun görevi bina sakinlerini suçüstü yakalamak değildir. |
+| A neden doğru? | Kendi gözlemini, eski fotoğrafı ve yöneticinin sözünü birbirinden ayırır. Bugünkü durumu doğru yazar, ileride çıkabilecek sorun için de yönetimi uyarır. |
+
+> Kazandığın beceri: Bir bilgiyi rapora yazmadan önce kendine iki soru sor: Bu bilgi ne zamana ait? Kendim mi gördüm, başkasından mı duydum?
+
+Uygulama kurgusaldır.
+
+### Vakadan çıkarılacak ders
+
+**Kapının yerinde olması yeterli değildir.** Kapıya giden yol her zaman açık olmalıdır. Kapının iki tarafı da boş tutulmalıdır.
+
+- Kaçış yolu kişinin bulunduğu yerde başlar.
+- Kapının iki tarafını da kontrol et.
+- Batarya yangını saniyeler içinde büyüyebilir.
+- Yalnız yasak koyma, araçlar için yer de göster.
+- Raporda bugün gördüğünü yaz, tehlikeye işaret eden izleri de belirt.
+
+### 12. Testten Geçen Jeneratör Kesintide Neden Durdu?
+
+Yer: Port Augusta Hastanesi – Güney Avustralya, 2016
+
+Dört saatlik testte sorun çıkarmayan hastane jeneratörünün sekiz gün sonraki kesintide durması üzerinden, test raporunun neyi kanıtladığı ve jeneratörün yük, süre, bakım ve proje bilgilerinin nasıl kontrol edileceği ele alınmaktadır.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/testten-gecen-jenerator-kesintide-neden-durdu
+
+Testte sorun çıkarmayan jeneratör, sekiz gün sonraki kesintide durdu.
+
+Avustralya’daki Port Augusta Hastanesinin jeneratörü 20 Eylül 2016’da dört saat boyunca denendi ve bir sorun görülmedi. 28 Eylül’de hastanenin elektriği kesildi. Jeneratör devreye girdi, ama yaklaşık bir buçuk saat sonra durdu.
+
+![Şebeke elektriği kesilmiş, jeneratör de durmuş; hastaneye elektrik ulaşmıyor. Temsilî teknik çizimdir; hastanenin gerçek tesisatını göstermez.](https://ygurehberi.com/img/vaka/012-1.webp)
+
+- Testte: Jeneratör 20 Eylül 2016’da dört saat çalıştı. Yük en çok 75 kW’a çıktı. Kayıtta bir sorun yazmıyor.
+- Kesintide: Hastane, 28 Eylül 2016’da jeneratör arızaları yüzünden toplam yaklaşık 5,5 saat elektriksiz kaldı.
+
+> Bu vakanın sorusu: Testten geçen bir jeneratör kesintide neden durur? Test raporu bize aslında neyi gösterir?
+
+### Olay
+
+Hastane 28 Eylül 2016’da iki kez elektriksiz kaldı. Her seferinde jeneratörde başka bir arıza vardı.
+
+#### 28 Eylül 2016, Port Augusta Hastanesi (Güney Avustralya)
+
+1. 11.15 – Hastanenin elektriği kesildi Jeneratör kendiliğinden devreye girdi.
+2. 12.45 – Jeneratör ilk kez durdu Yüksek su sıcaklığı alarmı verdi. Yeniden çalıştırıldı, yağ kaçağı görülünce kapatıldı.
+3. 15.15 – Yağ borusu onarıldı Jeneratör yeniden devreye girdi. Hastane yaklaşık 2,5 saat elektriksiz kalmıştı.
+4. 15.48 – Eyaletin tamamında elektrik kesildi Şiddetli fırtına, elektrik iletim hattının direklerine zarar verdi.
+5. 16.30 – Yakıt hortumu yırtıldı Jeneratör ikinci kez kapatıldı.
+6. 19.30 dolayı – Geçici jeneratör bağlandı Elektrik dağıtım şirketi hastaneye bir jeneratör getirdi. Hastane yaklaşık 3 saat daha elektriksiz kalmıştı.
+7. 29 Eylül, 17.00 – Şebeke elektriği geri geldi Geçici jeneratör 16.15’te durunca, onarılan jeneratör 45 dakika çalıştı.
+
+> Bu sırada hastanede ne yapıldı?: İki küçük jeneratörle ilaç buzdolapları ve haberleşme sistemi çalıştırıldı. Raporda hastaların zarar gördüğüne dair bir bilgi yok.
+
+### Proje–saha farkı: yük değişmiş
+
+Raporda jeneratörün onaylı projesi yer almıyor. Bu yüzden “projeye aykırıydı” diyemeyiz. Kayıttan anlaşılan fark, jeneratör aynı kalırken bulunduğu binanın ve beslediği yükün değişmesidir.
+
+| Yıl | Ne oldu? | Kayıtta ne yazıyor? |
+| --- | --- | --- |
+| 1972 | Jeneratör üretildi ve eski hastanenin yönetim binasına kuruldu. | Motorun gücü 219 kW’tır. |
+| 1997 dolayı | Yeni hastane binasına taşındı. | Raporda, gücünün yeni bina için yeniden hesaplandığına dair bir bilgi yok. |
+| Sonraki yıllar | Jeneratörün beslediği hatta yeni yükler eklendi. | Raporda bu yüklerin listesi yok. |
+| 2016 | 44 yaşındaydı ve toplam 407 saat çalışmıştı. | Bu sürenin büyük bölümü testlerde geçmişti. |
+
+#### Projede bak, sahada karşılaştır
+
+| Karşılaştırılan | Projede | Sahada |
+| --- | --- | --- |
+| Jeneratörün kimliği | Projedeki marka, model ve güç | Etiketteki marka, model ve güç |
+| Beslediği sistemler | Tek hat şemasındaki acil yükler | Acil panoya bağlı gerçek yükler |
+| Yakıt | Projedeki depo ve hacmi | Depodaki yakıt ve seviye göstergesi |
+| Yeri | Projedeki jeneratör odası | Jeneratörün bugün bulunduğu yer |
+
+> Fark yalnız etikette aranmaz: Port Augusta’daki jeneratör 1972’den beri aynıydı. Değişen, ona bağlanan yüktü. Bu yüzden yalnız etikete bakmak yetmez; jeneratörün bugün neyi beslediğine de bakılır.
+
+### Kayıt ne söylüyor, ne söylemiyor?
+
+Eyalet hükümeti, jeneratörün neden durduğunu bağımsız bir mühendislik firmasına inceletti ve raporu yayımladı. Rapor bazı soruları açık bırakıyor.
+
+#### Kayıtta yazanlar
+
+- Son testte yük en çok 75 kW’tı.
+- Jeneratör, acil yükün tamamıyla hiç denenmemişti.
+- Düzenli bir koruyucu bakım programı yoktu.
+
+#### Teknik değerlendirme
+
+- Düşük yükle yapılan test, gerçek kesintiyi temsil etmez.
+- Hortum ve borunun eskidiği ancak bakımda fark edilir.
+
+#### Eğitim çıkarımı
+
+- Test raporunda yüke de bakılır.
+- Testin dışında kalan bölümler sorulur.
+- Bakım kaydı ayrıca istenir.
+
+#### Kayıtlarda bulunmayan bilgiler
+
+- Kesinti sırasında jeneratöre tam olarak ne kadar yük bindi? Yalnız göstergenin 300 amperin biraz altında olduğu biliniyor.
+- Motor neden aşırı ısındı? Rapor kesin bir neden göstermiyor.
+- Acil hattan hangi bölümlerin beslendiğini gösteren güncel bir liste var mıydı?
+- Jeneratör yeni binaya taşınırken gücünün yeterli olup olmadığı hesaplandı mı?
+
+> Raporun kendi içindeki fark: Raporun özeti, jeneratörün bugünkü acil yüke göre küçük kaldığını yazıyor. Sonuç bölümü ise kesinti sırasında aşırı yüklenmediğini belirtiyor. Bu yüzden “jeneratör aşırı yük nedeniyle durdu” diyemeyiz.
+
+> Kayıtlardan çıkarılamayacak sonuçlar: Rapor hiçbir kişiyi veya kuruluşu suçlamıyor; arızaları yaş, bakım ve mekanik nedenlerle açıklıyor. Bu çalışmada da kimseye kusur yüklenmez.
+
+### Test neyi denedi?
+
+Testin yapılmış olması tek başına yeterli değildir. Jeneratörün ne kadar yükle ve hangi bölümleri besleyerek çalıştırıldığına da bakılır.
+
+![Son testteki yük 75 kW, acil yükün tamamı 198 kW, motorun gücü 219 kW. Acil yük, kesintiden sonra 7 Kasım 2016’da ölçüldü. Kesinti günündeki yük bundan farklı olabilir.](https://ygurehberi.com/img/vaka/012-2.webp)
+
+| Testte elektrik verilen bölümler | Testin dışında bırakılan bölümler |
+| --- | --- |
+| A, B ve C servisleri, acil servis ve karşılama bölümü | Ameliyathaneler ve klimaları, mutfak, böbrek hastalıkları birimi, kemoterapi, eczane ve doğumhane |
+
+> Son test, gerçek yükün ne kadarını kapsıyordu?: Son testte kullanılan 75 kW, sonradan ölçülen 198 kW’lık acil yükün yaklaşık %38’idir. Rapora göre jeneratör, acil yükün tamamıyla hiç denenmemişti.
+
+> Avustralya’da test için hangi ölçüt var?: Raporda anılan Avustralya standardı (AS 3009), jeneratörün en geç ayda bir, en az dört saat yük altında çalıştırılmasını istiyor. Yük, jeneratör gücünün en az %40’ı olmalıdır. Son testteki yük ise motor gücünün %34’üydü. Bu ölçüt Türkiye için bağlayıcı değildir.
+
+> Testler düzenli yapılabildi mi?: 2016’nın ilk dokuz ayında dört saatlik testlerin yalnız dördü tamamlandı. Öbür aylarda testler iptal edildi, yarıda kaldı veya hiç yapılmadı.
+
+### Jeneratör neden durdu?
+
+Rapor üç ayrı arızayı anlatıyor. Üçü de jeneratörün gerçek bir kesintide uzun süre çalıştığı gün görüldü.
+
+![Jeneratörde arızalanan üç yer: 1 soğutma, 2 yağ borusu, 3 yakıt hortumu. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/012-3.webp)
+
+| Arıza | Raporda ne yazıyor? |
+| --- | --- |
+| 1 Aşırı ısınma | Motor, yüksek su sıcaklığı alarmıyla durdu. Isınmanın kesin nedeni belirlenemedi. |
+| 2 Yağ kaçağı | Motorun önündeki metal yağ borusu yarıldı. Borunun bağlantı dişi, daha önceki bir söküm sırasında bozulmuştu. |
+| 3 Yakıt kaçağı | Motorun önündeki kauçuk yakıt hortumu yırtıldı. Hortumun jeneratörle aynı yaşta, 44 yıllık olduğu düşünülüyor. |
+
+> Bakım nasıl yapılıyordu?: Jeneratör yılda bir kez servise giriyordu. Düzenli bir koruyucu bakım programı yoktu. Hortumların bir bölümü ilk günden beri değiştirilmemişti.
+
+> Akülerde de sorun vardı: Aküler 16 Ağustos 2016’da patladı ve o ay test yapılamadı. Rapora göre yerine takılan aküler de bu kullanıma uygun değildi.
+
+> Düşük yük motoru da yıpratabilir: Dizel motor uzun süre düşük yükle çalışırsa yakıt tam yanmaz ve motorun içinde kurum birikir. Rapor, bunun yüksek güçte aşırı ısınmaya yol açabileceğini belirtiyor.
+
+### Aynı gün, ikinci hastane
+
+Eyalet genelindeki kesinti saat 15.48’de başladı. Flinders Tıp Merkezinin jeneratörü de devreye girdi, ama yaklaşık bir saat sonra durdu.
+
+![Ana yakıt deposu, yakıt sistemi anahtarı, günlük depo ve jeneratör; yakıt günlük depoya ulaşmıyor. Temsilî teknik çizim. Yaygın bir yakıt düzenini gösterir; hastanenin gerçek tesisatı değildir.](https://ygurehberi.com/img/vaka/012-4.webp)
+
+|  | Port Augusta | Flinders |
+| --- | --- | --- |
+| Jeneratör devreye girdi mi? | Evet | Evet |
+| Neden durdu? | Aşırı ısınma, yağ ve yakıt kaçağı | Yakıt sistemindeki sorun |
+| Kesintiden önce ne zaman bakılmıştı? | 20 Eylül’de dört saat denenmişti. | 26 Eylül’de, fırtına öncesinde kontrol edilmişti. |
+| Hastane ne kadar elektriksiz kaldı? | Yaklaşık 5,5 saat | Yaklaşık 3,5 saat |
+
+> Yakıt neden jeneratöre ulaşmadı?: Mühendislik raporuna göre yakıt sistemindeki bir anahtar büyük olasılıkla kapalı kalmıştı. Yakıtın azaldığını görevlilere bildirecek alarm düzeni de yetersizdi. Eyalet Sağlık Bakanı, bakım firmasının bu anahtarı kapalı bırakmadığını söylediğini aktardı.
+
+> Kesintinin hastanedeki sonuçları: On yedi hasta yandaki özel hastaneye taşındı. Yerleşkedeki üreme sağlığı merkezinde embriyolar kaybedildi. Resmî inceleme bu kaybı 17 embriyo olarak bildiriyor; bir haber kuruluşu ise 50 sayısını yazdı.
+
+### Acil enerji bir zincirdir
+
+Jeneratör bu zincirin yalnız bir halkasıdır. Elektriğin kaçış yolundaki lambaya veya yangın pompasına ulaşması için bütün halkaların çalışması gerekir.
+
+![Şebeke kesilince elektrik jeneratörden transfer panosuna, acil panoya ve oradan acil aydınlatma, yangın pompası, duman tahliye fanı ile acil durum asansörüne gider. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/012-5.webp)
+
+| Halka | Hangi soru sorulur? | Cevap hangi kayıttadır? |
+| --- | --- | --- |
+| Transfer panosu | Elektrik kesilince yük jeneratöre kendiliğinden geçiyor mu? | Kesinti testi kaydı |
+| Jeneratör | Acil yükün tamamını saatlerce taşıyabiliyor mu? | Yük testi raporu |
+| Yakıt | Yakıt yeterli mi? Azalınca görevliye haber veriliyor mu? | Yakıt seviyesi ve alarm testi kaydı |
+| Acil pano | Hangi sistemler bu panoya bağlı? | Güncel tek hat şeması ve yük listesi |
+| Beslenen sistemler | Lamba, pompa, fan ve asansör kesintide çalışıyor mu? | Her sistemin kendi test kaydı |
+
+> Port Augusta’da transfer panosu: Yük jeneratöre kendiliğinden geçiyordu. Ancak görevliler bu geçişi elle nasıl yapacaklarını yeterince bilmiyordu. Rapor, elle geçişin incelenip yazılı hâle getirilmesini istedi.
+
+> Jeneratör de arızalanabilir: Hastaneye elektrik, dışarıdan getirilen jeneratör bağlanınca geri geldi. Böyle bir jeneratörün nereye bağlanacağı önceden belirlenirse zaman kazanılır.
+
+### Mevzuattaki karşılığı
+
+İki yönetmelik de jeneratör odasını, jeneratörün beslediği bazı sistemleri ve bakımı düzenliyor. Ancak jeneratörün hangi yükle deneneceğini yazmıyor; bunun için ilgili standartlara bakılır.
+
+| Konu | Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik | 1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği |
+| --- | --- | --- |
+| Jeneratör odası | Duvarları, tabanı ve tavanı yangına en az 120 dakika dayanmalıdır. | Buna ek olarak kapısı yangına en az 90 dakika dayanmalıdır. |
+| Acil yükleri besleyen jeneratör | Ayrı bir jeneratör standardı belirtilmemiştir. | Jeneratör TS ISO 8528‑12 standardına uygun olmalıdır. |
+| Acil durum asansörü | Kesintide kendiliğinden devreye giren bir jeneratörle 60 dakika çalışabilmelidir. | Süre aynıdır. Jeneratör TS ISO 8528‑12’ye uygun olmalıdır. |
+| Duman tahliye ve basınçlandırma fanları | Jeneratörden beslenmeli, kabloları yangına en az 60 dakika dayanmalıdır. | Kabloları yangına en az 60 dakika dayanmalıdır. Acil durumda kullanılan elektrik tesisatı, diğer sistemlerin kesilmesinden etkilenmemelidir. |
+| Test ve bakım | Yönetmelikteki her sistem kabulde denenmeli, sonra düzenli olarak kontrol, test ve bakımdan geçirilmelidir. | Aynı sistemler için kabul testi ve periyodik muayene yapılmalıdır. |
+
+> Periyodik kontrol formundaki (EK-6) ölçütler: Formda jeneratörün işleyişi için iki ölçüt var: bakım kayıtları bulunmalı ve jeneratörün çalıştığı gözlemlenmelidir.
+
+> Formun sormadığı bilgi: Formda jeneratörün hangi yükle denendiğini soran bir satır yok. YGU bu bilgiyi test raporundan okuyup açıklama bölümüne yazabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir.
+
+Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır.
+
+### YGU ne yapar?
+
+YGU jeneratörün gücünü ölçmez, yük testi de yapmaz. Jeneratörün çalıştığını gözler, projeyi sahayla karşılaştırır, bakım ve test kayıtlarını inceler.
+
+1. Projeyi aç Onaylı elektrik projesinde jeneratörün gücü ne kadar? Hangi sistemler acil panodan besleniyor? Tek hat şemasını yanında bulundur.
+2. Etiketi oku Sahadaki jeneratörün markası, modeli ve gücü projedekiyle aynı mı? Etiketin okunaklı bir fotoğrafını çek.
+3. Kayıtları incele Son bakım ve son yük testi ne zaman yapılmış? Testte kaç kW yük kullanılmış? Testin süresini ve yükünü not et.
+4. Çalışmasını gözle Görevliden jeneratörü çalıştırmasını iste. Panoda arıza veya düşük yakıt uyarısı var mı? Jeneratörün düğmelerine kendin basma.
+5. Rapora yaz Neyi kendin gördüğünü, neyi kayıttan okuduğunu ayrı ayrı belirt. Görmediğin testi görmüş gibi yazma.
+
+#### YGU yapar
+
+- Etiketi projeyle karşılaştırır.
+- Testin yükünü ve süresini rapora yazar.
+- Eksik kayıtları yönetimden ister.
+
+#### YGU yapmaz
+
+- Jeneratörün gücünü hesaplamaz.
+- Binanın elektriğini kesmez.
+- Arızanın kimin hatası olduğunu yazmaz.
+
+### Hangi belge neyi kanıtlar?
+
+Jeneratörle ilgili birçok kayıt tutulur. Her kayıt başka bir sorunun cevabıdır; biri öbürünün yerine geçmez.
+
+| Belge | Neyi gösterir? | Neyi göstermez? |
+| --- | --- | --- |
+| Bakım kaydı | Bakımın tarihini ve değişen parçaları | Jeneratörün acil yükün tamamını taşıdığını |
+| Kısa çalıştırma kaydı | Motorun çalışabildiğini | Uzun bir kesintide durmayacağını |
+| Yük testi raporu | Jeneratörün testte verilen yükü taşıdığını | Binanın gerçekten jeneratöre geçtiğini |
+| Kesinti testi kaydı | Bağlı yüklerin jeneratöre geçtiğini | Testte kapalı tutulan bölümlerin de beslendiğini |
+| Onaylı elektrik projesi | Tasarlanan gücü ve yükleri | Sonradan eklenen yükleri |
+
+> Yük testi ile kesinti testi aynı şey değildir: Yük testinde jeneratör, binadan ayrı bir test cihazıyla da yüklenebilir. Kesinti testinde ise binanın kendi sistemleri jeneratöre geçer. İlki jeneratörü, ikincisi bütün düzeni dener.
+
+#### Test raporunda hangi bilgiler aranır?
+
+| Bilgi | Aranacak soru |
+| --- | --- |
+| Yük | Testte kaç kW yük kullanılmış? Bu değer, jeneratör gücünün yüzde kaçı? |
+| Süre | Test kaç saat sürmüş? Ölçümler hangi aralıklarla yazılmış? |
+| Kapsam | Hangi bölümler testin dışında tutulmuş? |
+| Sonuç | Arıza görülmüş mü? Görüldüyse giderildiğini hangi kayıt gösteriyor? |
+
+> Formun dolu olması yetmez: Port Augusta’da yarıda kalan temmuz testinin formunda yalnız bir ölçüm yazılıydı. Tek ölçüm, jeneratörün saatler içinde nasıl davrandığını göstermez.
+
+### Rapora nasıl girer?
+
+“Jeneratör var ve çalışıyor” cümlesi, okuyana yeterli bilgi vermez. Neyin gözlemlendiği, neyin kayıttan okunduğu ve neyin eksik olduğu ayrı ayrı yazılmalıdır.
+
+#### Örnek 1: Bakım kaydı bulunmayan jeneratör (Uygun değil)
+
+**Tespit:** Bodrum kattaki jeneratörün son iki yıla ait bakım kaydı sunulamadı. Yönetici, kayıtların bakım firmasında olabileceğini söyledi.
+
+**Durum:** Uygun değil
+
+**Açıklama:** Jeneratör, yangın pompasını ve duman tahliye fanlarını besliyor. Bakımının yapıldığı gösterilemedi.
+
+**Dayanak:** Formda jeneratörün bakım kayıtlarının bulunması aranıyor (EK-6, elektrik kontrol listesi).
+
+**Kanıt:** Yöneticinin yazılı açıklaması, kayıtların istendiği tarih, jeneratör etiketinin fotoğrafı
+
+#### Örnek 2: Çalışan, ama düşük yükle denenen jeneratör (Uygun)
+
+**Tespit:** Görevli jeneratörü çalıştırdı, panoda arıza uyarısı görülmedi. Bakım kayıtları sunuldu.
+
+**Durum:** Uygun
+
+**Açıklama:** Son test raporuna göre 400 kW’lık jeneratör 100 kW yükle, 30 dakika denenmiş. Acil yükün tamamıyla yapılmış bir test kaydı sunulmadı.
+
+**Dayanak:** Formda bakım kayıtlarının bulunması ve jeneratörün çalıştığının gözlemlenmesi aranıyor.
+
+**Kanıt:** Çalışma sırasında çekilen fotoğraf, bakım kaydı, tarihli test raporu
+
+İkinci örnekte sonuç “uygun”dur, ama testin sınırı gizlenmez. Raporu okuyan kişi, jeneratörün hangi yükle denendiğini görür.
+
+Örnekler eğitim amacıyla hazırlanmıştır; Avustralya’daki hastanelerle ilgisi yoktur.
+
+### Sonraki süreç: test gerçeğe yaklaşmalı
+
+Arızalı parçayı değiştirmek jeneratörü yeniden çalıştırır. Kalıcı çözüm, jeneratörün gerçek yükü taşıyıp taşıyamadığını düzenli olarak denemektir.
+
+1. Yükü listele Acil panodan beslenen sistemler tek tek yazılır.
+2. Karşılaştır Toplam yük, jeneratörün gücüyle karşılaştırılır.
+3. Bakımı planla Hortum, boru ve aküler yaşına göre değiştirilir.
+4. Yükle dene Test, gerçek acil yüke yakın bir yükle yapılır.
+5. Kaydet Yük, süre ve ölçümler test formuna yazılır.
+
+| Yönetimden gelen cevap | Yönetime sorulacak soru |
+| --- | --- |
+| “Jeneratörü her ay çalıştırıyoruz.” | Kaç kW yükle ve kaç dakika çalıştırıyorsunuz? |
+| “Test raporumuz var.” | Test sırasında hangi bölümler kapalı tutuldu? |
+| “Bugüne kadar sorun çıkmadı.” | En son ne zaman uzun süren bir kesinti yaşadınız? |
+| “Ameliyathaneyi testte kapatamayız.” | Haklısınız. Ameliyat olmayan bir saat belirleyip o bölümü de deneyebilir misiniz? |
+
+> Port Augusta’da sonra ne oldu?: Eyalet hükümeti, hastaneye yeni bir jeneratör kurulacağını açıkladı. Resmî inceleme de sağlık kuruluşlarındaki jeneratörlerin yük altında ve uzun süre denenmesini önerdi.
+
+#### Türkiye’de öngörülen süreç
+
+1. Yangın Güvenlik Raporu (EK-7)
+2. İlgili idare süre verir
+3. Yapı sahibi veya yönetici eksiği giderir
+4. İtfaiye uygunluk kontrolü yapar
+
+Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez.
+
+### Sen YGU olsaydın? Üç test kaydı
+
+Üç binada da jeneratörün gücü 400 kW, acil yük 300 kW. Hangi kayıt, jeneratörün uzun bir kesintide acil yükü besleyebileceğini en iyi gösterir?
+
+|  | Testte ne yapılmış? | Yük | Süre |
+| --- | --- | --- | --- |
+| 1. kayıt | Motor çalıştırılmış, ama hiçbir bölüme elektrik verilmemiş. | Yüksüz | 20 dakika |
+| 2. kayıt | Binanın şebeke elektriği kesilmiş, bütün acil yükler jeneratöre geçmiş. | 290 kW | 4 saat |
+| 3. kayıt | Jeneratör ayrı bir test cihazıyla yüklenmiş, binaya elektrik verilmemiş. | 400 kW | 2 saat |
+
+**A)** 1. kayıt. Çünkü motorun çalıştığını görmek yeterlidir.
+
+**B)** 2. kayıt. Çünkü bina jeneratöre geçmiş ve acil yükler saatlerce beslenmiştir.
+
+**C)** 3. kayıt. Çünkü en yüksek yük bu testte kullanılmıştır.
+
+**D)** Üçü de aynı ölçüde. Çünkü hiçbirinde arıza görülmemiştir.
+
+> En doğru seçenek: B
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden yetersiz? | Yüksüz çalışan motor, jeneratörün binayı besleyebileceğini göstermez. |
+| C neden eksik? | Jeneratörün gücünü iyi gösterir, ama transfer panosunun ve acil panonun çalıştığını göstermez. |
+| D neden yanlış? | Üç test aynı şeyi denememiştir. Arıza görülmemesi, denenmeyen kısım hakkında bilgi vermez. |
+| B neden doğru? | Transfer panosu, jeneratör ve acil pano birlikte ve gerçek yükle denenmiştir. |
+
+> Kazandığın beceri: Test kaydını okurken üç soru sor: Kaç kW? Kaç saat? Hangi bölümler? (Uygulama kurgusaldır.)
+
+### Sen YGU olsaydın? Değişen jeneratör
+
+Onaylı elektrik projesinde 500 kW’lık bir jeneratör var. Sahada başka marka, 400 kW’lık bir jeneratör görüyorsun. Yönetici, bu jeneratörün yük testinden geçtiğini gösteren raporu veriyor. Raporuna ne yazarsın?
+
+![Solda onaylı projedeki 500 kW’lık jeneratör, sağda sahadaki daha küçük 400 kW’lık jeneratör. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/012-6.webp)
+
+**A)** Uygun. Jeneratör yük testinden geçmiştir.
+
+**B)** Uygun değil. Jeneratör projedekinden farklıdır ve değişikliğin onaylı projesi sunulmamıştır.
+
+**C)** Uygun. Marka farkı önemli değildir, jeneratör çalışmaktadır.
+
+**D)** Sonuç yazmam. Önce yeni jeneratörün yeterli olup olmadığını kendim hesaplarım.
+
+> En doğru seçenek: B
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden eksik? | Test, jeneratörün denenen yükü taşıdığını gösterir. Binanın bütün acil yüküne yettiğini ve değişikliğin onaylandığını göstermez. |
+| C neden yanlış? | Fark yalnız markada değildir; jeneratörün gücü de 100 kW azalmıştır. |
+| D neden yanlış? | Güç hesabı YGU’nun görevi değildir. YGU farkı yazar, hesabı projeyi hazırlayan mühendis yapar. |
+| B neden doğru? | Projeyle saha arasındaki farkı ve eksik belgeyi açıkça yazar. Test raporunu da kanıt olarak ekler, ama onaylı projenin yerine koymaz. |
+
+> Kazandığın beceri: Bir cihaz değişmişse önce “Çalışıyor mu?” diye değil, “Onaylı projedeki cihaz bu mu?” diye sor.
+
+Uygulama kurgusaldır.
+
+### Vakadan çıkarılacak ders
+
+**Jeneratörün çalışması yeterli değildir.** Gerçek yükü saatlerce taşıyabilmelidir. Bunu bakım ve test kayıtları birlikte gösterir.
+
+- Test raporunda önce yüke ve süreye bak.
+- Testin dışında tutulan bölümleri mutlaka sor.
+- Hortum, boru ve akü gibi parçaların yaşı da önemlidir.
+- Yakıt azaldığında görevliye haber verilip verilmediğini öğren.
+- Sahadaki jeneratörü onaylı projedekiyle karşılaştır.
+
 ### 13. Yağmurlama Başlığı Yangında Neden Açılmadı?
 
 Yer: Gabriel House – Fall River / ABD, 2025
@@ -25708,6 +26421,716 @@ Uygulama kurgusaldır.
 - Sistem testinin başlıkları denemediğini unutma.
 - Eski raporlardaki uyarıların kapatılıp kapatılmadığına bak.
 - Kusurlu başlık temizlenmez, değiştirilir.
+
+### 14. Tavanın Arkasındaki Boşluk Kapatıldı mı?
+
+Yer: Edinburgh okulları – Edinburgh / İskoçya, 2016
+
+Edinburgh’daki 17 okulda yapılan incelemede yangın duvarı ve bölmelerinde bulunan açıklıklar üzerinden (bir yangın değil, inceleme bulgusu), asma tavanın arkasındaki boşluğun doğru malzemeyle kapatıldığının nasıl kanıtlanacağı ele alınmaktadır.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/tavanin-arkasindaki-bosluk-kapatildi-mi
+
+Yangını durduracak duvarlarda açıklıklar vardı.
+
+2016 yılında İskoçya’nın Edinburgh kentindeki 17 okulda yangın bölmeleri incelendi. Okulların hepsinde, yangını durdurması gereken duvar ve bölmelerde açıklıklar bulundu. Açıklıkların çoğu, kimsenin günlük kullanımda görmediği çatı aralarındaydı.
+
+![Solda yangın, ortada yangın duvarı; duman, asma tavanın üstündeki kablo geçişinin açıklığından yan odaya geçiyor. Temsilî teknik çizimdir; okulların gerçek planını göstermez.](https://ygurehberi.com/img/vaka/014-1.webp)
+
+- Tavan açıkken: Boşluk görülür. Doğru malzemeyle kapatılıp kapatılmadığı kontrol edilir ve fotoğrafı çekilir.
+- Tavan kapandıktan sonra: Boşluk artık görünmez. Yapılan işi ancak belgeler, fotoğraflar ve tavandaki kontrol kapağı gösterebilir.
+
+> Bu vakanın sorusu: Tavan kapandıktan sonra, arkasındaki boşluğun doğru malzemeyle kapatıldığını nasıl kanıtlarız?
+
+### Olay
+
+Her şey, bir okulun dış duvarının yıkılmasıyla başladı. Okullar incelenirken yangın durdurucuların da eksik olduğu anlaşıldı.
+
+#### Edinburgh okulları, İskoçya (2016)
+
+1. 29 Ocak – Oxgangs İlkokulunun dış duvarı yıkıldı Yaklaşık 9 ton duvar parçası düştü. Okul henüz açılmamıştı, kimse yaralanmadı.
+2. 8 Nisan – 17 okul kapatıldı Yaklaşık 8.400 öğrenci geçici olarak başka binalara taşındı.
+3. 14 Temmuz – Belediye yangın güvenliğini sordu Başka kentlerdeki okullarda da yangın durdurucu eksikleri görülmüştü.
+4. 18 Ağustos – Yangın durdurucuların incelendiği bildirildi Bakım firması, gereken onarımların küçük çaplı olduğunu söyledi.
+5. 4 Kasım – Onarımların yaklaşık %95’inin bittiği yazıldı Belediyeye, açıklıkları onarımdan önce görme imkânı verilmemişti.
+6. 18 Kasım – İnceleme raporları araştırma kuruluna ulaştı Raporlarda, okulların hepsinde açıklık bulunduğu yazıyordu.
+7. Aralık – Bağımsız uzman iki okulu inceledi Yangın bölmelerinde başka kusurlu yangın durdurucular da buldu.
+
+> Bu okullarda yangın çıktı mı?: Bağımsız araştırma kurulunun raporu Şubat 2017’de yayımlandı. Raporun incelediğimiz bölümlerinde, bu açıklıklar yüzünden yangın çıktığına veya yayıldığına dair bir bilgi yok.
+
+### Proje–saha farkı: görünmeyen yer
+
+Projede yangın duvarı kesintisiz bir çizgidir. Sahada ise bu duvarın içinden kablolar, borular ve kanallar geçer. Fark, çoğu zaman tavanın üstünde kalan bu geçişlerdedir.
+
+| Bilinmesi gereken | Nereden öğrenilir? |
+| --- | --- |
+| Hangi duvarların yangın duvarı olduğu | Onaylı projede |
+| Duvarın yangına kaç dakika dayanması gerektiği | Onaylı projede ve yönetmelikte |
+| Kabloların ve boruların duvarı nerede geçtiği | Tesisat projesinde ve sahada |
+| Boşluğun hangi malzemeyle kapatıldığı | Malzeme belgesinde ve yapım fotoğraflarında |
+| Boşluğun bugünkü durumu | Yalnız sahada, tavanın arkasına bakarak |
+
+#### Edinburgh raporundan iki örnek
+
+| Okul | Ne görüldü? |
+| --- | --- |
+| Oxgangs İlkokulu | Yangın kapısının üst tarafında alçı levha yoktu. Bu yüzden yangın bölmesinde büyük bir açıklık oluşmuştu. |
+| Royal High Okulu | Duvardan geçen borunun çevresi kapatılmamıştı. |
+
+> Her boşluk aynı derecede önemli midir?: Bağımsız uzman, onarılan boşlukların bir bölümünün aslında yangın bölmesinde olmadığını belirtti. Bu yüzden boşluğu aramadan önce projeye bakılır: Bu duvar gerçekten yangın duvarı mı?
+
+> Kapının üstüne de bakılır: Kapı sağlam olsa bile üstündeki duvar yarım kalmışsa duman kapının üzerinden geçebilir. Yangın kapısını incelerken kapının üstündeki duvarın nereye kadar çıktığı da sorulmalıdır.
+
+### Kayıt ne söylüyor, ne söylemiyor?
+
+Rapor, açıklıkların varlığını açıkça yazıyor. Ama bazı soruların cevabını raporun kendisi de veremiyor.
+
+#### Kayıtta yazanlar
+
+- Okulların hepsinde açıklık bulundu.
+- Çoğu çatı aralarındaydı.
+- Bulunan açıklıkların fotoğrafı çekildi.
+
+#### Teknik değerlendirme
+
+- Kapatılmamış bir boşluk, duvarın sağladığı süreyi kısaltır.
+- Duman, duvarın çevresinden değil içinden geçer.
+
+#### Eğitim çıkarımı
+
+- Tavanın üstü de kontrol edilir.
+- İş, tavan kapanmadan önce belgelenir.
+- Onarım bağımsız bir gözle incelenir.
+
+#### Kayıtlarda kesinleşmeyen bilgiler
+
+- Hangi okulda kaç açıklık vardı? Raporda okullara göre sayı verilmiyor.
+- Açıklıklar yapım sırasında mı kaldı, sonradan mı oluştu? Fotoğraflardan bu kesin olarak anlaşılamadı. Kurul, birçoğunun yapımdan kalmış olabileceğini düşünüyor.
+- Bütün açıklıklar bulundu mu? İnceleme ekibi her yere ulaşamadığı için bunu garanti edemediğini yazdı.
+
+> İki farklı değerlendirme: Bakım firması, onarımların küçük çaplı olduğunu ve güvenli kullanımı etkilemediğini söyledi. Kurul ise açıklıkların sayısına ve türüne şaşırdığını yazdı. İki değerlendirme de kayıtta yer alıyor.
+
+> Bu çalışmanın sınırı: Rapor, yapımdaki ve denetimdeki eksikleri anlatıyor. Bu çalışma raporda yazanları eğitim amacıyla aktarır; hiçbir kişiye veya kuruluşa kusur yüklemez.
+
+### Yangın durdurucu ne işe yarar?
+
+Duvardan kablo veya boru geçirmek için delik açılır. Yangın durdurucu, geçişin çevresinde kalan boşluğu kapatır ve duvarın yangına dayanma süresini korur.
+
+![Üç kablo geçişi: boşluk açık bırakılmış; kapatılmış, malzemesi belirsiz; kapatılmış ve etiketlenmiş. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/014-2.webp)
+
+| Malzeme | Nerede kullanılır? | Nelere dikkat edilir? |
+| --- | --- | --- |
+| Yangın mastiği | Boru ve kablo çevresindeki dar boşluklar | Belgesinde yazan genişlik ve derinlikte uygulanır. |
+| Yangın yastığı | Sık sık yeni kablo eklenen geçişler | Kablo eklendikten sonra yeniden sıkıca yerleştirilir. |
+| Harç veya panel | Kablo tavalarının geçtiği geniş açıklıklar | Tava ile kabloların arası da doldurulur. |
+| Boru kelepçesi | Plastik boru geçişleri | Isınınca şişer ve eriyen borunun bıraktığı boşluğu kapatır. |
+
+> Malzemenin adı tek başına yetmez: Yangın durdurucu; duvar, boşluk, kablo veya boru ve kapatma malzemesiyle birlikte denenmiş bir sistemdir. Aynı mastik, farklı bir duvarda veya daha geniş bir boşlukta aynı süre dayanmayabilir.
+
+> Montaj köpüğü yangın durdurucu mudur?: Sıradan montaj köpüğü yanabilir ve yangın durdurucu yerine geçmez. Yangına dayanıklı köpükler de yalnız belgesinde yazan koşullarda kullanılır.
+
+### Açıklıklar nerede gizlenir?
+
+Rapora göre yangın durdurucuların birçoğu, çatı arası ve tesisat şaftı gibi ulaşılması zor yerlerdedir. Kontrol sırasında önce bu dört noktaya bakılır.
+
+![Yangın duvarında tavanın üstünde bakılacak dört nokta: 1 duvarın üst kenarı, 2 kablo geçişi, 3 boru geçişi, 4 hava kanalı. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/014-3.webp)
+
+|  | Yer | Sık görülen sorun | Hangi soru sorulur? |
+| --- | --- | --- | --- |
+| 1 | Duvarın üst kenarı | Duvar asma tavanda biter, üst döşemeye ulaşmaz. | Duvar üst döşemeye kadar çıkıyor mu? |
+| 2 | Kablo geçişi | Kablo tavasının çevresi açık kalır. | Yeni kablo çekildikten sonra boşluk kapatılmış mı? |
+| 3 | Boru geçişi | Borunun çevresinde halka biçiminde boşluk kalır. | Boru plastikse uygun kelepçe takılmış mı? |
+| 4 | Hava kanalı | Kanal, dumanı duvarın öbür tarafına taşır. | Duvar hizasında yangın damperi var mı? |
+
+> İncelemede eksik kalan konu: Yangın damperi, hava kanalının içinde bulunan ve yangında kapanan bir kapaktır. Edinburgh’daki incelemeler damperleri ayrıca ele almamıştı. Araştırma kurulu, damperlerin de kontrol edilmesini önerdi.
+
+> Kapatılan duvar yeniden delinebilir: İnternet, kamera veya klima hattı çekilirken duvar yeniden delinebilir. Bu yüzden her tadilattan sonra tavanın arkasına yeniden bakılmalıdır.
+
+### Kapatılmış, ama hangi malzemeyle?
+
+ABD’nin Indiana eyaletindeki Swiss Village bakım evi, 7 Ocak 2025’te denetlendi. Denetçi çatı arasına ve tavan karolarının üstüne baktı; dört duvarda sorun buldu.
+
+![Solda çevresi beyaz dolguyla kapatılmış, belgesi olmayan boru geçişi; sağda duvarda açık bırakılmış iki delik. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/014-4.webp)
+
+| Nerede? | Ne görüldü? |
+| --- | --- |
+| Çatı arası, sağlık bölümü duvarı | Boruların çevresi beyaz mastikle kapatılmıştı. Mastiğin yangın deneyinden geçip geçmediği bilinmiyordu. |
+| Tavan karolarının üstü, kreş duvarı | Duvarda kapatılmamış iki delik vardı. |
+| 374 numaralı odanın yanı | Boruların ve kabloların çevresinde boşluk vardı. |
+| 368 numaralı odanın yanı | Kabloların çevresinde boşluk vardı. |
+
+> Denetçi beyaz mastiği neden yazdı?: Boşluk kapatılmıştı, ama mastiğin gereken yangın deneyinden geçtiğini gösteren bir belge bulunamadı. Denetçi bu yüzden kapatılmış boşluğu da eksiklik olarak yazdı.
+
+> Denetimden sonra ne yapıldı?: Delikler 21 Ocak 2025’te onaylı malzemeyle kapatıldı, beyaz mastik de değiştirildi. Kayıtta yangın veya yaralanma bilgisi yok. Delikleri kimin, ne zaman açtığı da yazmıyor.
+
+> Bu denetimden ne öğreniyoruz?: Kapalı görünen bir boşluk, doğru kapatılmış demek değildir. İki soru birlikte sorulur: Boşluk kapalı mı? Kapatan malzemenin belgesi var mı?
+
+### Tavan kapanmadan önce üç fotoğraf
+
+Kapanan bir tavanın arkasını sonradan göstermenin en kolay yolu, işi tavan açıkken belgelemektir. Her geçiş için üç fotoğraf yeterlidir.
+
+![Aynı geçişin üç fotoğrafı: 1 boşluk açıkken, 2 kapatılıp etiketlenince, 3 yerini gösterecek biçimde. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/014-5.webp)
+
+| Kayıt | Ne işe yarar? |
+| --- | --- |
+| Birinci fotoğraf | Boşluğun büyüklüğünü ve içinden ne geçtiğini gösterir. |
+| İkinci fotoğraf | Kullanılan malzemeyi, uygulamanın bittiğini ve etiketi gösterir. |
+| Üçüncü fotoğraf | Geçişin hangi duvarda ve nerede olduğunu gösterir. |
+| Etiket | Geçişin numarasını, malzemenin adını, dayanma süresini, uygulayan firmayı ve tarihi taşır. |
+
+> Dört kayıt, tek numara: Kat planında, etikette, fotoğrafta ve malzeme belgesinde aynı geçiş numarası kullanılırsa belge ile saha kolayca eşleşir. Numara yoksa fotoğrafın hangi duvara ait olduğu anlaşılamaz.
+
+> Araştırma kurulu ne önerdi?: Edinburgh raporu, duvarların uygun bir kontrol yapılıp onay verilmeden kapatılmamasını önerdi. Yangın durdurucuların, bina tamamlanmadan önce bağımsız bir uzman tarafından incelenmesini de önerdi.
+
+Üç fotoğraf, etiket ve ortak numara düzeni bu çalışmanın önerisidir; yönetmelik hükmü değildir.
+
+### Mevzuattaki karşılığı
+
+İki yönetmelik de duvarın yalnız dayanıklı olmasını değil, içinden geçen tesisatın çevresinde boşluk kalmamasını istiyor.
+
+| Konu | Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik | 1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği |
+| --- | --- | --- |
+| Yangın bölmesi (kompartıman) | Bölmeyi çevreleyen elemanlar, birleşme yerlerinde de kesintisiz dayanıklı olmalıdır. Yangına dayanıksız açıklık bulunmamalıdır. | Kural değişmedi. |
+| Yangın duvarı | Delik ve boşluk bulunmamalıdır. Tesisatın çevresi, en az duvarın dayanma süresi kadar yangına ve dumana karşı yalıtılmalıdır. | Süre koşulu aynı. Metin “yangına karşı” yalıtım istiyor, dumanı ayrıca belirtmiyor. |
+| Döşeme geçişleri | Tesisatın çevresi, en az döşemenin dayanma süresi kadar yalıtılmalıdır. | Yalıtımın yangın durdurucu harç, yastık, panel ve benzeri malzemelerle yapılacağı da açıkça yazıyor. |
+| Elektrik geçişleri | Bütün açıklıklar yangın durdurucu harç, yastık, panel ve benzeri malzemelerle kapatılmalıdır. | Kullanılan malzeme, en az geçtiği bölme kadar yangına dayanmalıdır. |
+| Hava kanalları | 120 dakika dayanıklı bölmeyi geçen kanala yangın damperi konmalı veya eşdeğer bir önlem alınmalıdır. | Kural değişmedi. |
+
+> Periyodik kontrol formundaki (EK-6) ölçütler: Yangın bölmesini çevreleyen duvar, döşeme ve tavanda yangına dayanıksız açıklık olmamalıdır. Tesisatın çevresi, boşluk kalmayacak biçimde ve en az geçtiği elemanın dayanma süresi kadar yalıtılmalıdır.
+
+> Formun sormadığı bilgi: Formda asma tavanın arkasına nasıl bakılacağını veya yapım fotoğraflarını soran bir satır yok. YGU, bu ölçütleri değerlendirirken tavanın arkasını görmek isteyebilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir.
+
+Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır.
+
+### YGU ne yapar?
+
+YGU tavanı kırmaz, yangın durdurucuyu sökmez. Açılabilen yerden bakar, gördüğünü belgelerle karşılaştırır ve göremediği yeri de yazar.
+
+1. Projeyi aç Hangi duvarlar yangın duvarı? Kaç dakika dayanmaları gerekiyor? Duvarları kat planında işaretle.
+2. Tavana bak Açılabilen karo veya kontrol kapağı nerede? Yönetim orayı güvenle açabilir mi? Fener ve uzatmalı kamera kullan.
+3. Duvarı izle Duvar üst döşemeye kadar çıkıyor mu? Kablo, boru ve kanal nereden geçiyor? Duvarın iki yüzüne de bak.
+4. Belgeyi iste Boşluğu kapatan malzemenin adı ve deney belgesi var mı? Fatura tek başına yeterli değildir.
+5. Eşleştir Belgedeki malzeme ve geçiş, sahada gördüğünle aynı mı? Etiket numarasını ve fotoğrafı karşılaştır.
+
+#### YGU yapar
+
+- Açıklığın yerini ve içinden ne geçtiğini yazar.
+- Yakından ve uzaktan fotoğraf çeker.
+- Bakamadığı yerleri ayrıca belirtir.
+
+#### YGU yapmaz
+
+- Tavanı kırmaz, malzemeyi sökmez.
+- Görmediği yer için “uygun” yazmaz.
+- Açıklığın sorumlusunu belirlemez.
+
+### Hangi belge neyi kanıtlar?
+
+Mastiğin faturası, mastiğin satın alındığını gösterir. Hangi boşluğa, nasıl uygulandığını göstermez.
+
+| Belge veya yöntem | Neyi gösterir? | Neyi göstermez? |
+| --- | --- | --- |
+| Onaylı proje | Yangın duvarlarının yerini ve dayanma süresini | Geçişlerin gerçekten kapatıldığını |
+| Fatura | Malzemenin satın alındığını | Malzemenin nerede kullanıldığını |
+| Deney veya sınıflandırma belgesi | Sistemin hangi koşullarda kaç dakika dayandığını | Sahadaki uygulamanın bu koşullara uyduğunu |
+| Yapım fotoğrafı | O gün görünen uygulamayı | Sonradan yeni bir delik açılıp açılmadığını |
+| Kontrol kapağından bakış | Kapağın çevresindeki geçişlerin bugünkü durumunu | Tavanın kapalı kalan bölümlerini |
+
+#### Deney belgesinde hangi bilgiler aranır?
+
+| Bilgi | Aranacak soru |
+| --- | --- |
+| Duvar veya döşeme | Belgedeki duvarın türü ve kalınlığı, sahadakiyle aynı mı? |
+| Geçen tesisat | Belge kablo için mi, metal boru için mi, plastik boru için mi düzenlenmiş? |
+| Boşluğun ölçüsü | Sahadaki boşluk, belgede izin verilen en büyük ölçüyü aşıyor mu? |
+| Dayanma süresi | Belgede yazan süre, duvarın dayanması gereken süreden kısa mı? |
+
+> Belgedeki “EI 120” ne demek?: Avrupa’da tesisat geçişleri EN 1366-3 standardına göre denenir. Sonuç “EI 60” veya “EI 120” gibi yazılır. E alev geçişini, I ısı geçişini, sayı ise dakikayı anlatır.
+
+> Belgeler birlikte okunur: Tek bir belge bütün soruları cevaplamaz. Proje, malzeme belgesi, fotoğraf ve sahadaki gözlem birbirini tamamlamalıdır.
+
+### Rapora nasıl girer?
+
+“Yangın durdurucular kontrol edildi” cümlesi yeterli değildir. Hangi duvara nereden bakıldığı ve ne görüldüğü yazılmalıdır.
+
+#### Örnek 1: Açık kalan kablo geçişi (Uygun değil)
+
+**Tespit:** 2. katta, arşiv ile koridor arasındaki yangın duvarında, asma tavanın üstünden geçen kablo tavasının çevresi açık.
+
+**Durum:** Uygun değil
+
+**Açıklama:** Arşivde çıkacak bir yangının dumanı bu boşluktan koridora geçebilir. Koridor, kattaki sekiz odanın kaçış yoludur.
+
+**Dayanak:** Tesisatın çevresi boşluk kalmayacak biçimde yalıtılmalıdır (EK-6, Yangın Kompartımanı – Yangın Duvarı, 4. ölçüt).
+
+**Kanıt:** Açıklığın iki yönden fotoğrafı, açılan tavan karosunun yeri, işaretlenmiş kat planı
+
+#### Örnek 2: Açılamayan tavan (Kontrol edilemedi)
+
+**Tespit:** 3. kattaki yangın duvarının üst bölümü alçı levha tavanla kapatılmış. Kontrol kapağı yok. Yapım fotoğrafı ve malzeme belgesi sunulamadı.
+
+**Durum:** Kontrol edilemedi
+
+**Açıklama:** Duvarın üst döşemeye ulaşıp ulaşmadığı ve geçişlerin kapatılıp kapatılmadığı görülemedi. Yönetimden kontrol kapağı açtırması istendi.
+
+**Dayanak:** Yangın bölmesinde yangına dayanıksız açıklık bulunmamalıdır (EK-6, aynı bölüm, 1. ölçüt).
+
+**Kanıt:** Tavanın fotoğrafı, belgelerin istendiği tarih, yönetimin yazılı cevabı
+
+İkinci örnekte “uygun” yazılmaz. Bir açıklığın görülmemesi, açıklık olmadığını göstermez.
+
+Örnekler eğitim amacıyla hazırlanmıştır; Edinburgh okulları ve Swiss Village ile ilgisi yoktur.
+
+### Sonraki süreç: onarım da gösterilmeli
+
+Açıklığı kapatmak yetmez. Onarım, tavan yeniden kapanmadan önce kontrol edilmeli ve belgelenmelidir.
+
+1. İşaretle Açıklık numaralanır ve kat planında gösterilir.
+2. Seç Duvara ve tesisata uygun, denenmiş sistem seçilir.
+3. Kapat İşi bilen bir ekip, üreticinin talimatına göre uygular.
+4. Kontrol et İşi yapmayan bir uzman, tavan açıkken inceler.
+5. Kaydet Etiket takılır, fotoğraf ve belge dosyaya konur.
+
+| Yönetimden gelen cevap | Yönetime sorulacak soru |
+| --- | --- |
+| “Hepsi kapatıldı, tavanı da kapattık.” | Tavan kapanmadan önce çekilen fotoğrafları görebilir miyiz? |
+| “Köpük sıktık, hava geçmiyor.” | Köpüğün bu duvar için yangın deney belgesi var mı? |
+| “Müteahhit bu işi bitirmişti.” | Sonradan kamera, internet veya klima hattı çekildi mi? |
+| “Tavanı açarsak bozulur.” | Uygun bir yere kontrol kapağı ne zaman yaptırabilirsiniz? |
+
+> Onarımdan önceki durum da kaydedilmeli: Edinburgh’da onarımların büyük bölümü, belediye açıklıkları görmeden yapılmıştı. Araştırma kurulu, onarımların bağımsız bir uzman tarafından incelenmesini istedi. Onarımdan önce ve sonra çekilen fotoğraflar bu incelemeyi kolaylaştırır.
+
+#### Türkiye’de öngörülen süreç
+
+1. Yangın Güvenlik Raporu (EK-7)
+2. İlgili idare süre verir
+3. Yapı sahibi veya yönetici eksiği giderir
+4. İtfaiye uygunluk kontrolü yapar
+
+Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez.
+
+### Sen YGU olsaydın? Dört geçiş
+
+Yönetim, bir yangın duvarının önündeki tavan karolarını açtı. Karşında dört tesisat geçişi var. Raporunda hangi geçişler için eksiklik yazarsın?
+
+![Numaralı dört geçiş: 1 çevresi açık kablo tavası, 2 mastikle kapatılmış ve etiketli boru, 3 beyaz dolgulu kablo geçişi, 4 montaj köpüklü boru. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/014-6.webp)
+
+1 numaralı geçişte kablo tavasının çevresi açık. 2 numaralı geçiş yangın mastiğiyle kapatılmış; etiketi var ve belgesi bu duvara uyuyor. 3 numaralı geçiş beyaz bir dolguyla kapatılmış, ama ne olduğunu gösteren bir belge yok. 4 numaralı geçişte sıradan montaj köpüğü kullanılmış.
+
+**A)** Yalnız 1. Çünkü açık kalan tek geçiş odur.
+
+**B)** 1 ve 4. Çünkü biri açık, diğeri yanlış malzemeyle kapatılmış.
+
+**C)** 1, 3 ve 4. Çünkü üçünün de yangına dayanacağı gösterilemiyor.
+
+**D)** Hiçbiri. Çünkü tavan kapanınca geçişler görünmeyecek.
+
+> En doğru seçenek: C
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden eksik? | Bir boşluğun dolu olması, yangına dayanacağını göstermez. |
+| B neden eksik? | 3 numaralı geçişin belgesi yok. Swiss Village denetçisi de belgesi bulunmayan mastiği eksiklik olarak yazmıştı. |
+| D neden yanlış? | Duman, tavanın üstündeki boşluktan da geçer. Açıklığın görünmemesi tehlikeyi azaltmaz. |
+| C neden doğru? | Açık boşluğu, yanlış malzemeyi ve belgesi olmayan malzemeyi ayrı ayrı yazar. |
+
+> Kazandığın beceri: Her geçişte iki soru sor: Kapalı mı? Belgesi var mı? (Uygulama kurgusaldır.)
+
+### Sen YGU olsaydın? Açılamayan tavan
+
+Yangın duvarının üst bölümü alçı levha tavanla kapatılmış. Kontrol kapağı yok. Yönetim, bütün geçişlerin kapatıldığını söylüyor ve iki kayıt gösteriyor. Ne yazarsın?
+
+|  | Bilgi | Ne zamana ait, ne eksik? |
+| --- | --- | --- |
+| 1 | Fatura: “40 adet yangın mastiği.” | Üç yıl önce düzenlenmiş. |
+| 2 | Fotoğraf: Kapatılmış bir kablo geçişi görünüyor. | Hangi kat ve hangi duvar olduğu yazmıyor. |
+| 3 | Koridora geçen yıl yeni kamera hattı çekilmiş. | Teknik sorumlu söyledi. |
+
+**A)** Uygun. Fatura ve fotoğraf, geçişlerin kapatıldığını gösteriyor.
+
+**B)** Uygun değil. Göremediğim her geçişi açık kabul ederim.
+
+**C)** Kontrol edilemedi. Göremediğim yeri yazar, kontrol kapağı ve belge isterim.
+
+**D)** Tavandan küçük bir parça keser, arkasına kendim bakarım.
+
+> En doğru seçenek: C
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden yanlış? | Fatura malzemenin yerini, fotoğraf da duvarın hangisi olduğunu göstermiyor. Kamera hattı ise sonradan çekilmiş. |
+| B neden yanlış? | Bir eksiklik yazmak için onu görmek veya belgelemek gerekir. Göremediğin yer için kesin sonuç yazılmaz. |
+| D neden yanlış? | YGU binaya zarar vermez. Kapağı yönetim, bu işi bilen birine açtırır. |
+| C neden doğru? | Neyin bilinmediğini açıkça yazar ve eksik bilginin nasıl tamamlanacağını gösterir. |
+
+> Kazandığın beceri: Bir fotoğraf gösterildiğinde şu soruyu sor: “Bu fotoğraf hangi duvara ait, ne zaman çekildi?”
+
+Uygulama kurgusaldır.
+
+### Vakadan çıkarılacak ders
+
+**Tavan kapanınca açıklık görünmez olur, ama ortadan kalkmaz.** Kanıt, tavan kapanmadan önce toplanır.
+
+- Önce projeden yangın duvarlarını öğren.
+- Asma tavanın üstüne de bak.
+- Boşluğun kapalı olması yetmez, malzemenin belgesini iste.
+- Fotoğrafın hangi geçişe ait olduğunu sor.
+- Göremediğin yer için “uygun” yazma.
+
+### 15. Merdiven Vardı, Neden Kullanılamadı?
+
+Yer: Mut yangını – Mut / Mersin, 2026
+
+80 kişinin balkonlardan indirildiği Mut yangını üzerinden, alt kattaki iş yerinden çıkan dumanın üst katların merdivenini nasıl kullanılamaz hâle getirebileceği ve iş yeri ile merdiven arasında nelerin kontrol edileceği ele alınmaktadır.
+
+Sayfa: https://ygurehberi.com/vakalarla-ogren/merdiven-vardi-neden-kullanilamadi
+
+Merdiven yerindeydi, ama duman yüzünden kullanılamadı.
+
+29 Ekim 2026’da Mersin’in Mut ilçesinde, dört katlı bir binanın altındaki halı ve mobilya mağazasının deposunda yangın çıktı. Duman merdiven boşluğunu kapladı. Üst katlardaki 20 dairede bulunan 80 kişi, itfaiye merdiveniyle balkonlardan indirildi.
+
+![Zemin kattaki depoda yangın, dumanla dolan merdiven boşluğu, balkonlarda bekleyen kişiler ve itfaiye merdiveni. Temsilî teknik çizimdir; binanın gerçek planını göstermez.](https://ygurehberi.com/img/vaka/015-1.webp)
+
+- Her gün: Bina sakinleri eve girip çıkarken aynı merdiveni kullanır. Merdivenin yangında da açık kalacağı düşünülür.
+- Yangın sırasında: Alt kattaki iş yerinden çıkan duman merdivene dolarsa üst katlardaki herkesin çıkış yolu kapanır.
+
+> Bu vakanın sorusu: Alt kattaki bir iş yeri yandığında, üst katlarda oturanlar merdiveni kullanmaya devam edebilir mi?
+
+### Olay
+
+Bilgiler Anadolu Ajansının ve İhlas Haber Ajansının haberlerine dayanıyor. Haberlerde yangının başlangıç saati kesin olarak verilmiyor.
+
+#### 29 Ekim 2026, Mut (Mersin)
+
+1. Başlangıç – Mağazanın deposunda yangın çıktı Bina, Güllük Mahallesi’ndeki Atatürk Bulvarı üzerinde ve dört katlı.
+2. Duman – Merdiven boşluğu dumanla doldu Üst katlarda oturanlar binadan çıkamadı.
+3. Bekleme – Bina sakinleri balkonlara çıktı İtfaiye, dumandan korunmaları için balkonda kalmalarını istedi.
+4. Kurtarma – 80 kişi balkonlardan indirildi Ekipler, itfaiye merdiveniyle 20 daireye ulaştı.
+5. Söndürme – Yangın söndürüldü Mağazada büyük hasar oluştu.
+6. Sonuç – Haberlerde can kaybı bildirilmedi Dumandan hafif etkilenen bazı kişilere sağlık ekipleri baktı.
+
+> Yangının nedeni hakkında ne biliniyor?: Haberlere göre yangının çıkış nedeni henüz belirlenmedi ve inceleme başlatıldı. Taradığımız kaynaklarda itfaiyenin veya bilirkişinin yayımlanmış bir raporunu bulamadık.
+
+> Neden ikinci bir yangına da bakıyoruz?: Mut yangınının teknik ayrıntıları bilinmiyor. Bu yüzden benzer bir yangını, resmî raporu yayımlanmış olan Tampere yangınını da inceliyoruz (bkz. 06).
+
+### Proje–saha farkı: iş yeri ve merdiven
+
+Binanın onaylı projesi yayımlanmadı. Bu yüzden “projeye aykırıydı” diyemeyiz. Ama altında iş yeri olan her binada aynı dört soru sorulabilir.
+
+| Sorulması gereken | Cevap nerede bulunur? |
+| --- | --- |
+| Alt kat hangi kullanım için onaylanmış? | Onaylı projede ve yapı kullanma izin belgesinde |
+| İş yeri ile merdiven arasındaki duvar kaç dakika dayanmalı? | Projede ve yönetmelikte |
+| İş yerinden merdivene açılan bir kapı var mı? | Projede ve sahada |
+| Depoda bugün ne saklanıyor, ne kadar yüksek istifleniyor? | Yalnız sahada |
+
+#### Depodaki eşya değişirse yangın da değişir
+
+| Eşya | Yangında neden önemlidir? |
+| --- | --- |
+| Halı | Rulo hâlinde üst üste konur. İçeride kalan yangına suyun ulaşması zorlaşır. |
+| Koltuk ve yatak | İçindeki sünger hızlı yanar ve çok yoğun duman çıkarır. |
+| Karton ve naylon | Eşyanın çevresini sarar, alevin hızla yayılmasına yol açar. |
+
+> Kullanım değişince ne yapılmalı?: Projede büro olan bir yer sonradan mağaza veya depo olarak kullanılabilir. Bu durumda yanacak eşya artar ve duvarın, kapının ve merdivenin yeniden değerlendirilmesi gerekir.
+
+> Bu bilgiler Mut’taki depoya mı ait?: Tablodaki eşya bilgileri geneldir. Mut’taki depoda hangi eşyanın, ne kadar bulunduğu haberlerde ayrıntılı olarak yazmıyor.
+
+### Kayıt ne söylüyor, ne söylemiyor?
+
+Dumanın merdiveni kapattığını biliyoruz. Ama merdivene nereden girdiğini bilmiyoruz.
+
+#### Kayıtta yazanlar
+
+- Yangın depoda başladı.
+- Merdiven dumanla doldu.
+- 80 kişi balkonlardan indirildi.
+
+#### Teknik değerlendirme
+
+- Alt kattaki duman, engellenmezse merdivenden yukarı çıkar.
+- Merdivenin varlığı, kullanılabileceğini göstermez.
+
+#### Eğitim çıkarımı
+
+- İş yeri ile merdivenin arası kontrol edilir.
+- Merdivende dumanın nasıl atılacağı sorulur.
+
+#### Kayıtlarda bulunmayan bilgiler
+
+- Mağazadan veya depodan merdivene açılan bir kapı var mıydı?
+- Mağaza ile merdiven arasındaki duvar yangına dayanıklı mıydı? Duvarda açıklık var mıydı?
+- Merdivenin üstünde dumanı dışarı atacak bir pencere var mıydı?
+- Alt katın onaylı projedeki kullanımı neydi?
+
+> Haberler arasındaki fark: Anadolu Ajansı 80 kişinin balkonlardan indirildiğini yazıyor. İhlas Haber Ajansı kaynaklı yerel bir haber ise sayı vermeden “bazı kişiler” diyor. Bu çalışmada, birçok haberde aynı biçimde yer alan 20 daire ve 80 kişi bilgisini kullandık.
+
+> Neden kesin bir neden yazmıyoruz?: “Yangın kapısı yoktu” veya “duvar dayanıksızdı” diyebilmek için teknik belge gerekir. Elimizde böyle bir belge yok; hiçbir kişiye veya kuruluşa kusur yüklenmez.
+
+### Duman merdivene nasıl girer?
+
+Duman, bulduğu en kolay açıklıktan geçer. Altında iş yeri olan bir binada dört yol kontrol edilir.
+
+![Solda iş yeri veya depo, sağda merdiven holü; dumanın dört yolu: 1 tesisat geçişi, 2 camlı bölme, 3 ara kapı, 4 mağaza cephesi. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/015-2.webp)
+
+|  | Yol | Ne olur? | Hangi soru sorulur? |
+| --- | --- | --- | --- |
+| 1 | Tesisat geçişi | Boru veya kablonun çevresi açık kalmıştır. | Duvardaki boşluklar kapatılmış mı? |
+| 2 | Camlı bölme | Sıradan cam yangında kısa sürede kırılabilir. | Camın yangına dayanıklı olduğunu gösteren bir işaret var mı? |
+| 3 | Ara kapı | Kapı açık bırakılmıştır veya yangına dayanıklı değildir. | Kapı kendiliğinden kapanıyor mu? |
+| 4 | Mağaza cephesi | Dışarı çıkan duman, yandaki bina girişinden içeri girebilir. | Bina girişi mağaza cephesine ne kadar yakın? |
+
+> Bu dört yol Mut’ta görüldü mü?: Mut’ta dumanın bu yollardan hangisini izlediği bilinmiyor. Tablo, her binada sorulabilecek soruları gösterir.
+
+> Açık bırakılan tek bir kapı: Merdivene açılan ara kapı günlük işleri kolaylaştırır. Ama yangın sırasında açık kalırsa bütün üst katların çıkışını kapatabilir. Kapıya takoz konması bu yüzden önemli bir eksikliktir.
+
+### Merdiven neden dumanla dolar?
+
+Sıcak duman yükselir. Merdiven boşluğu bütün katları birbirine bağladığı için duman burada bir bacadaki gibi yukarı çıkar.
+
+![İki merdiven boşluğu: üstü kapalıysa duman birikir, üstü açılıyorsa duman dışarı çıkar. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/015-3.webp)
+
+| Durum | Sonuç |
+| --- | --- |
+| Kapılar kapalıysa | Merdivene daha az duman girer, bina sakinlerine zaman kalır. |
+| Üstte açılan pencere varsa | Duman dışarı atılabilir. Pencere aşağıdan veya kendiliğinden açılabilmelidir. |
+| Üst taraf kapalıysa | Duman en üst kattan başlayarak birikir. Üst katlarda oturanlar daha çok etkilenebilir. |
+
+> Pencerenin olması yeterli mi?: Finlandiya’daki Tampere yangınında merdivenin üstünde bir pencere vardı. Ama pencere kırılmadan açılamıyordu ve kendiliğinden açılan bir düzeneği yoktu. Dumanın içinden ona ulaşmak da mümkün olmadı.
+
+> Hangi soruyu sormalı?: Bir pencereyi görmek yetmez. Nasıl açıldığı, kimin açabileceği ve en son ne zaman denendiği de sorulmalıdır.
+
+### Tampere yangını: resmî rapor ne diyor?
+
+22 Kasım 2010’da Finlandiya’nın Tampere kentinde, sekiz katlı bir apartmanın altındaki pizzacıda yangın çıktı. Üç kişi merdivende hayatını kaybetti.
+
+| Saat | Ne oldu? |
+| --- | --- |
+| Başlangıç | Rapora göre yangın kasten çıkarıldı. Yaklaşık 30 saniye sonra bir patlama oldu. |
+| 05.26 | İlk acil çağrılar geldi. Patlama, merdivenin giriş kapısını ve çevresindeki camları kırmıştı; duman merdivene doldu. |
+| 05.32 | İlk itfaiye ekibi binaya ulaştı. |
+| 06.21 | Üç kişinin merdivende hayatını kaybettiği bildirildi. |
+| 07.40 | Bu merdivene bağlı dairelerdeki son kişiler dışarı çıkarıldı. |
+
+- Merdivene çıkanlar: Hayatını kaybeden üç kişi, dairelerinden çıkıp merdivenle binadan ayrılmaya çalışmıştı. Merdivendeki bir gazete dağıtıcısı, görüşün yarım metreden az olduğunu söyledi.
+- Dairesine dönenler: Altıncı kattaki iki kişi yoğun dumanı görünce dairelerine döndü. Yerde yatarak bir saatten uzun süre beklediler ve kurtuldular.
+
+> Dairede kalmak her zaman güvenli midir?: Kapının altından daireye de duman girdi. Bazı dairelerin kapısında dumanı tutacak fitil yoktu. Bu yüzden dairede beklemek de tamamen tehlikesiz değildir; kapının dumanı ne kadar tuttuğuna bağlıdır.
+
+> Rapor ne önerdi?: Araştırma kurumu, apartman merdivenlerinde dumanı atan pencerelerin kendiliğinden veya aşağıdan açılabilmesini ve mevcut merdivenlerin bu açıdan incelenmesini önerdi.
+
+> Mut ile Tampere arasındaki benzerlik: İki yangının nedeni ve binaları farklıdır. Ortak nokta şudur: Alt kattaki iş yerinin dumanı, üst katlardaki dairelerin merdivenini kapattı.
+
+### Merdiven dumanlıysa ne yapılır?
+
+Yangın kendi dairende değilse ve merdiven dumanla doluysa dumana girme. Daireni dumandan koru ve yerini itfaiyeye bildir.
+
+![Dairede dört adım: 1 kapıyı kapat, 2 altını tıka, 3 112’yi ara, 4 balkona çık. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/015-4.webp)
+
+|  | Adım | Nasıl yapılır? |
+| --- | --- | --- |
+| 1 | Kapıyı kapat | Daire kapısını kapalı tut. Kapı veya kolu sıcaksa sakın açma. |
+| 2 | Altını tıka | Kapının altındaki boşluğu ıslak havlu veya bezle kapat. |
+| 3 | 112’yi ara | Adresi, katı, daire numarasını ve yanında kaç kişi olduğunu söyle. |
+| 4 | Balkona çık | Balkona veya duman gelmeyen bir pencereye geç. Görünür ol ve ekibin talimatını bekle. |
+
+> Yangın kendi dairende çıkarsa: Yangın kendi dairendeyse içeride bekleme. Herkesi dışarı çıkar, arkandan kapıyı kapat ve 112’yi ara. Asansörü kullanma.
+
+> Balkon da dumanla dolarsa: Balkona duman veya alev geliyorsa balkonda kalma; dumanın gelmediği başka bir odaya geç ve durumu 112’ye yeniden bildir.
+
+Bu sayfa genel güvenlik bilgisidir. Olay yerindeki itfaiye yetkilisinin talimatı her zaman önce gelir.
+
+### Mevzuattaki karşılığı
+
+Alçak konutlarda korunumsuz merdivene izin verilir. Bu yüzden iş yeri ile merdiven arasındaki duvar ve kapı daha da önem kazanır.
+
+| Konu | Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik | 1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği |
+| --- | --- | --- |
+| Karışık kullanım | Bölümler, daha tehlikeli sınıfa uygun bir yangın bölmesiyle ayrılamıyorsa bütün binaya daha sıkı olan kurallar uygulanır. | Kural değişmedi. |
+| İki kullanımı ayıran duvar | Yangına en az 60 dakika dayanmalıdır. Binanın sınıfına göre daha uzun süre gerekebilir. | Kural değişmedi. |
+| Alçak konutların merdiveni | Yapı yüksekliği 21,50 m’nin altındaysa ve merdiven yalnız konutlara hizmet veriyorsa korunumsuz normal merdiven yeterli sayılır. | Kural değişmedi. |
+| Bodrumdaki farklı kullanım | Konutla ortak kullanılan kaçış merdiveninin önüne yangın güvenlik holü yapılmalıdır. | Kural değişmedi. |
+| Merdivendeki duman | Korunmuş kaçış merdiveni havalandırılmalı veya basınçlandırılmalıdır. | Basınçlandırma zorunlu değilse kaçış merdiveninde kendiliğinden ve elle açılabilen pencere veya damper bulunmalıdır. |
+
+> Periyodik kontrol formundaki (EK-6) ölçütler: Yapının bugünkü kullanımı projedeki kullanım sınıfına uymalıdır. Yangın bölmesinde dayanıksız açıklık olmamalıdır. Kaçış yolları her an kullanılabilmelidir.
+
+> Formun sormadığı bilgi: Formda “alt kattaki iş yerinden merdivene açılan kapı var mı?” diye ayrı bir soru yok. YGU bunu yangın bölmesi ölçütüyle birlikte sorabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir.
+
+Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır.
+
+### YGU ne yapar?
+
+YGU yalnız merdivene bakmaz. Dumanın merdivene nereden girebileceğini alt kattan başlayarak arar.
+
+1. Projeyi aç Alt kat projede ne olarak gösterilmiş? Yangın bölmesi nereden geçiyor? Bölmeyi kat planında işaretle.
+2. İş yerine gir Bugün ne satılıyor, ne depolanıyor? Kullanım projedekiyle aynı mı? Arka depoya da bak.
+3. Ara kapıyı bul İş yerinden merdivene açılan kapı veya cam var mı? Kapı kendiliğinden kapanıyor mu? Takoz ve kilit izlerine bak.
+4. Üst kata çık Merdivenin üstünde pencere veya damper var mı? Nasıl açılıyor? Açmayı yönetimden iste.
+5. Belgeyi iste Kapının ve bölmenin yangına dayandığını gösteren belge var mı? Belgeyi sahadaki kapıyla eşleştir.
+
+#### YGU yapar
+
+- İş yeri ile merdivenin bağlantısını yazar.
+- Açık bırakılan kapının fotoğrafını çeker.
+- Kullanım farkını ilgili idareye bildirir.
+
+#### YGU yapmaz
+
+- Belgesi olmayan kapıya “dayanıklı” demez.
+- İş yerini kapatmaz.
+- Yangının sorumlusunu belirlemez.
+
+### Hangi belge neyi kanıtlar?
+
+Merdivenin projede görünmesi, yangında dumansız kalacağını kanıtlamaz. Her belge başka bir soruyu cevaplar.
+
+| Belge | Neyi gösterir? | Neyi göstermez? |
+| --- | --- | --- |
+| Onaylı proje | Merdivenin ve yangın bölmesinin yerini | Alt katın bugün nasıl kullanıldığını |
+| İş yeri açma ve çalışma ruhsatı | İş yerine verilen faaliyet iznini | Depodaki eşyanın miktarını |
+| Yangın kapısının belgesi | Kapının kaç dakika dayandığını | Kapının her zaman kapalı tutulduğunu |
+| Tarihli fotoğraf | O gün görünen kapıyı, camı ve istifi | Kapının diğer günlerdeki durumunu |
+| Tatbikat raporu | Bina sakinlerinin nereden çıktığını | Merdiven dumanla dolarsa ne olacağını |
+
+#### Ara kapıda hangi bilgiler aranır?
+
+| Bilgi | Aranacak soru |
+| --- | --- |
+| Etiket | Kapının yangına dayanma süresi ve üreticisi yazıyor mu? |
+| Kendiliğinden kapanma | Kapı bırakıldığında tam kapanıyor ve kilide oturuyor mu? |
+| Fitil | Kapı ile kasa arasında dumanı tutacak fitil var mı, zarar görmüş mü? |
+| Kullanım | Kapıyı açık tutan takoz, ip veya eşya var mı? |
+
+> Bölmenin en zayıf yeri: Tampere’de merdivenin camlı giriş kapısı patlamayla kırıldı ve merdiven kısa sürede dumanla doldu. Bir bölmenin gücü, en zayıf parçası kadardır: Duvar sağlam olsa bile cam veya kapı dayanmazsa duman geçer.
+
+> Belgeler birlikte okunur: İş yerinin ruhsatı, merdivenin yangında kullanılabileceğini göstermez. Kullanım, bölme ve merdiven birlikte değerlendirilmelidir.
+
+### Rapora nasıl girer?
+
+“Bina merdiveni mevcut” cümlesi yeterli değildir. Merdivenin alt kattaki iş yerinden nasıl ayrıldığı da yazılmalıdır.
+
+#### Örnek 1: Açık tutulan ara kapı (Uygun değil)
+
+**Tespit:** Zemin kattaki mobilya mağazasının deposundan merdivene açılan yangın kapısı takozla açık tutuluyor.
+
+**Durum:** Uygun değil
+
+**Açıklama:** Depoda çıkacak bir yangının dumanı merdivene geçebilir. Merdiven, üst katlardaki on iki dairenin tek çıkışıdır.
+
+**Dayanak:** Yangın bölmesinde dayanıksız açıklık olmamalıdır (EK-6, Yangın Kompartımanı – Yangın Duvarı, 1. ölçüt).
+
+**Kanıt:** Takozlu kapının iki yönden fotoğrafı, deponun genel fotoğrafı, işaretlenmiş kat planı
+
+#### Örnek 2: Kilitli depo (Kontrol edilemedi)
+
+**Tespit:** Bodrumdaki depo kilitliydi, anahtar bulunamadı. Deponun merdivene bağlanıp bağlanmadığı görülemedi.
+
+**Durum:** Kontrol edilemedi
+
+**Açıklama:** Depoda ne bulunduğu ve merdivenle arasındaki kapının özelliği bilinmiyor. Yönetimden deponun açılacağı bir tarih istendi.
+
+**Dayanak:** Yangın bölmesinde dayanıksız açıklık olmamalıdır (EK-6, aynı bölüm, 1. ölçüt).
+
+**Kanıt:** Kilitli kapının fotoğrafı, istek yazısının tarihi, yönetimin yazılı cevabı
+
+İkinci örnekte “uygun” yazılmaz. Görülmeyen bir depo, sorun olmadığı anlamına gelmez.
+
+Örnekler eğitim amacıyla hazırlanmıştır; Mut ve Tampere yangınlarıyla ilgisi yoktur.
+
+### Sonraki süreç: merdiveni korumak
+
+Önce dumanın merdivene geçebileceği yol kapatılır. Ardından bina sakinleri merdiven dumanla dolarsa ne yapacaklarını öğrenir.
+
+1. Kapat Takoz kaldırılır, ara kapı kapalı tutulur.
+2. Azalt Merdivene yakın istif kaldırılır.
+3. Onar Kapı ve bölme projeye uygun hâle getirilir.
+4. Bilgilendir Bina sakinlerine ne yapacakları anlatılır.
+5. Kaydet Belge ve fotoğraflar dosyaya konur.
+
+| Verilen cevap | Sorulacak soru |
+| --- | --- |
+| “Kapıyı mal taşırken açık tutuyoruz.” | İş bitince kapının kapandığını kim kontrol ediyor? |
+| “Bina yönetmeliğe göre yapılmış.” | Alt katın kullanımı o günden beri değişti mi? |
+| “Dükkânın yangın tüpü var.” | Depo gece yanarsa dumanın merdivene geçmesi nasıl engellenecek? |
+| “Apartmanda tatbikat yapılmaz.” | Bina sakinleri merdiven dumanlıyken ne yapacaklarını biliyor mu? |
+
+> Tatbikat neyi göstermeli?: Bina Yangın Yönetmeliği, 1 Ocak 2028’den itibaren kapsamındaki yapılarda yılda en az bir kez tahliye ve söndürme tatbikatı yapılmasını öngörüyor. Tatbikatta “merdiven dumanla doldu” senaryosu da konuşulabilir.
+
+#### Türkiye’de öngörülen süreç
+
+1. Yangın Güvenlik Raporu (EK-7)
+2. İlgili idare süre verir
+3. Yapı sahibi veya yönetici eksiği giderir
+4. İtfaiye uygunluk kontrolü yapar
+
+Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez.
+
+### Sen YGU olsaydın? Dört zemin kat
+
+Aşağıda dört binanın zemin katı var. Hepsinde solda iş yeri, sağda üst katların merdiveni bulunuyor. Raporunda hangi binalar için eksiklik yazarsın?
+
+![Numaralı dört zemin kat: 1 açıklıksız duvar, 2 ahşap kapı, 3 sıradan cam, 4 takozla açık tutulan yangın kapısı. Temsilî teknik çizim.](https://ygurehberi.com/img/vaka/015-5.webp)
+
+1 numaralı binada iş yeri ile merdiven arasında, belgeli ve açıklıksız bir yangın duvarı var. 2 numaralı binada merdivene ahşap bir kapı açılıyor. 3 numaralı binada iki bölümü sıradan cam ayırıyor. 4 numaralı binada belgeli bir yangın kapısı var, ama takozla açık tutuluyor.
+
+**A)** Yalnız 2. Çünkü ahşap kapı yanar.
+
+**B)** 2 ve 3. Çünkü 4 numaralı kapının belgesi var.
+
+**C)** 2, 3 ve 4. Çünkü üçünde de duman merdivene geçebilir.
+
+**D)** Hiçbiri. Çünkü hepsinde merdiven var.
+
+> En doğru seçenek: C
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden eksik? | Sıradan camı ve açık tutulan kapıyı hesaba katmaz. |
+| B neden eksik? | Yangın kapısı yalnız kapalıyken görev yapar. Belge, açık duran kapının dumanı durduracağını göstermez. |
+| D neden yanlış? | Mut’ta da merdiven vardı, ama dumanla dolduğu için kullanılamadı. |
+| C neden doğru? | Malzemenin dayanıklılığını ve kapının nasıl kullanıldığını birlikte değerlendirir. |
+
+> Kazandığın beceri: Her bağlantıda iki soru sor: Dayanıklı mı? Kapalı mı? (Uygulama kurgusaldır.)
+
+### Sen YGU olsaydın? Değişen kullanım
+
+Altı katlı bir binanın periyodik kontrolüne geldin. Forma başlamadan önce zemin kata girdin ve projeden farklı bir kullanımla karşılaştın. İlk olarak ne yaparsın?
+
+|  | Bilgi | Nasıl öğrendin? |
+| --- | --- | --- |
+| 1 | Onaylı projede zemin kat büro olarak görünüyor. | Projeden okudun. |
+| 2 | Zemin kat bugün yatak ve koltuk mağazası olarak kullanılıyor, arkasında deposu var. | Bugün kendin gördün. |
+| 3 | Depodan merdivene çelik bir kapı açılıyor. Kapıda etiket yok. | Bugün kendin gördün. |
+
+**A)** Uygun yazarım. Çelik kapı yangına dayanır.
+
+**B)** Kontrole devam etmem, kullanım farkını ilgili idareye bildiririm.
+
+**C)** Kontrole devam eder, farkı yalnız açıklama bölümüne yazarım.
+
+**D)** Yönetime mağazayı boşaltması için bir ay süre veririm.
+
+> En doğru seçenek: B
+
+| Seçenek | Değerlendirme |
+| --- | --- |
+| A neden yanlış? | Kapının çelik olması yangına kaç dakika dayanacağını göstermez. Etiketi ve belgesi yok. |
+| C neden yanlış? | Kullanımın projeye uyması, EK-6 formunda bir ön şarttır. Ön şart sağlanmazsa periyodik kontrol yapılmaz. |
+| D neden yanlış? | Süreyi YGU değil, ilgili idare verir. |
+| B neden doğru? | Formdaki sırayı izler: Önce kullanımın projeye uyup uymadığına bakar, uymuyorsa ilgili idareye bildirir. |
+
+> Kazandığın beceri: Forma başlamadan önce şu soruyu sor: “Bu yer bugün, projede yazan amaçla mı kullanılıyor?”
+
+Uygulama kurgusaldır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir.
+
+### Vakadan çıkarılacak ders
+
+**Merdivenin var olması yetmez.** Yangında dumansız kalması gerekir. Bunun için alt kattaki iş yerinden ayrılmalıdır.
+
+- Alt katın bugün ne amaçla kullanıldığına bak.
+- Merdivene açılan kapının kapalı tutulduğunu kontrol et.
+- Merdivendeki dumanın nereden atılacağını sor.
+- Merdiven dumanlıysa dumana girme, kapını kapat ve 112’yi ara.
+- Belge yoksa neden hakkında kesin hüküm verme.
 
 ## Yakında
 

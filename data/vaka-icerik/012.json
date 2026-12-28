@@ -1,0 +1,1024 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Testte sorun çıkarmayan jeneratör, sekiz gün sonraki kesintide durdu."
+    },
+    {
+      "tip": "p",
+      "metin": "Avustralya’daki Port Augusta Hastanesinin jeneratörü 20 Eylül 2016’da dört saat boyunca denendi ve bir sorun görülmedi. 28 Eylül’de hastanenin elektriği kesildi. Jeneratör devreye girdi, ama yaklaşık bir buçuk saat sonra durdu."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/012-1.webp",
+      "aciklama": "Şebeke elektriği kesilmiş, jeneratör de durmuş; hastaneye elektrik ulaşmıyor. Temsilî teknik çizimdir; hastanenin gerçek tesisatını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 648
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Testte",
+          "metin": "Jeneratör 20 Eylül 2016’da dört saat çalıştı. Yük en çok 75 kW’a çıktı. Kayıtta bir sorun yazmıyor."
+        },
+        {
+          "baslik": "Kesintide",
+          "metin": "Hastane, 28 Eylül 2016’da jeneratör arızaları yüzünden toplam yaklaşık 5,5 saat elektriksiz kaldı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Testten geçen bir jeneratör kesintide neden durur? Test raporu bize aslında neyi gösterir?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Hastane 28 Eylül 2016’da iki kez elektriksiz kaldı. Her seferinde jeneratörde başka bir arıza vardı."
+    },
+    {
+      "tip": "h3",
+      "metin": "28 Eylül 2016, Port Augusta Hastanesi (Güney Avustralya)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "11.15 – Hastanenin elektriği kesildi",
+          "metin": "Jeneratör kendiliğinden devreye girdi."
+        },
+        {
+          "baslik": "12.45 – Jeneratör ilk kez durdu",
+          "metin": "Yüksek su sıcaklığı alarmı verdi. Yeniden çalıştırıldı, yağ kaçağı görülünce kapatıldı."
+        },
+        {
+          "baslik": "15.15 – Yağ borusu onarıldı",
+          "metin": "Jeneratör yeniden devreye girdi. Hastane yaklaşık 2,5 saat elektriksiz kalmıştı."
+        },
+        {
+          "baslik": "15.48 – Eyaletin tamamında elektrik kesildi",
+          "metin": "Şiddetli fırtına, elektrik iletim hattının direklerine zarar verdi."
+        },
+        {
+          "baslik": "16.30 – Yakıt hortumu yırtıldı",
+          "metin": "Jeneratör ikinci kez kapatıldı."
+        },
+        {
+          "baslik": "19.30 dolayı – Geçici jeneratör bağlandı",
+          "metin": "Elektrik dağıtım şirketi hastaneye bir jeneratör getirdi. Hastane yaklaşık 3 saat daha elektriksiz kalmıştı."
+        },
+        {
+          "baslik": "29 Eylül, 17.00 – Şebeke elektriği geri geldi",
+          "metin": "Geçici jeneratör 16.15’te durunca, onarılan jeneratör 45 dakika çalıştı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu sırada hastanede ne yapıldı?",
+      "metin": "İki küçük jeneratörle ilaç buzdolapları ve haberleşme sistemi çalıştırıldı. Raporda hastaların zarar gördüğüne dair bir bilgi yok."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: yük değişmiş"
+    },
+    {
+      "tip": "p",
+      "metin": "Raporda jeneratörün onaylı projesi yer almıyor. Bu yüzden “projeye aykırıydı” diyemeyiz. Kayıttan anlaşılan fark, jeneratör aynı kalırken bulunduğu binanın ve beslediği yükün değişmesidir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yıl",
+        "Ne oldu?",
+        "Kayıtta ne yazıyor?"
+      ],
+      "satirlar": [
+        [
+          "1972",
+          "Jeneratör üretildi ve eski hastanenin yönetim binasına kuruldu.",
+          "Motorun gücü 219 kW’tır."
+        ],
+        [
+          "1997 dolayı",
+          "Yeni hastane binasına taşındı.",
+          "Raporda, gücünün yeni bina için yeniden hesaplandığına dair bir bilgi yok."
+        ],
+        [
+          "Sonraki yıllar",
+          "Jeneratörün beslediği hatta yeni yükler eklendi.",
+          "Raporda bu yüklerin listesi yok."
+        ],
+        [
+          "2016",
+          "44 yaşındaydı ve toplam 407 saat çalışmıştı.",
+          "Bu sürenin büyük bölümü testlerde geçmişti."
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Projede bak, sahada karşılaştır"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Karşılaştırılan",
+        "Projede",
+        "Sahada"
+      ],
+      "satirlar": [
+        [
+          "Jeneratörün kimliği",
+          "Projedeki marka, model ve güç",
+          "Etiketteki marka, model ve güç"
+        ],
+        [
+          "Beslediği sistemler",
+          "Tek hat şemasındaki acil yükler",
+          "Acil panoya bağlı gerçek yükler"
+        ],
+        [
+          "Yakıt",
+          "Projedeki depo ve hacmi",
+          "Depodaki yakıt ve seviye göstergesi"
+        ],
+        [
+          "Yeri",
+          "Projedeki jeneratör odası",
+          "Jeneratörün bugün bulunduğu yer"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Fark yalnız etikette aranmaz",
+      "metin": "Port Augusta’daki jeneratör 1972’den beri aynıydı. Değişen, ona bağlanan yüktü. Bu yüzden yalnız etikete bakmak yetmez; jeneratörün bugün neyi beslediğine de bakılır."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Eyalet hükümeti, jeneratörün neden durduğunu bağımsız bir mühendislik firmasına inceletti ve raporu yayımladı. Rapor bazı soruları açık bırakıyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Son testte yük en çok 75 kW’tı.",
+        "Jeneratör, acil yükün tamamıyla hiç denenmemişti.",
+        "Düzenli bir koruyucu bakım programı yoktu."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Düşük yükle yapılan test, gerçek kesintiyi temsil etmez.",
+        "Hortum ve borunun eskidiği ancak bakımda fark edilir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Test raporunda yüke de bakılır.",
+        "Testin dışında kalan bölümler sorulur.",
+        "Bakım kaydı ayrıca istenir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda bulunmayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kesinti sırasında jeneratöre tam olarak ne kadar yük bindi? Yalnız göstergenin 300 amperin biraz altında olduğu biliniyor.",
+        "Motor neden aşırı ısındı? Rapor kesin bir neden göstermiyor.",
+        "Acil hattan hangi bölümlerin beslendiğini gösteren güncel bir liste var mıydı?",
+        "Jeneratör yeni binaya taşınırken gücünün yeterli olup olmadığı hesaplandı mı?"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Raporun kendi içindeki fark",
+      "metin": "Raporun özeti, jeneratörün bugünkü acil yüke göre küçük kaldığını yazıyor. Sonuç bölümü ise kesinti sırasında aşırı yüklenmediğini belirtiyor. Bu yüzden “jeneratör aşırı yük nedeniyle durdu” diyemeyiz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kayıtlardan çıkarılamayacak sonuçlar",
+      "metin": "Rapor hiçbir kişiyi veya kuruluşu suçlamıyor; arızaları yaş, bakım ve mekanik nedenlerle açıklıyor. Bu çalışmada da kimseye kusur yüklenmez."
+    },
+    {
+      "tip": "h2",
+      "id": "test-neyi-denedi",
+      "metin": "Test neyi denedi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Testin yapılmış olması tek başına yeterli değildir. Jeneratörün ne kadar yükle ve hangi bölümleri besleyerek çalıştırıldığına da bakılır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/012-2.webp",
+      "aciklama": "Son testteki yük 75 kW, acil yükün tamamı 198 kW, motorun gücü 219 kW. Acil yük, kesintiden sonra 7 Kasım 2016’da ölçüldü. Kesinti günündeki yük bundan farklı olabilir.",
+      "genislik": 1600,
+      "yukseklik": 417
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Testte elektrik verilen bölümler",
+        "Testin dışında bırakılan bölümler"
+      ],
+      "satirlar": [
+        [
+          "A, B ve C servisleri, acil servis ve karşılama bölümü",
+          "Ameliyathaneler ve klimaları, mutfak, böbrek hastalıkları birimi, kemoterapi, eczane ve doğumhane"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Son test, gerçek yükün ne kadarını kapsıyordu?",
+      "metin": "Son testte kullanılan 75 kW, sonradan ölçülen 198 kW’lık acil yükün yaklaşık %38’idir. Rapora göre jeneratör, acil yükün tamamıyla hiç denenmemişti."
+    },
+    {
+      "tip": "not",
+      "etiket": "Avustralya’da test için hangi ölçüt var?",
+      "metin": "Raporda anılan Avustralya standardı (AS 3009), jeneratörün en geç ayda bir, en az dört saat yük altında çalıştırılmasını istiyor. Yük, jeneratör gücünün en az %40’ı olmalıdır. Son testteki yük ise motor gücünün %34’üydü. Bu ölçüt Türkiye için bağlayıcı değildir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Testler düzenli yapılabildi mi?",
+      "metin": "2016’nın ilk dokuz ayında dört saatlik testlerin yalnız dördü tamamlandı. Öbür aylarda testler iptal edildi, yarıda kaldı veya hiç yapılmadı."
+    },
+    {
+      "tip": "h2",
+      "id": "jenerator-neden-durdu",
+      "metin": "Jeneratör neden durdu?"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor üç ayrı arızayı anlatıyor. Üçü de jeneratörün gerçek bir kesintide uzun süre çalıştığı gün görüldü."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/012-3.webp",
+      "aciklama": "Jeneratörde arızalanan üç yer: 1 soğutma, 2 yağ borusu, 3 yakıt hortumu. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 598
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Arıza",
+        "Raporda ne yazıyor?"
+      ],
+      "satirlar": [
+        [
+          "1 Aşırı ısınma",
+          "Motor, yüksek su sıcaklığı alarmıyla durdu. Isınmanın kesin nedeni belirlenemedi."
+        ],
+        [
+          "2 Yağ kaçağı",
+          "Motorun önündeki metal yağ borusu yarıldı. Borunun bağlantı dişi, daha önceki bir söküm sırasında bozulmuştu."
+        ],
+        [
+          "3 Yakıt kaçağı",
+          "Motorun önündeki kauçuk yakıt hortumu yırtıldı. Hortumun jeneratörle aynı yaşta, 44 yıllık olduğu düşünülüyor."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bakım nasıl yapılıyordu?",
+      "metin": "Jeneratör yılda bir kez servise giriyordu. Düzenli bir koruyucu bakım programı yoktu. Hortumların bir bölümü ilk günden beri değiştirilmemişti."
+    },
+    {
+      "tip": "not",
+      "etiket": "Akülerde de sorun vardı",
+      "metin": "Aküler 16 Ağustos 2016’da patladı ve o ay test yapılamadı. Rapora göre yerine takılan aküler de bu kullanıma uygun değildi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Düşük yük motoru da yıpratabilir",
+      "metin": "Dizel motor uzun süre düşük yükle çalışırsa yakıt tam yanmaz ve motorun içinde kurum birikir. Rapor, bunun yüksek güçte aşırı ısınmaya yol açabileceğini belirtiyor."
+    },
+    {
+      "tip": "h2",
+      "id": "ayni-gun-ikinci-hastane",
+      "metin": "Aynı gün, ikinci hastane"
+    },
+    {
+      "tip": "p",
+      "metin": "Eyalet genelindeki kesinti saat 15.48’de başladı. Flinders Tıp Merkezinin jeneratörü de devreye girdi, ama yaklaşık bir saat sonra durdu."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/012-4.webp",
+      "aciklama": "Ana yakıt deposu, yakıt sistemi anahtarı, günlük depo ve jeneratör; yakıt günlük depoya ulaşmıyor. Temsilî teknik çizim. Yaygın bir yakıt düzenini gösterir; hastanenin gerçek tesisatı değildir.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Port Augusta",
+        "Flinders"
+      ],
+      "satirlar": [
+        [
+          "Jeneratör devreye girdi mi?",
+          "Evet",
+          "Evet"
+        ],
+        [
+          "Neden durdu?",
+          "Aşırı ısınma, yağ ve yakıt kaçağı",
+          "Yakıt sistemindeki sorun"
+        ],
+        [
+          "Kesintiden önce ne zaman bakılmıştı?",
+          "20 Eylül’de dört saat denenmişti.",
+          "26 Eylül’de, fırtına öncesinde kontrol edilmişti."
+        ],
+        [
+          "Hastane ne kadar elektriksiz kaldı?",
+          "Yaklaşık 5,5 saat",
+          "Yaklaşık 3,5 saat"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yakıt neden jeneratöre ulaşmadı?",
+      "metin": "Mühendislik raporuna göre yakıt sistemindeki bir anahtar büyük olasılıkla kapalı kalmıştı. Yakıtın azaldığını görevlilere bildirecek alarm düzeni de yetersizdi. Eyalet Sağlık Bakanı, bakım firmasının bu anahtarı kapalı bırakmadığını söylediğini aktardı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kesintinin hastanedeki sonuçları",
+      "metin": "On yedi hasta yandaki özel hastaneye taşındı. Yerleşkedeki üreme sağlığı merkezinde embriyolar kaybedildi. Resmî inceleme bu kaybı 17 embriyo olarak bildiriyor; bir haber kuruluşu ise 50 sayısını yazdı."
+    },
+    {
+      "tip": "h2",
+      "id": "acil-enerji-bir-zincirdir",
+      "metin": "Acil enerji bir zincirdir"
+    },
+    {
+      "tip": "p",
+      "metin": "Jeneratör bu zincirin yalnız bir halkasıdır. Elektriğin kaçış yolundaki lambaya veya yangın pompasına ulaşması için bütün halkaların çalışması gerekir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/012-5.webp",
+      "aciklama": "Şebeke kesilince elektrik jeneratörden transfer panosuna, acil panoya ve oradan acil aydınlatma, yangın pompası, duman tahliye fanı ile acil durum asansörüne gider. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 587
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Halka",
+        "Hangi soru sorulur?",
+        "Cevap hangi kayıttadır?"
+      ],
+      "satirlar": [
+        [
+          "Transfer panosu",
+          "Elektrik kesilince yük jeneratöre kendiliğinden geçiyor mu?",
+          "Kesinti testi kaydı"
+        ],
+        [
+          "Jeneratör",
+          "Acil yükün tamamını saatlerce taşıyabiliyor mu?",
+          "Yük testi raporu"
+        ],
+        [
+          "Yakıt",
+          "Yakıt yeterli mi? Azalınca görevliye haber veriliyor mu?",
+          "Yakıt seviyesi ve alarm testi kaydı"
+        ],
+        [
+          "Acil pano",
+          "Hangi sistemler bu panoya bağlı?",
+          "Güncel tek hat şeması ve yük listesi"
+        ],
+        [
+          "Beslenen sistemler",
+          "Lamba, pompa, fan ve asansör kesintide çalışıyor mu?",
+          "Her sistemin kendi test kaydı"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Port Augusta’da transfer panosu",
+      "metin": "Yük jeneratöre kendiliğinden geçiyordu. Ancak görevliler bu geçişi elle nasıl yapacaklarını yeterince bilmiyordu. Rapor, elle geçişin incelenip yazılı hâle getirilmesini istedi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Jeneratör de arızalanabilir",
+      "metin": "Hastaneye elektrik, dışarıdan getirilen jeneratör bağlanınca geri geldi. Böyle bir jeneratörün nereye bağlanacağı önceden belirlenirse zaman kazanılır."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de jeneratör odasını, jeneratörün beslediği bazı sistemleri ve bakımı düzenliyor. Ancak jeneratörün hangi yükle deneneceğini yazmıyor; bunun için ilgili standartlara bakılır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Jeneratör odası",
+          "Duvarları, tabanı ve tavanı yangına en az 120 dakika dayanmalıdır.",
+          "Buna ek olarak kapısı yangına en az 90 dakika dayanmalıdır."
+        ],
+        [
+          "Acil yükleri besleyen jeneratör",
+          "Ayrı bir jeneratör standardı belirtilmemiştir.",
+          "Jeneratör TS ISO 8528‑12 standardına uygun olmalıdır."
+        ],
+        [
+          "Acil durum asansörü",
+          "Kesintide kendiliğinden devreye giren bir jeneratörle 60 dakika çalışabilmelidir.",
+          "Süre aynıdır. Jeneratör TS ISO 8528‑12’ye uygun olmalıdır."
+        ],
+        [
+          "Duman tahliye ve basınçlandırma fanları",
+          "Jeneratörden beslenmeli, kabloları yangına en az 60 dakika dayanmalıdır.",
+          "Kabloları yangına en az 60 dakika dayanmalıdır. Acil durumda kullanılan elektrik tesisatı, diğer sistemlerin kesilmesinden etkilenmemelidir."
+        ],
+        [
+          "Test ve bakım",
+          "Yönetmelikteki her sistem kabulde denenmeli, sonra düzenli olarak kontrol, test ve bakımdan geçirilmelidir.",
+          "Aynı sistemler için kabul testi ve periyodik muayene yapılmalıdır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Formda jeneratörün işleyişi için iki ölçüt var: bakım kayıtları bulunmalı ve jeneratörün çalıştığı gözlemlenmelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Formda jeneratörün hangi yükle denendiğini soran bir satır yok. YGU bu bilgiyi test raporundan okuyup açıklama bölümüne yazabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU jeneratörün gücünü ölçmez, yük testi de yapmaz. Jeneratörün çalıştığını gözler, projeyi sahayla karşılaştırır, bakım ve test kayıtlarını inceler."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeyi aç",
+          "metin": "Onaylı elektrik projesinde jeneratörün gücü ne kadar? Hangi sistemler acil panodan besleniyor? Tek hat şemasını yanında bulundur."
+        },
+        {
+          "baslik": "Etiketi oku",
+          "metin": "Sahadaki jeneratörün markası, modeli ve gücü projedekiyle aynı mı? Etiketin okunaklı bir fotoğrafını çek."
+        },
+        {
+          "baslik": "Kayıtları incele",
+          "metin": "Son bakım ve son yük testi ne zaman yapılmış? Testte kaç kW yük kullanılmış? Testin süresini ve yükünü not et."
+        },
+        {
+          "baslik": "Çalışmasını gözle",
+          "metin": "Görevliden jeneratörü çalıştırmasını iste. Panoda arıza veya düşük yakıt uyarısı var mı? Jeneratörün düğmelerine kendin basma."
+        },
+        {
+          "baslik": "Rapora yaz",
+          "metin": "Neyi kendin gördüğünü, neyi kayıttan okuduğunu ayrı ayrı belirt. Görmediğin testi görmüş gibi yazma."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Etiketi projeyle karşılaştırır.",
+        "Testin yükünü ve süresini rapora yazar.",
+        "Eksik kayıtları yönetimden ister."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Jeneratörün gücünü hesaplamaz.",
+        "Binanın elektriğini kesmez.",
+        "Arızanın kimin hatası olduğunu yazmaz."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Jeneratörle ilgili birçok kayıt tutulur. Her kayıt başka bir sorunun cevabıdır; biri öbürünün yerine geçmez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Bakım kaydı",
+          "Bakımın tarihini ve değişen parçaları",
+          "Jeneratörün acil yükün tamamını taşıdığını"
+        ],
+        [
+          "Kısa çalıştırma kaydı",
+          "Motorun çalışabildiğini",
+          "Uzun bir kesintide durmayacağını"
+        ],
+        [
+          "Yük testi raporu",
+          "Jeneratörün testte verilen yükü taşıdığını",
+          "Binanın gerçekten jeneratöre geçtiğini"
+        ],
+        [
+          "Kesinti testi kaydı",
+          "Bağlı yüklerin jeneratöre geçtiğini",
+          "Testte kapalı tutulan bölümlerin de beslendiğini"
+        ],
+        [
+          "Onaylı elektrik projesi",
+          "Tasarlanan gücü ve yükleri",
+          "Sonradan eklenen yükleri"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yük testi ile kesinti testi aynı şey değildir",
+      "metin": "Yük testinde jeneratör, binadan ayrı bir test cihazıyla da yüklenebilir. Kesinti testinde ise binanın kendi sistemleri jeneratöre geçer. İlki jeneratörü, ikincisi bütün düzeni dener."
+    },
+    {
+      "tip": "h3",
+      "metin": "Test raporunda hangi bilgiler aranır?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Aranacak soru"
+      ],
+      "satirlar": [
+        [
+          "Yük",
+          "Testte kaç kW yük kullanılmış? Bu değer, jeneratör gücünün yüzde kaçı?"
+        ],
+        [
+          "Süre",
+          "Test kaç saat sürmüş? Ölçümler hangi aralıklarla yazılmış?"
+        ],
+        [
+          "Kapsam",
+          "Hangi bölümler testin dışında tutulmuş?"
+        ],
+        [
+          "Sonuç",
+          "Arıza görülmüş mü? Görüldüyse giderildiğini hangi kayıt gösteriyor?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun dolu olması yetmez",
+      "metin": "Port Augusta’da yarıda kalan temmuz testinin formunda yalnız bir ölçüm yazılıydı. Tek ölçüm, jeneratörün saatler içinde nasıl davrandığını göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Jeneratör var ve çalışıyor” cümlesi, okuyana yeterli bilgi vermez. Neyin gözlemlendiği, neyin kayıttan okunduğu ve neyin eksik olduğu ayrı ayrı yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Bakım kaydı bulunmayan jeneratör (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Bodrum kattaki jeneratörün son iki yıla ait bakım kaydı sunulamadı. Yönetici, kayıtların bakım firmasında olabileceğini söyledi.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Jeneratör, yangın pompasını ve duman tahliye fanlarını besliyor. Bakımının yapıldığı gösterilemedi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Formda jeneratörün bakım kayıtlarının bulunması aranıyor (EK-6, elektrik kontrol listesi).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yöneticinin yazılı açıklaması, kayıtların istendiği tarih, jeneratör etiketinin fotoğrafı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Çalışan, ama düşük yükle denenen jeneratör (Uygun)"
+    },
+    {
+      "tip": "p",
+      "metin": "Görevli jeneratörü çalıştırdı, panoda arıza uyarısı görülmedi. Bakım kayıtları sunuldu.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Son test raporuna göre 400 kW’lık jeneratör 100 kW yükle, 30 dakika denenmiş. Acil yükün tamamıyla yapılmış bir test kaydı sunulmadı.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Formda bakım kayıtlarının bulunması ve jeneratörün çalıştığının gözlemlenmesi aranıyor.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Çalışma sırasında çekilen fotoğraf, bakım kaydı, tarihli test raporu",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte sonuç “uygun”dur, ama testin sınırı gizlenmez. Raporu okuyan kişi, jeneratörün hangi yükle denendiğini görür."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Avustralya’daki hastanelerle ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "test-gercege-yaklasmali",
+      "metin": "Sonraki süreç: test gerçeğe yaklaşmalı"
+    },
+    {
+      "tip": "p",
+      "metin": "Arızalı parçayı değiştirmek jeneratörü yeniden çalıştırır. Kalıcı çözüm, jeneratörün gerçek yükü taşıyıp taşıyamadığını düzenli olarak denemektir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yükü listele",
+          "metin": "Acil panodan beslenen sistemler tek tek yazılır."
+        },
+        {
+          "baslik": "Karşılaştır",
+          "metin": "Toplam yük, jeneratörün gücüyle karşılaştırılır."
+        },
+        {
+          "baslik": "Bakımı planla",
+          "metin": "Hortum, boru ve aküler yaşına göre değiştirilir."
+        },
+        {
+          "baslik": "Yükle dene",
+          "metin": "Test, gerçek acil yüke yakın bir yükle yapılır."
+        },
+        {
+          "baslik": "Kaydet",
+          "metin": "Yük, süre ve ölçümler test formuna yazılır."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yönetimden gelen cevap",
+        "Yönetime sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Jeneratörü her ay çalıştırıyoruz.”",
+          "Kaç kW yükle ve kaç dakika çalıştırıyorsunuz?"
+        ],
+        [
+          "“Test raporumuz var.”",
+          "Test sırasında hangi bölümler kapalı tutuldu?"
+        ],
+        [
+          "“Bugüne kadar sorun çıkmadı.”",
+          "En son ne zaman uzun süren bir kesinti yaşadınız?"
+        ],
+        [
+          "“Ameliyathaneyi testte kapatamayız.”",
+          "Haklısınız. Ameliyat olmayan bir saat belirleyip o bölümü de deneyebilir misiniz?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Port Augusta’da sonra ne oldu?",
+      "metin": "Eyalet hükümeti, hastaneye yeni bir jeneratör kurulacağını açıkladı. Resmî inceleme de sağlık kuruluşlarındaki jeneratörlerin yük altında ve uzun süre denenmesini önerdi."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-uc-test-kaydi",
+      "metin": "Sen YGU olsaydın? Üç test kaydı"
+    },
+    {
+      "tip": "p",
+      "metin": "Üç binada da jeneratörün gücü 400 kW, acil yük 300 kW. Hangi kayıt, jeneratörün uzun bir kesintide acil yükü besleyebileceğini en iyi gösterir?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Testte ne yapılmış?",
+        "Yük",
+        "Süre"
+      ],
+      "satirlar": [
+        [
+          "1. kayıt",
+          "Motor çalıştırılmış, ama hiçbir bölüme elektrik verilmemiş.",
+          "Yüksüz",
+          "20 dakika"
+        ],
+        [
+          "2. kayıt",
+          "Binanın şebeke elektriği kesilmiş, bütün acil yükler jeneratöre geçmiş.",
+          "290 kW",
+          "4 saat"
+        ],
+        [
+          "3. kayıt",
+          "Jeneratör ayrı bir test cihazıyla yüklenmiş, binaya elektrik verilmemiş.",
+          "400 kW",
+          "2 saat"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "1. kayıt. Çünkü motorun çalıştığını görmek yeterlidir.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2. kayıt. Çünkü bina jeneratöre geçmiş ve acil yükler saatlerce beslenmiştir.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "3. kayıt. Çünkü en yüksek yük bu testte kullanılmıştır.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Üçü de aynı ölçüde. Çünkü hiçbirinde arıza görülmemiştir.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yetersiz?",
+          "Yüksüz çalışan motor, jeneratörün binayı besleyebileceğini göstermez."
+        ],
+        [
+          "C neden eksik?",
+          "Jeneratörün gücünü iyi gösterir, ama transfer panosunun ve acil panonun çalıştığını göstermez."
+        ],
+        [
+          "D neden yanlış?",
+          "Üç test aynı şeyi denememiştir. Arıza görülmemesi, denenmeyen kısım hakkında bilgi vermez."
+        ],
+        [
+          "B neden doğru?",
+          "Transfer panosu, jeneratör ve acil pano birlikte ve gerçek yükle denenmiştir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Test kaydını okurken üç soru sor: Kaç kW? Kaç saat? Hangi bölümler? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-degisen-jenerator",
+      "metin": "Sen YGU olsaydın? Değişen jeneratör"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı elektrik projesinde 500 kW’lık bir jeneratör var. Sahada başka marka, 400 kW’lık bir jeneratör görüyorsun. Yönetici, bu jeneratörün yük testinden geçtiğini gösteren raporu veriyor. Raporuna ne yazarsın?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/012-6.webp",
+      "aciklama": "Solda onaylı projedeki 500 kW’lık jeneratör, sağda sahadaki daha küçük 400 kW’lık jeneratör. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 449
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun. Jeneratör yük testinden geçmiştir.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil. Jeneratör projedekinden farklıdır ve değişikliğin onaylı projesi sunulmamıştır.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun. Marka farkı önemli değildir, jeneratör çalışmaktadır.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Sonuç yazmam. Önce yeni jeneratörün yeterli olup olmadığını kendim hesaplarım.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Test, jeneratörün denenen yükü taşıdığını gösterir. Binanın bütün acil yüküne yettiğini ve değişikliğin onaylandığını göstermez."
+        ],
+        [
+          "C neden yanlış?",
+          "Fark yalnız markada değildir; jeneratörün gücü de 100 kW azalmıştır."
+        ],
+        [
+          "D neden yanlış?",
+          "Güç hesabı YGU’nun görevi değildir. YGU farkı yazar, hesabı projeyi hazırlayan mühendis yapar."
+        ],
+        [
+          "B neden doğru?",
+          "Projeyle saha arasındaki farkı ve eksik belgeyi açıkça yazar. Test raporunu da kanıt olarak ekler, ama onaylı projenin yerine koymaz."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir cihaz değişmişse önce “Çalışıyor mu?” diye değil, “Onaylı projedeki cihaz bu mu?” diye sor."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Gerçek yükü saatlerce taşıyabilmelidir. Bunu bakım ve test kayıtları birlikte gösterir.",
+      "vurgu": "Jeneratörün çalışması yeterli değildir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Test raporunda önce yüke ve süreye bak.",
+        "Testin dışında tutulan bölümleri mutlaka sor.",
+        "Hortum, boru ve akü gibi parçaların yaşı da önemlidir.",
+        "Yakıt azaldığında görevliye haber verilip verilmediğini öğren.",
+        "Sahadaki jeneratörü onaylı projedekiyle karşılaştır."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "System Solutions Engineering, Port Augusta Hastanesi jeneratör arızası inceleme raporu, 29.11.2016 (dpc.sa.gov.au)."
+    },
+    {
+      "metin": "Güney Avustralya Hükümeti, 28 Eylül 2016 fırtınasına ilişkin bağımsız inceleme raporu ve hükümetin yanıtı, Eylül 2017 (dpc.sa.gov.au)."
+    },
+    {
+      "metin": "ABC News, 29.09.2016, 30.09.2016 ve 23.01.2017; InDaily, 11.10.2016 ve 23.01.2017. Flinders Tıp Merkezi için hazırlanan Aurecon raporunun bulguları bu haberlerden alınmıştır."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 63, 66, 85. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 63, 66, 67, 84, 86. Yürürlük tarihi: 01.01.2028."
+    }
+  ],
+  "not": "Bu vaka, resmî raporlara ve haberlere dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 25.12.2026."
+}

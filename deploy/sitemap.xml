@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vakalar-hero.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-dizel-pompa.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-grand-kartal-yangin.webp</image:loc></image:image>
@@ -50,7 +50,11 @@
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yangin-kapisi.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-sprinkler.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-acik-depo.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kapi-onundeki-arac.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kesintide-duran-jenerator.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yagmurlama-basligi.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-tavan-arkasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-dumanli-merdiven.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren/yangin-pompasi-proje-saha-farki</loc>
@@ -98,9 +102,29 @@
     <image:image><image:loc>https://ygurehberi.com/img/vaka-acik-depo.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/cikis-kapisinin-onundeki-arac-yanarsa-ne-olur</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kapi-onundeki-arac.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/testten-gecen-jenerator-kesintide-neden-durdu</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kesintide-duran-jenerator.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://ygurehberi.com/vakalarla-ogren/yagmurlama-basligi-yanginda-neden-acilmadi</loc>
     <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yagmurlama-basligi.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/tavanin-arkasindaki-bosluk-kapatildi-mi</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-tavan-arkasi.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/merdiven-vardi-neden-kullanilamadi</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-dumanli-merdiven.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/calisma-alanlari</loc>

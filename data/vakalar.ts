@@ -95,10 +95,34 @@ export const VAKA_SAYFA = {
       yol: 'acik-depoda-duvar-raf-yangin-alarmi', yayin: '2026-12-25'
     },
     {
+      no: '11', baslik: 'Çıkış Kapısının Önündeki Araç Yanarsa Ne Olur?', yer: 'Bronx ve Honolulu / ABD, 2026',
+      ozet: 'Kapının yanında duran bir elektrikli bisiklet ile bir mopedin yandığı iki daire yangını üzerinden, projede yeri doğru olan bir kapının neden çıkış olarak kullanılamayabileceği ve kaçış yolunun kapının iki tarafında nasıl kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-kapi-onundeki-arac', alt: 'Temsilî çizim: daire kapısının hemen içinde yanan elektrikli bisiklet ve kapanan kaçış yolu', etiketler: ['kacis', 'kapi', 'denetim'],
+      yol: 'cikis-kapisinin-onundeki-arac-yanarsa-ne-olur', yayin: '2026-12-28'
+    },
+    {
+      no: '12', baslik: 'Testten Geçen Jeneratör Kesintide Neden Durdu?', yer: 'Port Augusta Hastanesi – Güney Avustralya, 2016',
+      ozet: 'Dört saatlik testte sorun çıkarmayan hastane jeneratörünün sekiz gün sonraki kesintide durması üzerinden, test raporunun neyi kanıtladığı ve jeneratörün yük, süre, bakım ve proje bilgilerinin nasıl kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-kesintide-duran-jenerator', alt: 'Temsilî çizim: şebeke elektriği kesilmiş hastane ve duran jeneratör', etiketler: ['denetim'],
+      yol: 'testten-gecen-jenerator-kesintide-neden-durdu', yayin: '2026-12-28'
+    },
+    {
       no: '13', baslik: 'Yağmurlama Başlığı Yangında Neden Açılmadı?', yer: 'Gabriel House – Fall River / ABD, 2025',
       ozet: 'On kişinin hayatını kaybettiği bakım evi yangını üzerinden, tavanda yerinde duran bir yağmurlama başlığının yangında neden açılmayabileceği ve durumu ile modelinin nasıl kontrol edileceği ele alınmaktadır.',
       gorsel: 'vaka-yagmurlama-basligi', alt: 'Temsilî çizim: yangının başladığı odada açılmayan, koridorda su veren yağmurlama başlığı', etiketler: ['sprinkler', 'denetim'],
       yol: 'yagmurlama-basligi-yanginda-neden-acilmadi', yayin: '2026-12-26'
+    },
+    {
+      no: '14', baslik: 'Tavanın Arkasındaki Boşluk Kapatıldı mı?', yer: 'Edinburgh okulları – Edinburgh / İskoçya, 2016',
+      ozet: 'Edinburgh’daki 17 okulda yapılan incelemede yangın duvarı ve bölmelerinde bulunan açıklıklar üzerinden (bir yangın değil, inceleme bulgusu), asma tavanın arkasındaki boşluğun doğru malzemeyle kapatıldığının nasıl kanıtlanacağı ele alınmaktadır.',
+      gorsel: 'vaka-tavan-arkasi', alt: 'Temsilî çizim: asma tavanın üstünde yangın duvarını geçen kablo, boru ve hava kanalı ile bakılacak dört nokta', etiketler: ['tadilat', 'denetim'],
+      yol: 'tavanin-arkasindaki-bosluk-kapatildi-mi', yayin: '2026-12-28'
+    },
+    {
+      no: '15', baslik: 'Merdiven Vardı, Neden Kullanılamadı?', yer: 'Mut yangını – Mut / Mersin, 2026',
+      ozet: '80 kişinin balkonlardan indirildiği Mut yangını üzerinden, alt kattaki iş yerinden çıkan dumanın üst katların merdivenini nasıl kullanılamaz hâle getirebileceği ve iş yeri ile merdiven arasında nelerin kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-dumanli-merdiven', alt: 'Temsilî çizim: zemin kattaki depoda yangın, dumanla dolan merdiven, balkonlarda bekleyenler ve itfaiye merdiveni', etiketler: ['kacis', 'kapi', 'depolama'],
+      yol: 'merdiven-vardi-neden-kullanilamadi', yayin: '2026-12-28'
     }
   ] as VakaKart[]
 }

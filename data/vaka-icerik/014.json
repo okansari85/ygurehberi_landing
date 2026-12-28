@@ -1,0 +1,1029 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Yangını durduracak duvarlarda açıklıklar vardı."
+    },
+    {
+      "tip": "p",
+      "metin": "2016 yılında İskoçya’nın Edinburgh kentindeki 17 okulda yangın bölmeleri incelendi. Okulların hepsinde, yangını durdurması gereken duvar ve bölmelerde açıklıklar bulundu. Açıklıkların çoğu, kimsenin günlük kullanımda görmediği çatı aralarındaydı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/014-1.webp",
+      "aciklama": "Solda yangın, ortada yangın duvarı; duman, asma tavanın üstündeki kablo geçişinin açıklığından yan odaya geçiyor. Temsilî teknik çizimdir; okulların gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 647
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Tavan açıkken",
+          "metin": "Boşluk görülür. Doğru malzemeyle kapatılıp kapatılmadığı kontrol edilir ve fotoğrafı çekilir."
+        },
+        {
+          "baslik": "Tavan kapandıktan sonra",
+          "metin": "Boşluk artık görünmez. Yapılan işi ancak belgeler, fotoğraflar ve tavandaki kontrol kapağı gösterebilir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Tavan kapandıktan sonra, arkasındaki boşluğun doğru malzemeyle kapatıldığını nasıl kanıtlarız?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Her şey, bir okulun dış duvarının yıkılmasıyla başladı. Okullar incelenirken yangın durdurucuların da eksik olduğu anlaşıldı."
+    },
+    {
+      "tip": "h3",
+      "metin": "Edinburgh okulları, İskoçya (2016)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "29 Ocak – Oxgangs İlkokulunun dış duvarı yıkıldı",
+          "metin": "Yaklaşık 9 ton duvar parçası düştü. Okul henüz açılmamıştı, kimse yaralanmadı."
+        },
+        {
+          "baslik": "8 Nisan – 17 okul kapatıldı",
+          "metin": "Yaklaşık 8.400 öğrenci geçici olarak başka binalara taşındı."
+        },
+        {
+          "baslik": "14 Temmuz – Belediye yangın güvenliğini sordu",
+          "metin": "Başka kentlerdeki okullarda da yangın durdurucu eksikleri görülmüştü."
+        },
+        {
+          "baslik": "18 Ağustos – Yangın durdurucuların incelendiği bildirildi",
+          "metin": "Bakım firması, gereken onarımların küçük çaplı olduğunu söyledi."
+        },
+        {
+          "baslik": "4 Kasım – Onarımların yaklaşık %95’inin bittiği yazıldı",
+          "metin": "Belediyeye, açıklıkları onarımdan önce görme imkânı verilmemişti."
+        },
+        {
+          "baslik": "18 Kasım – İnceleme raporları araştırma kuruluna ulaştı",
+          "metin": "Raporlarda, okulların hepsinde açıklık bulunduğu yazıyordu."
+        },
+        {
+          "baslik": "Aralık – Bağımsız uzman iki okulu inceledi",
+          "metin": "Yangın bölmelerinde başka kusurlu yangın durdurucular da buldu."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu okullarda yangın çıktı mı?",
+      "metin": "Bağımsız araştırma kurulunun raporu Şubat 2017’de yayımlandı. Raporun incelediğimiz bölümlerinde, bu açıklıklar yüzünden yangın çıktığına veya yayıldığına dair bir bilgi yok."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: görünmeyen yer"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede yangın duvarı kesintisiz bir çizgidir. Sahada ise bu duvarın içinden kablolar, borular ve kanallar geçer. Fark, çoğu zaman tavanın üstünde kalan bu geçişlerdedir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilinmesi gereken",
+        "Nereden öğrenilir?"
+      ],
+      "satirlar": [
+        [
+          "Hangi duvarların yangın duvarı olduğu",
+          "Onaylı projede"
+        ],
+        [
+          "Duvarın yangına kaç dakika dayanması gerektiği",
+          "Onaylı projede ve yönetmelikte"
+        ],
+        [
+          "Kabloların ve boruların duvarı nerede geçtiği",
+          "Tesisat projesinde ve sahada"
+        ],
+        [
+          "Boşluğun hangi malzemeyle kapatıldığı",
+          "Malzeme belgesinde ve yapım fotoğraflarında"
+        ],
+        [
+          "Boşluğun bugünkü durumu",
+          "Yalnız sahada, tavanın arkasına bakarak"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Edinburgh raporundan iki örnek"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Okul",
+        "Ne görüldü?"
+      ],
+      "satirlar": [
+        [
+          "Oxgangs İlkokulu",
+          "Yangın kapısının üst tarafında alçı levha yoktu. Bu yüzden yangın bölmesinde büyük bir açıklık oluşmuştu."
+        ],
+        [
+          "Royal High Okulu",
+          "Duvardan geçen borunun çevresi kapatılmamıştı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Her boşluk aynı derecede önemli midir?",
+      "metin": "Bağımsız uzman, onarılan boşlukların bir bölümünün aslında yangın bölmesinde olmadığını belirtti. Bu yüzden boşluğu aramadan önce projeye bakılır: Bu duvar gerçekten yangın duvarı mı?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapının üstüne de bakılır",
+      "metin": "Kapı sağlam olsa bile üstündeki duvar yarım kalmışsa duman kapının üzerinden geçebilir. Yangın kapısını incelerken kapının üstündeki duvarın nereye kadar çıktığı da sorulmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor, açıklıkların varlığını açıkça yazıyor. Ama bazı soruların cevabını raporun kendisi de veremiyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Okulların hepsinde açıklık bulundu.",
+        "Çoğu çatı aralarındaydı.",
+        "Bulunan açıklıkların fotoğrafı çekildi."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapatılmamış bir boşluk, duvarın sağladığı süreyi kısaltır.",
+        "Duman, duvarın çevresinden değil içinden geçer."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tavanın üstü de kontrol edilir.",
+        "İş, tavan kapanmadan önce belgelenir.",
+        "Onarım bağımsız bir gözle incelenir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda kesinleşmeyen bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Hangi okulda kaç açıklık vardı? Raporda okullara göre sayı verilmiyor.",
+        "Açıklıklar yapım sırasında mı kaldı, sonradan mı oluştu? Fotoğraflardan bu kesin olarak anlaşılamadı. Kurul, birçoğunun yapımdan kalmış olabileceğini düşünüyor.",
+        "Bütün açıklıklar bulundu mu? İnceleme ekibi her yere ulaşamadığı için bunu garanti edemediğini yazdı."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İki farklı değerlendirme",
+      "metin": "Bakım firması, onarımların küçük çaplı olduğunu ve güvenli kullanımı etkilemediğini söyledi. Kurul ise açıklıkların sayısına ve türüne şaşırdığını yazdı. İki değerlendirme de kayıtta yer alıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu çalışmanın sınırı",
+      "metin": "Rapor, yapımdaki ve denetimdeki eksikleri anlatıyor. Bu çalışma raporda yazanları eğitim amacıyla aktarır; hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "yangin-durdurucu-ne-ise-yarar",
+      "metin": "Yangın durdurucu ne işe yarar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Duvardan kablo veya boru geçirmek için delik açılır. Yangın durdurucu, geçişin çevresinde kalan boşluğu kapatır ve duvarın yangına dayanma süresini korur."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/014-2.webp",
+      "aciklama": "Üç kablo geçişi: boşluk açık bırakılmış; kapatılmış, malzemesi belirsiz; kapatılmış ve etiketlenmiş. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 369
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Malzeme",
+        "Nerede kullanılır?",
+        "Nelere dikkat edilir?"
+      ],
+      "satirlar": [
+        [
+          "Yangın mastiği",
+          "Boru ve kablo çevresindeki dar boşluklar",
+          "Belgesinde yazan genişlik ve derinlikte uygulanır."
+        ],
+        [
+          "Yangın yastığı",
+          "Sık sık yeni kablo eklenen geçişler",
+          "Kablo eklendikten sonra yeniden sıkıca yerleştirilir."
+        ],
+        [
+          "Harç veya panel",
+          "Kablo tavalarının geçtiği geniş açıklıklar",
+          "Tava ile kabloların arası da doldurulur."
+        ],
+        [
+          "Boru kelepçesi",
+          "Plastik boru geçişleri",
+          "Isınınca şişer ve eriyen borunun bıraktığı boşluğu kapatır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Malzemenin adı tek başına yetmez",
+      "metin": "Yangın durdurucu; duvar, boşluk, kablo veya boru ve kapatma malzemesiyle birlikte denenmiş bir sistemdir. Aynı mastik, farklı bir duvarda veya daha geniş bir boşlukta aynı süre dayanmayabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Montaj köpüğü yangın durdurucu mudur?",
+      "metin": "Sıradan montaj köpüğü yanabilir ve yangın durdurucu yerine geçmez. Yangına dayanıklı köpükler de yalnız belgesinde yazan koşullarda kullanılır."
+    },
+    {
+      "tip": "h2",
+      "id": "acikliklar-nerede-gizlenir",
+      "metin": "Açıklıklar nerede gizlenir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapora göre yangın durdurucuların birçoğu, çatı arası ve tesisat şaftı gibi ulaşılması zor yerlerdedir. Kontrol sırasında önce bu dört noktaya bakılır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/014-3.webp",
+      "aciklama": "Yangın duvarında tavanın üstünde bakılacak dört nokta: 1 duvarın üst kenarı, 2 kablo geçişi, 3 boru geçişi, 4 hava kanalı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 635
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yer",
+        "Sık görülen sorun",
+        "Hangi soru sorulur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Duvarın üst kenarı",
+          "Duvar asma tavanda biter, üst döşemeye ulaşmaz.",
+          "Duvar üst döşemeye kadar çıkıyor mu?"
+        ],
+        [
+          "2",
+          "Kablo geçişi",
+          "Kablo tavasının çevresi açık kalır.",
+          "Yeni kablo çekildikten sonra boşluk kapatılmış mı?"
+        ],
+        [
+          "3",
+          "Boru geçişi",
+          "Borunun çevresinde halka biçiminde boşluk kalır.",
+          "Boru plastikse uygun kelepçe takılmış mı?"
+        ],
+        [
+          "4",
+          "Hava kanalı",
+          "Kanal, dumanı duvarın öbür tarafına taşır.",
+          "Duvar hizasında yangın damperi var mı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İncelemede eksik kalan konu",
+      "metin": "Yangın damperi, hava kanalının içinde bulunan ve yangında kapanan bir kapaktır. Edinburgh’daki incelemeler damperleri ayrıca ele almamıştı. Araştırma kurulu, damperlerin de kontrol edilmesini önerdi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapatılan duvar yeniden delinebilir",
+      "metin": "İnternet, kamera veya klima hattı çekilirken duvar yeniden delinebilir. Bu yüzden her tadilattan sonra tavanın arkasına yeniden bakılmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-malzemeyle",
+      "metin": "Kapatılmış, ama hangi malzemeyle?"
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’nin Indiana eyaletindeki Swiss Village bakım evi, 7 Ocak 2025’te denetlendi. Denetçi çatı arasına ve tavan karolarının üstüne baktı; dört duvarda sorun buldu."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/014-4.webp",
+      "aciklama": "Solda çevresi beyaz dolguyla kapatılmış, belgesi olmayan boru geçişi; sağda duvarda açık bırakılmış iki delik. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 404
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Nerede?",
+        "Ne görüldü?"
+      ],
+      "satirlar": [
+        [
+          "Çatı arası, sağlık bölümü duvarı",
+          "Boruların çevresi beyaz mastikle kapatılmıştı. Mastiğin yangın deneyinden geçip geçmediği bilinmiyordu."
+        ],
+        [
+          "Tavan karolarının üstü, kreş duvarı",
+          "Duvarda kapatılmamış iki delik vardı."
+        ],
+        [
+          "374 numaralı odanın yanı",
+          "Boruların ve kabloların çevresinde boşluk vardı."
+        ],
+        [
+          "368 numaralı odanın yanı",
+          "Kabloların çevresinde boşluk vardı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Denetçi beyaz mastiği neden yazdı?",
+      "metin": "Boşluk kapatılmıştı, ama mastiğin gereken yangın deneyinden geçtiğini gösteren bir belge bulunamadı. Denetçi bu yüzden kapatılmış boşluğu da eksiklik olarak yazdı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Denetimden sonra ne yapıldı?",
+      "metin": "Delikler 21 Ocak 2025’te onaylı malzemeyle kapatıldı, beyaz mastik de değiştirildi. Kayıtta yangın veya yaralanma bilgisi yok. Delikleri kimin, ne zaman açtığı da yazmıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu denetimden ne öğreniyoruz?",
+      "metin": "Kapalı görünen bir boşluk, doğru kapatılmış demek değildir. İki soru birlikte sorulur: Boşluk kapalı mı? Kapatan malzemenin belgesi var mı?"
+    },
+    {
+      "tip": "h2",
+      "id": "uc-fotograf",
+      "metin": "Tavan kapanmadan önce üç fotoğraf"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapanan bir tavanın arkasını sonradan göstermenin en kolay yolu, işi tavan açıkken belgelemektir. Her geçiş için üç fotoğraf yeterlidir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/014-5.webp",
+      "aciklama": "Aynı geçişin üç fotoğrafı: 1 boşluk açıkken, 2 kapatılıp etiketlenince, 3 yerini gösterecek biçimde. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 463
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kayıt",
+        "Ne işe yarar?"
+      ],
+      "satirlar": [
+        [
+          "Birinci fotoğraf",
+          "Boşluğun büyüklüğünü ve içinden ne geçtiğini gösterir."
+        ],
+        [
+          "İkinci fotoğraf",
+          "Kullanılan malzemeyi, uygulamanın bittiğini ve etiketi gösterir."
+        ],
+        [
+          "Üçüncü fotoğraf",
+          "Geçişin hangi duvarda ve nerede olduğunu gösterir."
+        ],
+        [
+          "Etiket",
+          "Geçişin numarasını, malzemenin adını, dayanma süresini, uygulayan firmayı ve tarihi taşır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Dört kayıt, tek numara",
+      "metin": "Kat planında, etikette, fotoğrafta ve malzeme belgesinde aynı geçiş numarası kullanılırsa belge ile saha kolayca eşleşir. Numara yoksa fotoğrafın hangi duvara ait olduğu anlaşılamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Araştırma kurulu ne önerdi?",
+      "metin": "Edinburgh raporu, duvarların uygun bir kontrol yapılıp onay verilmeden kapatılmamasını önerdi. Yangın durdurucuların, bina tamamlanmadan önce bağımsız bir uzman tarafından incelenmesini de önerdi."
+    },
+    {
+      "tip": "p",
+      "metin": "Üç fotoğraf, etiket ve ortak numara düzeni bu çalışmanın önerisidir; yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de duvarın yalnız dayanıklı olmasını değil, içinden geçen tesisatın çevresinde boşluk kalmamasını istiyor."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Yangın bölmesi (kompartıman)",
+          "Bölmeyi çevreleyen elemanlar, birleşme yerlerinde de kesintisiz dayanıklı olmalıdır. Yangına dayanıksız açıklık bulunmamalıdır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Yangın duvarı",
+          "Delik ve boşluk bulunmamalıdır. Tesisatın çevresi, en az duvarın dayanma süresi kadar yangına ve dumana karşı yalıtılmalıdır.",
+          "Süre koşulu aynı. Metin “yangına karşı” yalıtım istiyor, dumanı ayrıca belirtmiyor."
+        ],
+        [
+          "Döşeme geçişleri",
+          "Tesisatın çevresi, en az döşemenin dayanma süresi kadar yalıtılmalıdır.",
+          "Yalıtımın yangın durdurucu harç, yastık, panel ve benzeri malzemelerle yapılacağı da açıkça yazıyor."
+        ],
+        [
+          "Elektrik geçişleri",
+          "Bütün açıklıklar yangın durdurucu harç, yastık, panel ve benzeri malzemelerle kapatılmalıdır.",
+          "Kullanılan malzeme, en az geçtiği bölme kadar yangına dayanmalıdır."
+        ],
+        [
+          "Hava kanalları",
+          "120 dakika dayanıklı bölmeyi geçen kanala yangın damperi konmalı veya eşdeğer bir önlem alınmalıdır.",
+          "Kural değişmedi."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Yangın bölmesini çevreleyen duvar, döşeme ve tavanda yangına dayanıksız açıklık olmamalıdır. Tesisatın çevresi, boşluk kalmayacak biçimde ve en az geçtiği elemanın dayanma süresi kadar yalıtılmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Formda asma tavanın arkasına nasıl bakılacağını veya yapım fotoğraflarını soran bir satır yok. YGU, bu ölçütleri değerlendirirken tavanın arkasını görmek isteyebilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU tavanı kırmaz, yangın durdurucuyu sökmez. Açılabilen yerden bakar, gördüğünü belgelerle karşılaştırır ve göremediği yeri de yazar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeyi aç",
+          "metin": "Hangi duvarlar yangın duvarı? Kaç dakika dayanmaları gerekiyor? Duvarları kat planında işaretle."
+        },
+        {
+          "baslik": "Tavana bak",
+          "metin": "Açılabilen karo veya kontrol kapağı nerede? Yönetim orayı güvenle açabilir mi? Fener ve uzatmalı kamera kullan."
+        },
+        {
+          "baslik": "Duvarı izle",
+          "metin": "Duvar üst döşemeye kadar çıkıyor mu? Kablo, boru ve kanal nereden geçiyor? Duvarın iki yüzüne de bak."
+        },
+        {
+          "baslik": "Belgeyi iste",
+          "metin": "Boşluğu kapatan malzemenin adı ve deney belgesi var mı? Fatura tek başına yeterli değildir."
+        },
+        {
+          "baslik": "Eşleştir",
+          "metin": "Belgedeki malzeme ve geçiş, sahada gördüğünle aynı mı? Etiket numarasını ve fotoğrafı karşılaştır."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Açıklığın yerini ve içinden ne geçtiğini yazar.",
+        "Yakından ve uzaktan fotoğraf çeker.",
+        "Bakamadığı yerleri ayrıca belirtir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tavanı kırmaz, malzemeyi sökmez.",
+        "Görmediği yer için “uygun” yazmaz.",
+        "Açıklığın sorumlusunu belirlemez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Mastiğin faturası, mastiğin satın alındığını gösterir. Hangi boşluğa, nasıl uygulandığını göstermez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge veya yöntem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı proje",
+          "Yangın duvarlarının yerini ve dayanma süresini",
+          "Geçişlerin gerçekten kapatıldığını"
+        ],
+        [
+          "Fatura",
+          "Malzemenin satın alındığını",
+          "Malzemenin nerede kullanıldığını"
+        ],
+        [
+          "Deney veya sınıflandırma belgesi",
+          "Sistemin hangi koşullarda kaç dakika dayandığını",
+          "Sahadaki uygulamanın bu koşullara uyduğunu"
+        ],
+        [
+          "Yapım fotoğrafı",
+          "O gün görünen uygulamayı",
+          "Sonradan yeni bir delik açılıp açılmadığını"
+        ],
+        [
+          "Kontrol kapağından bakış",
+          "Kapağın çevresindeki geçişlerin bugünkü durumunu",
+          "Tavanın kapalı kalan bölümlerini"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Deney belgesinde hangi bilgiler aranır?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Aranacak soru"
+      ],
+      "satirlar": [
+        [
+          "Duvar veya döşeme",
+          "Belgedeki duvarın türü ve kalınlığı, sahadakiyle aynı mı?"
+        ],
+        [
+          "Geçen tesisat",
+          "Belge kablo için mi, metal boru için mi, plastik boru için mi düzenlenmiş?"
+        ],
+        [
+          "Boşluğun ölçüsü",
+          "Sahadaki boşluk, belgede izin verilen en büyük ölçüyü aşıyor mu?"
+        ],
+        [
+          "Dayanma süresi",
+          "Belgede yazan süre, duvarın dayanması gereken süreden kısa mı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgedeki “EI 120” ne demek?",
+      "metin": "Avrupa’da tesisat geçişleri EN 1366-3 standardına göre denenir. Sonuç “EI 60” veya “EI 120” gibi yazılır. E alev geçişini, I ısı geçişini, sayı ise dakikayı anlatır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeler birlikte okunur",
+      "metin": "Tek bir belge bütün soruları cevaplamaz. Proje, malzeme belgesi, fotoğraf ve sahadaki gözlem birbirini tamamlamalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Yangın durdurucular kontrol edildi” cümlesi yeterli değildir. Hangi duvara nereden bakıldığı ve ne görüldüğü yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Açık kalan kablo geçişi (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "2. katta, arşiv ile koridor arasındaki yangın duvarında, asma tavanın üstünden geçen kablo tavasının çevresi açık.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Arşivde çıkacak bir yangının dumanı bu boşluktan koridora geçebilir. Koridor, kattaki sekiz odanın kaçış yoludur.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tesisatın çevresi boşluk kalmayacak biçimde yalıtılmalıdır (EK-6, Yangın Kompartımanı – Yangın Duvarı, 4. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Açıklığın iki yönden fotoğrafı, açılan tavan karosunun yeri, işaretlenmiş kat planı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Açılamayan tavan (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "3. kattaki yangın duvarının üst bölümü alçı levha tavanla kapatılmış. Kontrol kapağı yok. Yapım fotoğrafı ve malzeme belgesi sunulamadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Duvarın üst döşemeye ulaşıp ulaşmadığı ve geçişlerin kapatılıp kapatılmadığı görülemedi. Yönetimden kontrol kapağı açtırması istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın bölmesinde yangına dayanıksız açıklık bulunmamalıdır (EK-6, aynı bölüm, 1. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavanın fotoğrafı, belgelerin istendiği tarih, yönetimin yazılı cevabı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte “uygun” yazılmaz. Bir açıklığın görülmemesi, açıklık olmadığını göstermez."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Edinburgh okulları ve Swiss Village ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "onarim-da-gosterilmeli",
+      "metin": "Sonraki süreç: onarım da gösterilmeli"
+    },
+    {
+      "tip": "p",
+      "metin": "Açıklığı kapatmak yetmez. Onarım, tavan yeniden kapanmadan önce kontrol edilmeli ve belgelenmelidir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "İşaretle",
+          "metin": "Açıklık numaralanır ve kat planında gösterilir."
+        },
+        {
+          "baslik": "Seç",
+          "metin": "Duvara ve tesisata uygun, denenmiş sistem seçilir."
+        },
+        {
+          "baslik": "Kapat",
+          "metin": "İşi bilen bir ekip, üreticinin talimatına göre uygular."
+        },
+        {
+          "baslik": "Kontrol et",
+          "metin": "İşi yapmayan bir uzman, tavan açıkken inceler."
+        },
+        {
+          "baslik": "Kaydet",
+          "metin": "Etiket takılır, fotoğraf ve belge dosyaya konur."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yönetimden gelen cevap",
+        "Yönetime sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Hepsi kapatıldı, tavanı da kapattık.”",
+          "Tavan kapanmadan önce çekilen fotoğrafları görebilir miyiz?"
+        ],
+        [
+          "“Köpük sıktık, hava geçmiyor.”",
+          "Köpüğün bu duvar için yangın deney belgesi var mı?"
+        ],
+        [
+          "“Müteahhit bu işi bitirmişti.”",
+          "Sonradan kamera, internet veya klima hattı çekildi mi?"
+        ],
+        [
+          "“Tavanı açarsak bozulur.”",
+          "Uygun bir yere kontrol kapağı ne zaman yaptırabilirsiniz?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Onarımdan önceki durum da kaydedilmeli",
+      "metin": "Edinburgh’da onarımların büyük bölümü, belediye açıklıkları görmeden yapılmıştı. Araştırma kurulu, onarımların bağımsız bir uzman tarafından incelenmesini istedi. Onarımdan önce ve sonra çekilen fotoğraflar bu incelemeyi kolaylaştırır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-gecis",
+      "metin": "Sen YGU olsaydın? Dört geçiş"
+    },
+    {
+      "tip": "p",
+      "metin": "Yönetim, bir yangın duvarının önündeki tavan karolarını açtı. Karşında dört tesisat geçişi var. Raporunda hangi geçişler için eksiklik yazarsın?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/014-6.webp",
+      "aciklama": "Numaralı dört geçiş: 1 çevresi açık kablo tavası, 2 mastikle kapatılmış ve etiketli boru, 3 beyaz dolgulu kablo geçişi, 4 montaj köpüklü boru. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 310
+    },
+    {
+      "tip": "p",
+      "metin": "1 numaralı geçişte kablo tavasının çevresi açık. 2 numaralı geçiş yangın mastiğiyle kapatılmış; etiketi var ve belgesi bu duvara uyuyor. 3 numaralı geçiş beyaz bir dolguyla kapatılmış, ama ne olduğunu gösteren bir belge yok. 4 numaralı geçişte sıradan montaj köpüğü kullanılmış."
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 1. Çünkü açık kalan tek geçiş odur.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "1 ve 4. Çünkü biri açık, diğeri yanlış malzemeyle kapatılmış.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "1, 3 ve 4. Çünkü üçünün de yangına dayanacağı gösterilemiyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü tavan kapanınca geçişler görünmeyecek.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Bir boşluğun dolu olması, yangına dayanacağını göstermez."
+        ],
+        [
+          "B neden eksik?",
+          "3 numaralı geçişin belgesi yok. Swiss Village denetçisi de belgesi bulunmayan mastiği eksiklik olarak yazmıştı."
+        ],
+        [
+          "D neden yanlış?",
+          "Duman, tavanın üstündeki boşluktan da geçer. Açıklığın görünmemesi tehlikeyi azaltmaz."
+        ],
+        [
+          "C neden doğru?",
+          "Açık boşluğu, yanlış malzemeyi ve belgesi olmayan malzemeyi ayrı ayrı yazar."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Her geçişte iki soru sor: Kapalı mı? Belgesi var mı? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-acilamayan-tavan",
+      "metin": "Sen YGU olsaydın? Açılamayan tavan"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın duvarının üst bölümü alçı levha tavanla kapatılmış. Kontrol kapağı yok. Yönetim, bütün geçişlerin kapatıldığını söylüyor ve iki kayıt gösteriyor. Ne yazarsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Ne zamana ait, ne eksik?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Fatura: “40 adet yangın mastiği.”",
+          "Üç yıl önce düzenlenmiş."
+        ],
+        [
+          "2",
+          "Fotoğraf: Kapatılmış bir kablo geçişi görünüyor.",
+          "Hangi kat ve hangi duvar olduğu yazmıyor."
+        ],
+        [
+          "3",
+          "Koridora geçen yıl yeni kamera hattı çekilmiş.",
+          "Teknik sorumlu söyledi."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun. Fatura ve fotoğraf, geçişlerin kapatıldığını gösteriyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil. Göremediğim her geçişi açık kabul ederim.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi. Göremediğim yeri yazar, kontrol kapağı ve belge isterim.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavandan küçük bir parça keser, arkasına kendim bakarım.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Fatura malzemenin yerini, fotoğraf da duvarın hangisi olduğunu göstermiyor. Kamera hattı ise sonradan çekilmiş."
+        ],
+        [
+          "B neden yanlış?",
+          "Bir eksiklik yazmak için onu görmek veya belgelemek gerekir. Göremediğin yer için kesin sonuç yazılmaz."
+        ],
+        [
+          "D neden yanlış?",
+          "YGU binaya zarar vermez. Kapağı yönetim, bu işi bilen birine açtırır."
+        ],
+        [
+          "C neden doğru?",
+          "Neyin bilinmediğini açıkça yazar ve eksik bilginin nasıl tamamlanacağını gösterir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir fotoğraf gösterildiğinde şu soruyu sor: “Bu fotoğraf hangi duvara ait, ne zaman çekildi?”"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Kanıt, tavan kapanmadan önce toplanır.",
+      "vurgu": "Tavan kapanınca açıklık görünmez olur, ama ortadan kalkmaz."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Önce projeden yangın duvarlarını öğren.",
+        "Asma tavanın üstüne de bak.",
+        "Boşluğun kapalı olması yetmez, malzemenin belgesini iste.",
+        "Fotoğrafın hangi geçişe ait olduğunu sor.",
+        "Göremediğin yer için “uygun” yazma."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Edinburgh Okullarının Yapımına İlişkin Bağımsız Araştırma Raporu, Şubat 2017: 3.4.26–29, 5.1, 6.2.1–6.2.32, 10.10.12–17 ve 11.1.3–6. paragraflar; 5.6 ve 5.8 numaralı öneriler (thefis.org)."
+    },
+    {
+      "metin": "Indiana Sağlık Bakanlığı, Swiss Village denetim raporu, 07.01.2025, IZJE21, K0131 ve K0372 numaralı bulgular (in.gov)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 24, 25, 26, 69, 87."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 24, 25, 26, 70, 88. Yürürlük tarihi: 01.01.2028."
+    }
+  ],
+  "not": "Bu vaka, yayımlanmış inceleme ve denetim raporlarına dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 26.12.2026."
+}

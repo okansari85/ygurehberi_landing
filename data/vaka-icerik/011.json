@@ -1,0 +1,1077 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Kapı yerindeydi, ama yangın tam çıkış yolunun üzerindeydi."
+    },
+    {
+      "tip": "p",
+      "metin": "2026 yılının Ekim ayında, iki gün içinde iki ayrı şehirde birbirine benzeyen iki yangın çıktı. New York’ta elektrikli bir bisiklet, Honolulu’da ise bir moped (motorlu bisiklet) daire kapısının hemen yanında yandı. İçeridekiler kapıdan çıkamadı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/011-1.webp",
+      "aciklama": "Kapının hemen içinde yanan elektrikli bisiklet, odalardan gelen kaçış yolunu kapatıyor. Temsilî teknik çizimdir; dairelerin gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 710
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Bronx, New York",
+          "metin": "28 Ekim 2026’da 13 katlı bir binanın 11. katındaki daire yandı. Elektrikli bisiklet, kapının hemen içindeki mutfakta duruyordu."
+        },
+        {
+          "baslik": "Punchbowl, Honolulu",
+          "metin": "29 Ekim 2026’da 3 katlı bir binanın giriş katındaki daire yandı. Moped ve yanındaki eşyalar ön kapının yanındaydı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Bir kapının yeri ve genişliği projeye uygun, kilidi de açık olsun. Önünde bir araç duruyorsa bu kapı yine de çıkış sayılır mı?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu iki yangının birbiriyle ilgisi yoktur. Ortak noktaları, yanan aracın çıkış kapısının yanında bulunmasıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "28 Ekim 2026, Bronx (Patterson Houses, 320 Morris Avenue)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "00.50 dolayı – İtfaiyeye ihbar geldi",
+          "metin": "İlk ekip olay yerine 3 dakika 38 saniyede ulaştı."
+        },
+        {
+          "baslik": "Varış – Ekipler kapıyı zorlayarak açtı",
+          "metin": "Kapı açılınca şiddetli bir yangınla karşılaştılar. Kapının hemen arkasında bir kişi vardı."
+        },
+        {
+          "baslik": "Arama – Ekipler yangının yanından sürünerek geçti",
+          "metin": "Dairedeki diğer kişileri, yangına su sıkmadan önce dışarı çıkardılar."
+        },
+        {
+          "baslik": "02.00’ye kadar – Yangın kontrol altına alındı",
+          "metin": "11 yaşında bir çocuk hayatını kaybetti, dört kişi ağır yaralandı."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "29 Ekim 2026, Honolulu (275 Auwaiolimu Street)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "22.09 – İtfaiyeye ihbar geldi",
+          "metin": "İlk ekip olay yerine 22.15’te ulaştı. Arka odada üç kişinin mahsur kaldığı bildirildi."
+        },
+        {
+          "baslik": "Müdahale – Ön kapının yanında moped ve eşyalar yanıyordu",
+          "metin": "Yangın dairenin içine yayılmıştı. Ekipler yangını bastırdı ve üç kişiyi kurtardı."
+        },
+        {
+          "baslik": "22.27 – Yangın kontrol altına alındı",
+          "metin": "Yangın 22.36’da tamamen söndürüldü. Bitişik daire dumandan ve sudan zarar gördü."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangınların nedeni hakkında ne biliniyor?",
+      "metin": "New York İtfaiyesi (FDNY), Bronx’taki yangını elektrikli bisikletin lityum iyon bataryasının başlattığını açıkladı. Honolulu İtfaiyesi ise duyurusunu yayımladığında yangının çıkış yerini ve nedenini hâlâ araştırıyordu."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: kapı var, yol kapalı"
+    },
+    {
+      "tip": "p",
+      "metin": "Kayıtlarda iki binanın onaylı projesi bulunmuyor. Bu yüzden “projeye aykırıydı” diyemeyiz. Buradaki fark, kapının projede bulunması ile yangın anında kullanılabilmesi arasındadır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Örnek",
+        "Nerede anlaşılır?"
+      ],
+      "satirlar": [
+        [
+          "Projede görünenler",
+          "Kapı, koridor ve merdiven",
+          "Onaylı projede"
+        ],
+        [
+          "Projede görünmeyenler",
+          "Kapının yanına konan araç, dolap veya koli",
+          "Yalnız sahada"
+        ],
+        [
+          "Yangında belirleyici olan",
+          "Kapıya giden yolun açık olması",
+          "Proje ile sahanın karşılaştırmasında"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "İki yangının karşılaştırması"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bronx",
+        "Honolulu"
+      ],
+      "satirlar": [
+        [
+          "Yanan araç",
+          "Elektrikli bisiklet",
+          "Moped ve yanındaki eşyalar"
+        ],
+        [
+          "Aracın yeri",
+          "Daire kapısının hemen içindeki mutfak",
+          "Ön kapının yanı"
+        ],
+        [
+          "Dairenin katı",
+          "13 katlı binanın 11. katı",
+          "3 katlı binanın giriş katı"
+        ],
+        [
+          "İçeride kalanlar",
+          "Bir kişi kapının arkasında, diğerleri dairenin içindeydi",
+          "Üç kişi arka odadaydı"
+        ],
+        [
+          "Yangının nedeni",
+          "Lityum iyon batarya",
+          "Duyuru tarihinde araştırılıyordu"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Giriş katında oturmak da yeterli olmadı",
+      "metin": "Dairelerden biri on birinci katta, diğeri giriş katındaydı. Giriş katında bulunmak da dışarı çıkmaya yetmedi. Çünkü her iki dairede de yangın çıkış kapısının yanındaydı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaçış yolu nerede başlar?",
+      "metin": "Kaçış yolu merdivende değil, kişinin bulunduğu yerde başlar. Daire kapısı da bu yolun bir parçasıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "İki kayıt da yangınlardan hemen sonra yayımlandı. O gün bazı soruların cevabı henüz bilinmiyordu."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Araçlar kapının yanındaydı.",
+        "Bronx’taki yangını batarya başlattı.",
+        "Yetkililere göre Bronx’taki araç, güvenli çıkışı olanaksız hâle getirdi."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangın, çıkışla aynı noktadaydı.",
+        "Batarya yangınları hızlı büyür.",
+        "Kaçmak için kalan süre kısalır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapının önü de kontrol edilir.",
+        "Araçlar için park yeri gösterilir.",
+        "Kaçış yolu her gün boş tutulur."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda bulunmayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bronx’taki elektrikli bisiklet yangın sırasında şarjda mıydı? Bataryasının güvenlik belgesi var mıydı?",
+        "Honolulu’daki moped benzinli miydi, elektrikli miydi?",
+        "Dairelerde duman dedektörü var mıydı? Varsa uyarı verdi mi?",
+        "Kapıların ve koridorların onaylı projedeki ölçüleri neydi?"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaynaklar arasındaki fark",
+      "metin": "New York Belediyesinin yayımladığı basın toplantısı metnine göre çocuk 11 yaşındaydı. Aynı toplantıda bir konuşmacı çocuktan “ergen” diye söz etti; bir haber kuruluşu ise yaşını 10 olarak yazdı. Bu çalışmada resmî açıklamadaki 11 yaş bilgisi kullanıldı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kayıtlardan çıkarılamayacak sonuçlar",
+      "metin": "Kayıtlarda kapının kilitli, şarj aletinin bozuk veya bina sakinlerinin kusurlu olduğuna dair bir bilgi yoktur. Bu yüzden böyle bir sonuca varılamaz."
+    },
+    {
+      "tip": "h2",
+      "id": "yangin-kapidaysa",
+      "metin": "Yangın kapıdaysa ne olur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dairelerin çoğunda tek bir kapı vardır. Yangın başka bir odada çıkarsa içeridekiler bu kapıdan kaçabilir. Yangın kapının yanında çıkarsa kaçacak yer kalmaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/011-2.webp",
+      "aciklama": "Solda yangın arka odada ve çıkış yolu açık, sağda yangın kapının yanında ve çıkış yolu kapalı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 528
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yangın arka odadaysa",
+        "Yangın kapının yanındaysa"
+      ],
+      "satirlar": [
+        [
+          "Çıkış",
+          "Kapı kullanılabilir.",
+          "Kapıya ulaşılamaz."
+        ],
+        [
+          "Duman",
+          "Önce arka odada birikir.",
+          "Kısa sürede çıkış yolunu doldurur."
+        ],
+        [
+          "Yapılması gereken",
+          "Dışarı çık, kapıyı arkandan kapat ve 112’yi ara.",
+          "Yangından uzak bir odaya geç, odanın kapısını kapat, 112’yi ara ve yerini bildir."
+        ],
+        [
+          "İtfaiyenin girişi",
+          "Ekip kapıdan girer ve yangına ilerler.",
+          "Ekip kapıyı açar açmaz yangınla karşılaşır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Aracın yeri, markasından daha önemlidir",
+      "metin": "İki çizimde de daire ve yangın aynıdır; yalnız yangının çıktığı yer değişmiştir. Bu yüzden önce “Araç hangi marka?” diye değil, “Araç nerede duruyor?” diye sorulur."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vakayla ilgisi",
+      "metin": "Bronx’ta ekipler kapıyı açınca şiddetli bir yangınla karşılaştı ve içeridekilere yangının yanından sürünerek ulaştı. Honolulu’da ise ekipler önce kapının yanındaki yangını bastırdı, sonra arka odadaki üç kişiyi kurtardı."
+    },
+    {
+      "tip": "h2",
+      "id": "batarya-yangini",
+      "metin": "Batarya yangını neden hızlı büyür?"
+    },
+    {
+      "tip": "p",
+      "metin": "Elektrikli bisiklet bataryasında yan yana dizilmiş onlarca küçük pil hücresi vardır. Bir hücre, çevresine verebildiğinden daha fazla ısı üretirse kendi kendine ısınmayı sürdürür. Buna ısıl kaçak denir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/011-3.webp",
+      "aciklama": "Batarya yangınının üç aşaması: bir hücre aşırı ısınır, ısı komşu hücrelere geçer, bütün batarya yanar. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 458
+    },
+    {
+      "tip": "h3",
+      "metin": "Bir deneyde ölçülen süreler"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/011-4.webp",
+      "aciklama": "Duman görüldükten sonra geçen en uzun süre (saniye): alevin başlaması 10, alevlerin pencerelerden dışarı çıkması 40.",
+      "genislik": 1600,
+      "yukseklik": 238
+    },
+    {
+      "tip": "not",
+      "etiket": "Deney nasıl yapıldı?",
+      "metin": "ABD’deki Yangın Güvenliği Araştırma Enstitüsü (FSRI), oturaklı bir elektrikli skuteri tek katlı deney evinin salon girişinde yaktı. Bataryanın koruma devresi kapatıldı ve batarya bilerek aşırı şarj edildi. Ölçülen süreler normal bir şarjı değil, arızalı bir bataryadaki yangının ne kadar hızlı büyüdüğünü gösterir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Durum",
+        "Neden tehlikelidir?"
+      ],
+      "satirlar": [
+        [
+          "Batarya hasar görmüş veya ıslanmışsa",
+          "Hücrenin içinde kısa devre oluşabilir."
+        ],
+        [
+          "Uygun olmayan şarj aleti kullanılıyorsa",
+          "Batarya aşırı şarj olabilir."
+        ],
+        [
+          "Batarya sönmüş gibi görünüyorsa",
+          "İçinde enerji kalmış olabilir ve yeniden tutuşabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu yangınlar ne sıklıkta görülüyor?",
+      "metin": "New York’ta 2026’nın başından 28 Ekim’e kadar lityum iyon bataryaların yol açtığı 401 yangın kaydedildi. Bu yangınlarda 74 yaralanma ve 6 ölüm meydana geldi."
+    },
+    {
+      "tip": "h2",
+      "id": "kapinin-iki-tarafi",
+      "metin": "Kapının iki tarafına da bakılır"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapının açılıp kapandığını görmek yeterli değildir. Kapının iki tarafında ne bulunduğuna da bakmak gerekir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/011-5.webp",
+      "aciklama": "Bakılacak üç bölüm: 1 kapının iç tarafı, 2 kapının dış tarafı, 3 ortak kaçış yolu. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 520
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bölüm",
+        "Neler bulunabilir?",
+        "Hangi soru sorulur?"
+      ],
+      "satirlar": [
+        [
+          "1 İç taraf",
+          "Ayakkabılık, bisiklet, koli, şarj kablosu",
+          "Kapı tam açılıyor mu? Yanında yanabilecek bir eşya var mı?"
+        ],
+        [
+          "2 Dış taraf",
+          "Koridora bırakılan araç, çocuk arabası, saksı",
+          "Kapıdan çıkan kişi koridora rahatça geçebiliyor mu?"
+        ],
+        [
+          "3 Ortak yol",
+          "Sahanlıktaki moped, merdiven altındaki eşya",
+          "Bir dairenin eşyası, kattaki herkesin yolunu kapatıyor mu?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "150 cm genişliğindeki koridora 65 cm yer kaplayan bir bisiklet bırakılırsa:",
+      "metin": "150 − 65 = 85 cm geçiş kalır"
+    },
+    {
+      "tip": "not",
+      "etiket": "Aracın yanından geçilebilmesi yeterli değildir",
+      "metin": "Ortak koridorların genişliği bugün en az 110 cm, yeni yönetmeliğe göre en az 120 cm olmalıdır. Kalan 85 cm ikisinin de altındadır. Koridor 200 cm olsaydı bile tehlike sürerdi; çünkü araç yandığında koridordan geçilemez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Koridordan görünmeyen tehlike",
+      "metin": "Bronx’ta araç dairenin içindeydi; koridordan bakan biri onu göremezdi. Yalnız ortak alanları kontrol etmek bu tehlikeyi ortaya çıkarmaz. Bu yüzden bina sakinlerinin de bilgilendirilmesi gerekir."
+    },
+    {
+      "tip": "h2",
+      "id": "arac-nereye-konulmali",
+      "metin": "Araç nereye konulmalı?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Aracı buraya koymayın” demek yeterli değildir. Başka bir yer gösterilmezse araç ertesi gün yine aynı yere bırakılır. New York’ta konut yöneticileri için hazırlanan rehber, uygun yerleri öncelik sırasına göre veriyor."
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "1. Bina dışı",
+          "metin": "Yağmurdan ve güneşten korunan, güvenli bir alan"
+        },
+        {
+          "baslik": "2. Ayrı bir oda",
+          "metin": "Yalnız bu iş için kullanılan, çıkışlardan uzak bir oda"
+        },
+        {
+          "baslik": "3. Daire içi",
+          "metin": "Başka yer yoksa, kapıdan uzakta ve gözetim altında"
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yer veya durum",
+        "Uygun mu?",
+        "Neden?"
+      ],
+      "satirlar": [
+        [
+          "Daire kapısının yanı",
+          "Hayır",
+          "Araç yanarsa tek çıkış kapanır."
+        ],
+        [
+          "Kat koridoru ve sahanlık",
+          "Hayır",
+          "Araç yanarsa kattaki herkesin yolu kapanır."
+        ],
+        [
+          "Merdiven altı ve merdiven evi",
+          "Hayır",
+          "Duman üst katlara yayılır."
+        ],
+        [
+          "Yatak odası",
+          "Hayır",
+          "Uyuyan kişi yangını geç fark eder."
+        ],
+        [
+          "Gece veya evde kimse yokken şarj",
+          "Hayır",
+          "Yangının başladığını gören olmaz."
+        ],
+        [
+          "Bina dışındaki korunaklı alan",
+          "Evet",
+          "Yangın, binanın kaçış yolunu kapatmaz."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Ayrı oda nasıl olmalı?",
+      "metin": "New York’taki kurala göre aynı yerde altı veya daha fazla araç şarj ediliyorsa o oda başka bir amaçla kullanılamaz. Odada yağmurlama (sprinkler) sistemi ve duman dedektörü bulunmalı, odaya yetkisiz kişiler girememeli, oda yangına bir saat dayanıklı bölmeyle ayrılmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu ölçütler Türkiye için bağlayıcı değildir",
+      "metin": "Bu kurallar New York’ta geçerlidir. Türkiye’deki bina yönetimleri, araçlar için yer seçerken bunlardan iyi uygulama örneği olarak yararlanabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Mopedler için ayrı bir kural var",
+      "metin": "Aynı rehbere göre New York’ta benzinli ve elektrikli mopedlerin daire içinde bulundurulması yasaktır."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelikte de “bisiklet” veya “moped” sözcüğü geçmiyor. Bu bir eksiklik değildir; çünkü kural, eşyanın türüyle değil kaçış yolunun boş tutulmasıyla ilgilidir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Kaçış yolu nerede başlar?",
+          "Binanın herhangi bir noktasından başlar. Odadan ve daireden çıkış da bu yolun parçasıdır.",
+          "Tanım değişmedi."
+        ],
+        [
+          "Kapının önü",
+          "Kapılar açılabilir durumda olmalı, önlerinde engel bulunmamalıdır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Yol üzerindeki eşya",
+          "Kaçış yolu serbest ve engelsiz tutulmalıdır.",
+          "Kaçış yolunu engelleyen veya daraltan ürün, cihaz ve ekipman bulundurulamaz, kullanılamaz, depolanamaz."
+        ],
+        [
+          "Kaçış merdiveni",
+          "Boş tutulmasından bina sahibi ve yöneticisi sorumludur.",
+          "Boş tutulmasından yapı sahibi, yöneticisi veya işletmecisi sorumludur."
+        ],
+        [
+          "Koridor genişliği",
+          "Ortak koridor olarak da kullanılan kaçış yolu en az 110 cm olmalıdır.",
+          "Genel olarak en az 120 cm olmalıdır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yeni yönetmelik üç davranışı açıkça yasaklıyor",
+      "metin": "Kaçış yolunu engelleyen veya daraltan eşya bu yolda bulundurulamaz, kullanılamaz ve depolanamaz. Koridorda şarj edilen veya geceleri koridora bırakılan araçlar da yolu daraltıyorsa bu yasağın kapsamına girer."
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Kaçış yolu kapılarının iki tarafında da eşya, ekipman veya benzeri bir engel bulunmamalıdır. Bütün kaçış yolları her an kullanılabilir durumda olmalıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Yeni yönetmelik, elektrikli araçların şarjını otoparklar için düzenliyor; elektrikli bisikletlerden ayrıca söz etmiyor. Formun hazırlık metninde daire içi için ayrı bir satır da yok. Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU bataryayı test etmez, aracı da yerinden kaldırmaz. Kaçış yolunu baştan sona yürür, gördüğü engelin yerini ve etkisini rapora yazar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Kaçış yolunu belirle",
+          "metin": "Onaylı projede hangi koridor, hol ve merdiven kaçış yolu olarak gösterilmiş? Kapılar nerede? Yolu kat planının üzerinde işaretle."
+        },
+        {
+          "baslik": "Yolu yürü",
+          "metin": "En üst kattan bina dışına kadar yürü. Her kapının iki tarafına da bak. Merdiven altına ve sahanlıklara bakmayı unutma."
+        },
+        {
+          "baslik": "İzlere bak",
+          "metin": "Koridorda priz, uzatma kablosu veya şarj aleti var mı? Araç o anda orada olmasa bile priz ve kablo fikir verir."
+        },
+        {
+          "baslik": "Yönetime sor",
+          "metin": "Yönetim araçlar için yer ayırmış mı? Bu yeri bina sakinlerine duyurmuş mu? Cevabı kimin verdiğini de not et."
+        },
+        {
+          "baslik": "Rapora yaz",
+          "metin": "Engelin hangi katta ve hangi kapının yanında olduğunu, yolu nasıl etkilediğini yaz. Araç sahibinin adını yazma."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapının iki tarafını da kontrol eder.",
+        "Engelin yerini yazar ve fotoğrafını çeker.",
+        "Tehlikeyi yönetime aynı gün bildirir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bataryanın sağlam olup olmadığına karar vermez.",
+        "Eşyayı kendisi taşımaz.",
+        "Aracın kime ait olduğunu araştırmaz."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene raporu, kaçış yolunun boş olduğunu kanıtlamaz. Yolun boş olduğu kontrol sırasında gözle görülür; boş kalması ise yönetimin düzenli takibine bağlıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Yangın kapısı muayene raporu",
+          "Kapının ve donanımının durumunu",
+          "Kapının önüne sonradan araç konulmadığını"
+        ],
+        [
+          "Duman dedektörü test kaydı",
+          "Dedektörün uyarı verdiğini",
+          "Uyarıyı duyan kişinin dışarı çıkabildiğini"
+        ],
+        [
+          "Tatbikat tutanağı",
+          "Yolun o gün kullanılabildiğini",
+          "Yolun ertesi gün de boş kaldığını"
+        ],
+        [
+          "Yönetim duyurusu",
+          "Kuralın bildirildiğini",
+          "Kurala uyulduğunu"
+        ],
+        [
+          "Tarihli fotoğraf",
+          "Çekildiği andaki durumu",
+          "Başka bir gündeki durumu"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Raporu olumlu olan kapının yolu kapalı olabilir",
+      "metin": "Bir kapının muayene raporu kusursuz olabilir; aynı kapının önünde bir moped de durabilir. Bu iki bilgi birbiriyle çelişmez. Çünkü rapor kapının, gözlem ise yolun durumunu gösterir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Hangi fotoğraflar çekilmeli?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Fotoğraf",
+        "Ne işe yarar?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Koridorun tamamını gösteren uzak çekim",
+          "Aracın kaçış yolunun neresinde durduğunu gösterir."
+        ],
+        [
+          "2",
+          "Kapıyı ve aracı birlikte gösteren yakın çekim",
+          "Hangi kapının etkilendiğini gösterir."
+        ],
+        [
+          "3",
+          "Priz, kablo veya şarj aletinin yakın çekimi",
+          "Aracın orada şarj edildiğini düşündüren izleri gösterir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kişisel bilgiler görünmemeli",
+      "metin": "Fotoğrafta kişilerin yüzü, kapıdaki isimler ve dairelerin içi görünmemelidir. Raporun konusu kişiler değil, kaçış yolunun durumudur."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Koridorda eşya var” cümlesi, okuyana engelin yerini anlatmaz. Engelin ne olduğu, nerede durduğu ve hangi yolu etkilediği birlikte yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Koridorda şarj edilen araç (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "4. kat koridorunda, 12 numaralı dairenin kapısının yanında prize bağlı bir elektrikli bisiklet görüldü. Araç, projede 150 cm gösterilen koridor genişliğinin yarıya yakınını kaplıyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu koridor iki dairenin ortak kaçış yoludur. Araç yolu daraltıyor; yanarsa yolu tamamen kapatabilir.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçış yolları her an engelsiz olmalı, kaçış yolu kapılarının iki tarafında da engel bulunmamalıdır.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tarihli üç fotoğraf, kat ve kapı numarası, onaylı kat planı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Kilitli bisiklet odası (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Zemin katta, merdiven holüne açılan bisiklet odası kilitliydi. Yönetici kontrol günü odanın anahtarını bulamadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Odada kaç araç bulunduğu ve şarj yapılıp yapılmadığı görülemedi. Merdiven holünde engel yoktu.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı kat planına göre oda, kaçış yolu üzerindeki hole açılıyor. Bu nedenle odanın da görülmesi gerekir.",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapının fotoğrafı, anahtarın istendiği saat, yöneticinin yazılı açıklaması",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte “uygun” da “uygun değil” de yazılmaz. Odanın içi görülemediği için raporda bu durum açıkça belirtilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Bronx ve Honolulu’daki binalarla ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "arac-geri-gelmemeli",
+      "metin": "Sonraki süreç: araç geri gelmemeli"
+    },
+    {
+      "tip": "p",
+      "metin": "Aracı kaldırmak birkaç dakika sürer. Asıl önemli olan, aracın ertesi gün yine aynı yere bırakılmamasıdır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yolu boşalt",
+          "metin": "Araç aynı gün kaldırılır."
+        },
+        {
+          "baslik": "Yer göster",
+          "metin": "Bina dışında veya ayrı bir odada park yeri belirlenir."
+        },
+        {
+          "baslik": "Şarjı önle",
+          "metin": "Koridordaki prizler araç şarjı için kullanılmaz."
+        },
+        {
+          "baslik": "Duyur",
+          "metin": "Kural ve yeni park yeri yazılı olarak bildirilir."
+        },
+        {
+          "baslik": "Takip et",
+          "metin": "Yönetim yolu düzenli kontrol eder ve kaydeder."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yönetimden gelen cevap",
+        "Yönetime sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Aracı kaldırdık.”",
+          "Nereye kaldırdınız? Başka bir katın koridoruna mı?"
+        ],
+        [
+          "“Duyuru astık.”",
+          "Araçlar için başka bir yer de gösterdiniz mi?"
+        ],
+        [
+          "“Herkes yasak olduğunu biliyor.”",
+          "Yazılı bir kural var mı? Koridorları en son ne zaman kontrol ettiniz?"
+        ],
+        [
+          "“Dışarı koyarsak çalınır.”",
+          "Bu kaygınız yerinde. Dışarıda kilitli ve korunaklı bir yer ayırabilir misiniz?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yasaklamak neden tek başına yetmez?",
+      "metin": "Başka bir yer gösterilmezse araç koridordan dairenin içine, belki de kapının hemen yanına taşınır. Bronx’taki araç da dairenin içindeydi. Böyle bir yasak tehlikeyi ortadan kaldırmaz, yalnız yerini değiştirir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-arac",
+      "metin": "Sen YGU olsaydın? Dört araç"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir apartmanın zemin katında dört araç gördün. Hangileri için “uygun değil” yazarsın?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/011-6.webp",
+      "aciklama": "Zemin kat planında numaralı dört araç: 1 koridorda, 2 merdivenin önünde, 3 bisiklet odasında, 4 son çıkışın yanında. Temsilî teknik çizim. Yeşil çizgi kaçış yolunu gösterir.",
+      "genislik": 1600,
+      "yukseklik": 645
+    },
+    {
+      "tip": "p",
+      "metin": "1 numaralı araç koridorda duruyor, yanından geçilebiliyor. 2 numaralı araç merdivenin ilk basamaklarının önünde. 3 numaralı araç, projede de gösterilen ayrı bir odada; odanın kapısı kapalı. 4 numaralı araç son çıkışın yanında, şarj edilmiyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 2. Çünkü merdiveni kapatan tek araç odur.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 4. Çünkü biri merdivenin önünde, diğeri son çıkışın yanındadır.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Dördü de. Çünkü bina içinde araç bulundurulamaz.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "1, 2 ve 4. Çünkü üçü de kaçış yolunun üzerindedir.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "D"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A ve B neden eksik?",
+          "1 numaralı aracı, yanından geçilebildiği için hesaba katmaz. Oysa kural, yolun geçilebilir olmasını değil boş olmasını ister."
+        ],
+        [
+          "C neden yanlış?",
+          "3 numaralı araç kaçış yolunun üzerinde değil, kendisine ayrılmış odadadır. Yanlış bir bulgu, rapordaki doğru bulgulara duyulan güveni de azaltır."
+        ],
+        [
+          "D neden doğru?",
+          "Aracın türüne değil durduğu yere bakar. 4 numaralı aracın şarj edilmemesi onu uygun hâle getirmez."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Önce planda kaçış yolunu çiz, sonra eşyaların yerini işaretle. Kaçış yolunun üzerinde kalan her eşya bir bulgudur. (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-bos-koridor",
+      "metin": "Sen YGU olsaydın? Boş koridor"
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolde 5. kat koridorunun tamamen boş olduğunu gördün. Ancak bu koridorla ilgili üç bilgi daha edindin:"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Ne zamana ait, nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kapıların yanında üç priz, zeminde lastik izleri var.",
+          "Bugün kendin gördün."
+        ],
+        [
+          "2",
+          "Yönetici, aynı koridorda üç elektrikli bisikletin şarj edildiğini gösteren bir fotoğraf verdi.",
+          "Fotoğraf bir ay önce çekilmiş."
+        ],
+        [
+          "3",
+          "Yönetici “Hepsini kaldırdık, artık getirmiyorlar.” dedi.",
+          "Bugün yöneticiden duydun. Yazılı kural ve ayrılmış park yeri yok."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kaçış yolu bugün uygun. Prizleri ve araçlar için yer ayrılmadığını açıklamaya yazarım.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil. Bir ay önce çekilen fotoğraf bunun için yeterli kanıttır.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun. Koridor boş olduğu için başka bir şey yazmam gerekmez.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Sonuç yazmam. Araçların yeniden getirildiği bir gün tekrar gelirim.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "A"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "B neden yanlış?",
+          "Geçmişteki durumu bugünkü bulgu gibi yazar. Oysa rapor, kontrol günündeki durumu anlatmalıdır."
+        ],
+        [
+          "C neden eksik?",
+          "Gördüğü izleri rapora yazmaz. Yönetim de sorunun yeniden ortaya çıkabileceğini öğrenemez."
+        ],
+        [
+          "D neden yanlış?",
+          "Kontrol günü gördüğü durumu rapora geçirmez. YGU’nun görevi bina sakinlerini suçüstü yakalamak değildir."
+        ],
+        [
+          "A neden doğru?",
+          "Kendi gözlemini, eski fotoğrafı ve yöneticinin sözünü birbirinden ayırır. Bugünkü durumu doğru yazar, ileride çıkabilecek sorun için de yönetimi uyarır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir bilgiyi rapora yazmadan önce kendine iki soru sor: Bu bilgi ne zamana ait? Kendim mi gördüm, başkasından mı duydum?"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapıya giden yol her zaman açık olmalıdır. Kapının iki tarafı da boş tutulmalıdır.",
+      "vurgu": "Kapının yerinde olması yeterli değildir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kaçış yolu kişinin bulunduğu yerde başlar.",
+        "Kapının iki tarafını da kontrol et.",
+        "Batarya yangını saniyeler içinde büyüyebilir.",
+        "Yalnız yasak koyma, araçlar için yer de göster.",
+        "Raporda bugün gördüğünü yaz, tehlikeye işaret eden izleri de belirt."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "New York Belediyesi, Patterson Houses yangınına ilişkin basın toplantısı metni, 28.10.2026 (nyc.gov)."
+    },
+    {
+      "metin": "Honolulu İtfaiyesi, Punchbowl’daki yangına ilişkin duyuru, 30.10.2026 (fire.honolulu.gov). Vaka arşivi, 213 ve 214 numaralı kayıtlar."
+    },
+    {
+      "metin": "NBC New York, 28.10.2026 tarihli haber (yalnız yaş farkı için). New York Belediyesi, elektrikli bisikletlerin güvenli şarjı ve saklanması rehberi, 18.07.2024 (fdnysmart.org)."
+    },
+    {
+      "metin": "FSRI, elektrikli skuter batarya deneyi (C. Weinschenk’in yazısı, firehouse.com). UL Solutions, ısıl kaçak yazısı, 14.10.2026 (ul.com)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 4, 30, 31, 33, 35, 38. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 30, 31, 33, 35, 38. Yürürlük tarihi: 01.01.2028."
+    }
+  ],
+  "not": "Bu vaka, resmî kayıtlara dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 25.12.2026."
+}
