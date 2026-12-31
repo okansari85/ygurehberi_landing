@@ -4,6 +4,109 @@
 import type { YguMakale } from '../yguBilgi'
 
 export const MEVZUAT_MAKALELERI: YguMakale[] = [
+  // 31 Aralık 2026 (Oğuz, #ygu-rehberi): metin onaylı, birebir. Ana sayfadaki duyuru popup'ı buraya bağlanır.
+  {
+    kategori: "mevzuat",
+    yol: "isyerlerinde-acil-durumlar-yonetmeligi-degisikligi",
+    baslik: "İşyerlerinde Acil Durumlar Yönetmeliği Değişti: OED, Tatbikat ve Acil Durum Planı",
+    ozet: "31 Aralık 2026'da yayımlanan değişiklikle gelen otomatik şok cihazı (OED) zorunluluğu, yeni tatbikat süreleri, acil durum planı ve EK-1 formundaki yenilikler ile geçiş takvimi.",
+    ozetle: "İşyerlerinde Acil Durumlar Hakkında Yönetmelik'te yapılan değişiklik, 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'de yayımlanmış ve aynı gün yürürlüğe girmiştir. 100 ve üzeri çalışanı bulunan işyerlerinde taşınabilir otomatik şok cihazı (OED) bulundurulması zorunlu hâle gelir; zorunluluk 500 ve üzeri çalışanı olan işyerlerinde 1 Ocak 2027'de başlar. Yangın tatbikatı her yıl yapılır; planda belirlenen diğer her acil durum için tehlike sınıfına göre en geç 2, 4 veya 6 yıl içinde en az bir tatbikat gerekir. Değişiklikten önce hazırlanmış acil durum planları bir yıl içinde gözden geçirilip revize edilir.",
+    yayin: "2026-12-31",
+    bloklar: [
+      { tip: "giris", metin: "İşyerlerindeki acil durum planlarını, tatbikatları ve acil durum ekipmanlarını düzenleyen yönetmelik değişmiştir. Bazı yükümlülükler hemen başlar, bazıları için çalışan sayısına göre 1 Ocak 2029'a kadar uzanan bir takvim verilir." },
+      { tip: "p", metin: "Aşağıda işvereni ilgilendiren yeni hükümler, önceki metinle karşılaştırılarak açıklanır. Başka bir düzenleme belirtilmedikçe madde numaraları, İşyerlerinde Acil Durumlar Hakkında Yönetmeliğin güncel metnine aittir." },
+
+      { tip: "h2", id: "takvim", metin: "Hangi yükümlülük ne zaman başlar?" },
+      { tip: "tablo", basliklar: ["Yükümlülük", "Tarih", "Dayanak"], satirlar: [
+        ["OED: 500 ve üzeri çalışan", "1 Ocak 2027", "Geçici Madde 4/1-a"],
+        ["OED: 200–499 çalışan", "1 Ocak 2028", "Geçici Madde 4/1-b"],
+        ["OED: 100–199 çalışan", "1 Ocak 2029", "Geçici Madde 4/1-c"],
+        ["Mevcut acil durum planlarının revizyonu", "Yayımdan itibaren bir yıl içinde (31 Aralık 2027'ye kadar)", "Geçici Madde 5/1"],
+        ["Yeni tatbikat süreleri", "31 Aralık 2026; daha önce yapılmış tatbikatlar mevcut periyotları tamamlanana kadar geçerlidir", "Madde 13/3, Geçici Madde 5/2"],
+      ] },
+      { tip: "p", metin: "Acil durum planının tehlike sınıfına göre yenilenme süresi ayrıca işlemeye devam eder. Bu süre bir yıllık revizyon süresinden önce doluyorsa plan, kendi süresi dolduğunda yenilenir (Madde 14/2)." },
+
+      { tip: "h2", id: "oed", metin: "OED hangi işyerlerinde bulundurulur?" },
+      { tip: "p", metin: "Taşınabilir otomatik şok cihazı (OED), kalp ritmini analiz eden ve gerektiğinde kalbe otomatik olarak elektrik akımı verilmesini sağlayan taşınabilir cihazdır (Madde 4/1-d). 100 ve üzeri çalışanı bulunan işyerlerinde işveren, ani kalp durmasına sağlık görevlileri ulaşana kadar olay yerinde müdahale edilebilmesi için OED bulundurur ve cihazı acil durum planına ekler (Madde 5/1-ı)." },
+      { tip: "liste", numarali: false, maddeler: [
+        "Patlayıcı ortam oluşabilecek yerlerde ve yer altı maden işyerlerinin yer altı çalışma alanlarında OED bulundurulmaz ve kullanılmaz. Bu işyerlerinde cihaz, patlayıcı ortam oluşma ihtimali bulunmayan güvenli alanlarda bulundurulur (Madde 5/1-ı).",
+        "İşveren, OED için Sağlık Bakanlığının Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik hükümlerini de uygular (Madde 5/1-i).",
+        "Bu yönetmeliğe göre OED tam otomatik bir cihazdır ve Ürün Takip Sistemine tıbbi cihaz olarak kayıtlı olması zorunludur (OED Yönetmeliği Madde 5).",
+        "Satın alınan cihaz 30 gün içinde OED-Net'e kaydedilir. Kayıt, cihazı satın alan kişi veya kurumun sorumluluğundadır (OED Yönetmeliği Madde 8/2).",
+        "Cihaz herkesin görebileceği ve ulaşabileceği yükseklikte, kilitli olmayan bir yerde ve koruyucu dolap içinde bulundurulur; konumu uyarıcı işaretlerle gösterilir (OED Yönetmeliği Madde 6/2).",
+        "OED'yi sağlık meslek mensupları, ilk yardımcılar ve halktan kurtarıcılar kullanabilir (OED Yönetmeliği Madde 7/1).",
+      ] },
+      { tip: "not", etiket: "Önemli", metin: "Değişiklik, bir işyerinde kaç OED bulundurulacağını ve alt işveren çalışanlarının 100 kişilik sınıra nasıl katılacağını açıkça belirtmez. Bu konularda Bakanlık açıklamaları takip edilmelidir." },
+
+      { tip: "h2", id: "tatbikat", metin: "Tatbikat süreleri nasıl değişti?" },
+      { tip: "p", metin: "Önceki metinde maden işyerleri dışındaki işyerlerinde en geç yılda bir tatbikat yapılması isteniyor, tatbikatın hangi acil duruma ait olacağı belirtilmiyordu. Yeni metin yangın tatbikatını her yıl zorunlu tutar ve planda belirlenen diğer her acil durum için ayrı bir süre getirir (Madde 13/3)." },
+      { tip: "tablo", basliklar: ["Tehlike sınıfı", "Yangın tatbikatı", "Diğer her acil durum için"], satirlar: [
+        ["Çok tehlikeli", "Her yıl", "En geç 2 yıl içinde en az 1 kez"],
+        ["Tehlikeli", "Her yıl", "En geç 4 yıl içinde en az 1 kez"],
+        ["Az tehlikeli", "Her yıl", "En geç 6 yıl içinde en az 1 kez"],
+      ] },
+      { tip: "p", metin: "Örneğin az tehlikeli sınıftaki bir işyerinin planında yangın, deprem ve sel belirlenmişse yangın tatbikatı her yıl yapılır; deprem ve sel için de altı yıl içinde en az birer tatbikat gerçekleştirilir." },
+      { tip: "liste", numarali: false, maddeler: [
+        "Tatbikatlar farklı zamanlarda ayrı ayrı yapılabilir veya birden fazla acil durum tek bir bütünleşik tatbikatta ele alınabilir (Madde 13/3-c).",
+        "Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği kapsamındaki işyerlerinde tatbikat, o yönetmeliğin hükümlerine göre yapılır (Madde 13/2).",
+        "Tatbikat formu hazırlama ve aksayan yönlere göre acil durum planını düzeltme yükümlülüğü devam eder (Madde 13/1 ve 13/4).",
+      ] },
+
+      { tip: "h2", id: "bina-yangin-yonetmeligi", metin: "Bina Yangın Yönetmeliği'ndeki tatbikattan farkı nedir?" },
+      { tip: "p", metin: "Bina Yangın Yönetmeliği de yılda en az bir kez yangın tahliye ve söndürme tatbikatı yapılmasını ister. İki düzenlemenin sorumlusu, kapsamı ve yürürlük tarihi farklıdır." },
+      { tip: "tablo", basliklar: ["Konu", "İşyerlerinde Acil Durumlar Hakkında Yönetmelik", "Bina Yangın Yönetmeliği"], satirlar: [
+        ["Sorumlu", "İşveren (Madde 5/1-ç)", "Yapı sahibi, yöneticisi veya en üst yöneticinin görevlendireceği birim amiri (Madde 134/1)"],
+        ["Tatbikatın konusu", "Yangın ve planda belirlenen diğer acil durumlar", "Yangın tahliye ve söndürme"],
+        ["Süre", "Yangın her yıl; diğer her acil durum 2, 4 veya 6 yıl içinde", "Yılda en az 1 kez"],
+        ["Gözetim", "İtfaiye veya YGU gözetimi öngörülmez", "Madde 134/2'de sayılan yapılarda itfaiye veya itfaiyenin gerekli gördüğü durumda YGU"],
+        ["Aksaklık hâlinde", "Acil durum planı gözden geçirilir ve düzeltilir; tekrar için süre verilmez", "Uygun gerçekleşmeyen tatbikat 3 ay içinde tekrarlanır (Madde 134/3)"],
+        ["Yürürlük", "31 Aralık 2026", "1 Ocak 2028"],
+      ] },
+      { tip: "p", metin: "1 Ocak 2028'e kadar binalardaki yıllık söndürme ve tahliye tatbikatı için Binaların Yangından Korunması Hakkında Yönetmeliğin 129. maddesi uygulanmaya devam eder." },
+
+      { tip: "h2", id: "acil-durum-plani", metin: "Acil durum planında neler değişir?" },
+      { tip: "altlar", numarali: true, liste: [
+        { baslik: "Acil durumlar önceliklendirilir (Madde 8/2)", metin: "İşveren, belirlediği muhtemel acil durumları öncelik sırasına koyar ve bu acil durumlara yönelik çalışmaları yapar." },
+        { baslik: "Her acil durum için ayrı tedbir belirlenir (Madde 9/1)", metin: "İşveren, önleyici ve sınırlandırıcı tedbirleri her bir acil durum için belirler ve uygular. Önceki metin, acil durum bazında ayrım yapmadan gerekli tedbirlerin alınmasını istiyordu." },
+        { baslik: "Toplanma yerinin tanımı değişir (Madde 4/1-c)", metin: "Toplanma yeri, çalışanların etkilenmeyeceği mesafede, çalışan kapasitesine uygun ve görünür şekilde işaretlenmiş güvenli yerdir. Önceki tanımdaki “veya korunakta” ifadesi metinden çıkarılmıştır." },
+        { baslik: "Ekipman her zaman kullanıma hazır tutulur (Madde 5/1-h)", metin: "Acil durum ekipmanlarının bakım ve kontrolü mevzuatın öngördüğü aralıklarla yapılır. Ekipmanlar görünür ve kolay erişilir yerlere konulur, önlerinde engel bulundurulmaz." },
+        { baslik: "İşaretler yönetmeliğe uygun yerleştirilir (Madde 10/3)", metin: "Müdahale ve tahliyeye ilişkin uyarı ve yönlendirmeler, Sağlık ve Güvenlik İşaretleri Yönetmeliği hükümlerine göre yerleştirilir." },
+        { baslik: "OED'nin yeri tahliye planında gösterilir (Madde 12/1-f)", metin: "Tahliye planında ilk yardım malzemelerinin bulunduğu yerlerin yanında, bulunması hâlinde OED'nin yeri de gösterilir." },
+        { baslik: "Yönetim, komşu işyerlerini de dikkate alır (Madde 17/2)", metin: "Birden fazla işyerinin bulunduğu iş merkezi, iş hanı, sanayi bölgesi ve sitelerde yönetim, bir işyerindeki acil durumun yakındaki işyerlerini etkileme ihtimalini dikkate alarak koordinasyonu yürütür." },
+      ] },
+
+      { tip: "h2", id: "ek-1", metin: "Yeni EK-1 acil durum planı formunda ne var?" },
+      { tip: "p", metin: "EK-1, acil durum planı hazırlanırken kullanılabilecek örnek formdur (Madde 12/4). Formun ilk sekiz bölümü ve işveren onayı 2021 tarihli formla aynıdır; değişiklikle iki yeni bölüm eklenmiştir." },
+      { tip: "tablo", basliklar: ["Yeni bölüm", "İçeriği"], satirlar: [
+        ["9. Acil durum ekipmanları listesi", "İşverenin, belirlediği acil durumlara ve işyerinin özelliğine göre oluşturduğu ekipman listesi"],
+        ["10. Acil durum tatbikat planı", "Acil durum türü, planlanan tatbikat yılı ve tehlike sınıfına göre acil durum planı yenileme periyodu"],
+      ] },
+      { tip: "not", etiket: "Dikkat", metin: "Formun tahliye planları bölümünde OED ayrıca sayılmaz. OED bulunan işyerlerinde cihazın yeri, Madde 12/1-f uyarınca tahliye planına eklenmelidir. Formun 10. bölümünde yazan 6, 4 ve 2 yıllık periyotlar da acil durum planının yenilenmesine aittir; yangın tatbikatı her yıl yapılır." },
+      { tip: "p", metin: "Tatbikat formu (EK-2) ve ekiplerin görevlendirilmesine ilişkin örnek tablo (EK-3) bu değişiklikten etkilenmemiştir." },
+
+      { tip: "h2", id: "yapilacaklar", metin: "Mevcut planı olan işyerleri ne yapmalı?" },
+      { tip: "adimlar", liste: [
+        { baslik: "Çalışan sayısı ve OED tarihi belirlenir.", metin: "Zorunluluk başlamadan önce cihazın temini, yerleşimi ve OED-Net kaydı planlanır." },
+        { baslik: "Acil durumlar önceliklendirilir.", metin: "EK-1'de bunun için ayrı bir alan yoktur; öncelik sırası plana ayrıca yazılır." },
+        { baslik: "Tedbirler acil durum bazında kontrol edilir.", metin: "Planda belirlenen her acil durumun karşısında kendi önleyici ve sınırlandırıcı tedbirleri bulunur." },
+        { baslik: "Ekipman listesi hazırlanır.", metin: "Ekipmanların bakım ve kontrol durumu gözden geçirilir, önlerindeki engeller kaldırılır." },
+        { baslik: "Çok yıllı tatbikat planı yapılır.", metin: "Yangın her yıla, diğer acil durumlar tehlike sınıfının süresi içine yerleştirilir." },
+        { baslik: "Toplanma yeri ve tahliye planı güncellenir.", metin: "Toplanma yerinin kapasitesi ve işaretlemesi kontrol edilir; varsa OED'nin yeri tahliye planına işlenir." },
+      ] },
+
+      { tip: "h2", id: "ygu", metin: "Değişiklik yangın güvenlik uzmanını nasıl ilgilendirir?" },
+      { tip: "p", metin: "Değişiklik, yangın güvenlik uzmanına (YGU) yeni bir görev vermez. Getirilen yükümlülükler işverene, birden fazla işyerinin bulunduğu yerlerde ise yönetime yöneliktir." },
+      { tip: "p", metin: "İki alan, ekipler ve tatbikatlar üzerinden kesişir. Bina Yangın Yönetmeliği'ne göre bir kurumda İşyerlerinde Acil Durumlar Hakkında Yönetmelik kapsamında ekipler kurulmuşsa yangın ekiplerinin görevlerini de bu ekipler yürütür (Madde 128/3). Aynı yönetmeliğin 134. maddesinin ikinci fıkrasında sayılan yapılarda yangın tatbikatı, itfaiye veya itfaiyenin gerekli gördüğü durumda YGU gözetiminde yapılır. Bu hükümler 1 Ocak 2028'de yürürlüğe girecektir." },
+    ],
+    dayanak: [
+      "İşyerlerinde Acil Durumlar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik (RG 31.12.2026, Sayı 33477)",
+      "İşyerlerinde Acil Durumlar Hakkında Yönetmelik (RG 18.06.2013, Sayı 28681) Madde 4, 5, 8, 9, 10, 12, 13, 14 ve 17; Geçici Madde 4 ve 5; EK-1",
+      "Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik (RG 09.12.2025, Sayı 33102) Madde 5, 6, 7 ve 8",
+      "Bina Yangın Yönetmeliği (RG 27.11.2026, Sayı 33443) Madde 128, 134 ve 147",
+      "Binaların Yangından Korunması Hakkında Yönetmelik Madde 129",
+    ],
+    mevzuatNotu: "Bu yazı, 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'de yayımlanan değişikliğe ve İşyerlerinde Acil Durumlar Hakkında Yönetmeliğin güncel metnine dayanmaktadır. Bilgilendirme amacı taşır, resmî metnin yerine geçmez. Güncel durum resmî mevzuat üzerinden doğrulanmalıdır.",
+  },
   // 27 Kasım 2026 (kullanıcı): Resmî Gazete metni hiç değiştirilmeden. Taranmış sayfalardan yazıya geçirildi + ikinci okumayla doğrulandı;
   // gövde data/tam-metin/bina-yangin-yonetmeligi.json (scripts/tam-metin-aktar.py), yalnız bu sayfada yüklenir. Metne dokunulmaz.
   {

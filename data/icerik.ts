@@ -24,6 +24,15 @@ export const CEREZ = {
 // kendiliğinden açılır; yeni duyuru eklenince (kodlar değişince) yeniden açılır. Megafonla her zaman açılabilir.
 export const DUYURULAR = [
   {
+    kod: '2026-12-31-isyeri-acil-durum',
+    tarih: '31 Aralık 2026',
+    baslik: 'İşyerlerinde Acil Durumlar Hakkında Yönetmelik Değişikliği',
+    kunye: 'Resmî Gazete Sayı 33477 · Yürürlük: 31 Aralık 2026',
+    metin: '100 ve üzeri çalışanı olan işyerlerine kademeli olarak otomatik şok cihazı (OED) zorunluluğu getirildi. Yangın tatbikatı her yıl, diğer acil durumların tatbikatı 2, 4 veya 6 yıl içinde yapılacak. Takvimi ve acil durum planlarında yapılacakları makalemizde açıkladık.',
+    dugme: 'Değişiklikleri İnceleyin',
+    to: '/ygu-hakkinda/mevzuat/isyerlerinde-acil-durumlar-yonetmeligi-degisikligi'
+  },
+  {
     kod: '2026-11-27-byy-tam-metin',
     tarih: '27 Kasım 2026',
     baslik: 'Bina Yangın Yönetmeliği Yayımlandı',
