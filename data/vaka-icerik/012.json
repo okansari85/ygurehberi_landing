@@ -379,7 +379,7 @@
     {
       "tip": "not",
       "etiket": "Yakıt neden jeneratöre ulaşmadı?",
-      "metin": "Mühendislik raporuna göre yakıt sistemindeki bir anahtar büyük olasılıkla kapalı kalmıştı. Yakıtın azaldığını görevlilere bildirecek alarm düzeni de yetersizdi. Eyalet Sağlık Bakanı, bakım firmasının bu anahtarı kapalı bırakmadığını söylediğini aktardı."
+      "metin": "Mühendislik raporuna göre yakıt sistemindeki bir anahtar büyük olasılıkla devre dışı kalmıştı. Yakıtın azaldığını görevlilere bildirecek alarm düzeni de yetersizdi. Eyalet Sağlık Bakanı, bakım firmasının bu anahtarı devre dışı bırakmadığını söylediğini aktardı."
     },
     {
       "tip": "not",

@@ -25485,14 +25485,14 @@ Kapı yerindeydi, ama yangın tam çıkış yolunun üzerindeydi.
 
 Bu iki yangının birbiriyle ilgisi yoktur. Ortak noktaları, yanan aracın çıkış kapısının yanında bulunmasıdır.
 
-#### 28 Ekim 2026, Bronx (Patterson Houses, 320 Morris Avenue)
+#### 28 Ekim 2026, New York (Bronx)
 
 1. 00.50 dolayı – İtfaiyeye ihbar geldi İlk ekip olay yerine 3 dakika 38 saniyede ulaştı.
 2. Varış – Ekipler kapıyı zorlayarak açtı Kapı açılınca şiddetli bir yangınla karşılaştılar. Kapının hemen arkasında bir kişi vardı.
 3. Arama – Ekipler yangının yanından sürünerek geçti Dairedeki diğer kişileri, yangına su sıkmadan önce dışarı çıkardılar.
 4. 02.00’ye kadar – Yangın kontrol altına alındı 11 yaşında bir çocuk hayatını kaybetti, dört kişi ağır yaralandı.
 
-#### 29 Ekim 2026, Honolulu (275 Auwaiolimu Street)
+#### 29 Ekim 2026, Honolulu (Punchbowl)
 
 1. 22.09 – İtfaiyeye ihbar geldi İlk ekip olay yerine 22.15’te ulaştı. Arka odada üç kişinin mahsur kaldığı bildirildi.
 2. Müdahale – Ön kapının yanında moped ve eşyalar yanıyordu Yangın dairenin içine yayılmıştı. Ekipler yangını bastırdı ve üç kişiyi kurtardı.
@@ -25962,7 +25962,7 @@ Eyalet genelindeki kesinti saat 15.48’de başladı. Flinders Tıp Merkezinin j
 | Kesintiden önce ne zaman bakılmıştı? | 20 Eylül’de dört saat denenmişti. | 26 Eylül’de, fırtına öncesinde kontrol edilmişti. |
 | Hastane ne kadar elektriksiz kaldı? | Yaklaşık 5,5 saat | Yaklaşık 3,5 saat |
 
-> Yakıt neden jeneratöre ulaşmadı?: Mühendislik raporuna göre yakıt sistemindeki bir anahtar büyük olasılıkla kapalı kalmıştı. Yakıtın azaldığını görevlilere bildirecek alarm düzeni de yetersizdi. Eyalet Sağlık Bakanı, bakım firmasının bu anahtarı kapalı bırakmadığını söylediğini aktardı.
+> Yakıt neden jeneratöre ulaşmadı?: Mühendislik raporuna göre yakıt sistemindeki bir anahtar büyük olasılıkla devre dışı kalmıştı. Yakıtın azaldığını görevlilere bildirecek alarm düzeni de yetersizdi. Eyalet Sağlık Bakanı, bakım firmasının bu anahtarı devre dışı bırakmadığını söylediğini aktardı.
 
 > Kesintinin hastanedeki sonuçları: On yedi hasta yandaki özel hastaneye taşındı. Yerleşkedeki üreme sağlığı merkezinde embriyolar kaybedildi. Resmî inceleme bu kaybı 17 embriyo olarak bildiriyor; bir haber kuruluşu ise 50 sayısını yazdı.
 
@@ -26643,7 +26643,7 @@ Rapora göre yangın durdurucuların birçoğu, çatı arası ve tesisat şaftı
 
 |  | Yer | Sık görülen sorun | Hangi soru sorulur? |
 | --- | --- | --- | --- |
-| 1 | Duvarın üst kenarı | Duvar asma tavanda biter, üst döşemeye ulaşmaz. | Duvar üst döşemeye kadar çıkıyor mu? |
+| 1 | Duvarın üst kenarı | Duvarın üstü ile üst döşeme arasında boşluk kalır. | Duvar üst döşemeye kadar çıkıyor mu? |
 | 2 | Kablo geçişi | Kablo tavasının çevresi açık kalır. | Yeni kablo çekildikten sonra boşluk kapatılmış mı? |
 | 3 | Boru geçişi | Borunun çevresinde halka biçiminde boşluk kalır. | Boru plastikse uygun kelepçe takılmış mı? |
 | 4 | Hava kanalı | Kanal, dumanı duvarın öbür tarafına taşır. | Duvar hizasında yangın damperi var mı? |
@@ -26908,7 +26908,7 @@ Bilgiler Anadolu Ajansının ve İhlas Haber Ajansının haberlerine dayanıyor.
 
 #### 29 Ekim 2026, Mut (Mersin)
 
-1. Başlangıç – Mağazanın deposunda yangın çıktı Bina, Güllük Mahallesi’ndeki Atatürk Bulvarı üzerinde ve dört katlı.
+1. Başlangıç – Mağazanın deposunda yangın çıktı Bina dört katlı; altında halı ve mobilya mağazası var.
 2. Duman – Merdiven boşluğu dumanla doldu Üst katlarda oturanlar binadan çıkamadı.
 3. Bekleme – Bina sakinleri balkonlara çıktı İtfaiye, dumandan korunmaları için balkonda kalmalarını istedi.
 4. Kurtarma – 80 kişi balkonlardan indirildi Ekipler, itfaiye merdiveniyle 20 daireye ulaştı.
