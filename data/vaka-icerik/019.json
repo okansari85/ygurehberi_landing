@@ -1,0 +1,1019 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Havalimanına binlerce yağmurlama başlığı eklendi. Su hesabı ise sahaya uymadı."
+    },
+    {
+      "tip": "p",
+      "metin": "Berlin Brandenburg Havalimanı 2012’de açılacaktı, sekiz yıldan uzun bir gecikmeyle 2020’de açıldı. Bu sürede yağmurlama başlıklarının sayısı yüzde 81 arttı ve 75.000’e ulaştı. Ancak suyun yeterli olacağını gösteren hesaplar, sahada yapılan sisteme uymuyordu."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/019-1.webp",
+      "aciklama": "Solda 4 başlıklı çizim ve bu çizime göre yapılmış su hesabı, sağda 8 başlığın bulunduğu saha. Temsilî teknik çizimdir; havalimanının gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 627
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Tavana bakan kişi",
+          "metin": "Çok sayıda başlık görür, korumanın arttığını düşünür."
+        },
+        {
+          "baslik": "Hesabı okuyan uzman",
+          "metin": "Borunun bu kadar başlığa yetecek suyu taşıyıp taşımadığını sorar."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Sahaya yeni yağmurlama başlıkları eklendiğinde çizim ve hesap da yenilenmeli mi?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vaka bir yangın değildir. Bilgiler, Berlin Eyalet Parlamentosunun 2021’de yayımladığı araştırma komisyonu raporundan alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "2012–2020, Berlin ve Brandenburg (Almanya)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "2012 – Haziran için planlanan açılış iptal edildi",
+          "metin": "Yangın güvenliği sistemlerindeki eksiklikler, iptalin başlıca nedenlerinden biriydi."
+        },
+        {
+          "baslik": "2015–2016 – Yağmurlama sistemi elden geçirildi",
+          "metin": "Uzmanlar, bazı alanların iyi korunmadığını belirterek ek başlık istedi."
+        },
+        {
+          "baslik": "2017 başı – Hesaplar incelendi",
+          "metin": "Hesaplarla sahadaki sistemin birbirine uymadığı görüldü."
+        },
+        {
+          "baslik": "Mayıs 2017 – İç denetim bir eksikliği yazdı",
+          "metin": "Ana su borusunun hesabı, tekrar tekrar istenmesine rağmen yenilenmemişti."
+        },
+        {
+          "baslik": "Sonrası – 132 koruma alanı yeniden hesaplandı",
+          "metin": "Yaklaşık 1.000 metre boru değiştirildi."
+        },
+        {
+          "baslik": "2020 – Terminal kullanıma, sonra uçuşlara açıldı",
+          "metin": "Kullanım izni 28 Nisan’da verildi. Havalimanı 31 Ekim’de açıldı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu bilgiler nasıl okunmalı?",
+      "metin": "Raporda bazı bilgiler komisyonun tespiti, bazıları ise tanıkların anlatımıdır. Başlık eklenmesinin nedenleri, hesapların durumu ve boru uzunluğu tanık anlatımlarına dayanıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: fazladan başlık"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavana bir başlık eklemek birkaç saat sürer. Bu başlığın çizime ve hesaba işlenmesi ise kolayca unutulabilir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sorulması gereken",
+        "Cevap nerede bulunur?"
+      ],
+      "satirlar": [
+        [
+          "Kaç başlık var, nerede?",
+          "Sahada ve güncel çizimde"
+        ],
+        [
+          "Borular hangi çapta?",
+          "Sahada ve güncel çizimde"
+        ],
+        [
+          "Başlıklara yeterli su ulaşıyor mu?",
+          "Yalnız su hesabında"
+        ],
+        [
+          "Hesap bu çizime göre mi yapılmış?",
+          "Hesabın üzerindeki çizim numarasında"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Üç belge aynı günü göstermelidir"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Görevi"
+      ],
+      "satirlar": [
+        [
+          "Onaylı proje",
+          "Yapılması istenen sistemi gösterir."
+        ],
+        [
+          "Güncel çizim",
+          "Bugün tavanda gerçekten bulunan sistemi gösterir."
+        ],
+        [
+          "Su hesabı",
+          "Bu sistemin yeterli basınç ve su verip vermeyeceğini gösterir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Havalimanında ne oldu?",
+      "metin": "Berlin’de bir tanık, planlama ile yapılan işin artık birbirini tutmadığını anlattı. Bu durumda eski çizime bakarak sistem hakkında karar verilemez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kolay bir kontrol",
+      "metin": "Çizimin ve hesabın üzerindeki değişiklik numarasına bak. Çizim 7 numaralı, hesap 4 numaralı değişikliği gösteriyorsa aradaki üç değişiklik hesaba girmemiş olabilir."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Hesapların sahaya uymadığı anlatılıyor. Ama rapor, sistemin bir yangında kesinlikle çalışmayacağını söylemiyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporda yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Başlık sayısı yüzde 81 arttı.",
+        "Toplam 75.000 başlık var.",
+        "Ana borunun hesabı yenilenmedi."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yeni başlık, su ihtiyacını değiştirebilir.",
+        "Eski hesap yeni sistemi kanıtlamaz."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Başlık sayısı tek başına yetmez.",
+        "Çizim ve hesap birlikte istenir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Taradığımız bölümlerde bulamadığımız bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Hangi alanlarda suyun yetersiz kaldığı",
+        "Eski ve yeni hesaplardaki basınç değerleri",
+        "Değiştirilen boruların çapları",
+        "Yağmurlama sisteminin tamamının bittiği kesin tarih"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Tanıklar aynı şeyi mi söylüyor?",
+      "metin": "Hesapları hazırlayan taraftan bir tanık, hesapların var olduğunu ama hatalar içerdiğini söyledi. İşveren tarafından bir tanık ise hesapların yapılan sisteme uymadığını anlattı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden tek bir konuya bakıyoruz?",
+      "metin": "Havalimanındaki gecikmenin pek çok nedeni var. Bu çalışma yalnız çizim ve hesap konusunu ele alır; hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "neden-yeni-baslik",
+      "metin": "Neden yeni başlık gerekti?"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavandaki başlıklar doğru yerleştirilmiş olabilir. Ama araya sonradan giren bir engel, suyun yere ulaşmasını önleyebilir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/019-2.webp",
+      "aciklama": "İki durum: 1 kablo tavası suyu kesiyor, yangın altındaki kuru bölgede; 2 kablo tavasının altına ikinci bir başlık konmuş. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 511
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Durum",
+        "Ne olur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Engel altında yangın",
+          "Kablo tavası suyu keser. Yangın, tam altındaki kuru bölgede büyüyebilir."
+        ],
+        [
+          "2",
+          "Engelin altına başlık",
+          "Kablo tavasının altına ikinci bir başlık konur. Su, kuru kalan bölgeye de ulaşır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Berlin’de hangi engeller vardı?",
+      "metin": "Tanıklar iki neden anlattı: Sonradan eklenen kablo tavaları suyun yayılmasını engelliyordu. Tavandaki kademeler de başlıkların koruduğu alanı daraltıyordu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kablo tavasının iki etkisi",
+      "metin": "Kablo tavası yalnız suyu kesmez. İçindeki kablolar da yanabilir. Yani tava, hem engel hem de yanıcı madde olabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Her değişiklikte sorulacak soru",
+      "metin": "Tavana yeni bir kanal, tava, tabela veya raf eklendiğinde şunu sor: “Bu, hangi başlığın önünü kapatıyor?”"
+    },
+    {
+      "tip": "h2",
+      "id": "baslik-artinca-su",
+      "metin": "Başlık artınca su ne olur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı borudan beslenen daha çok başlık birlikte açılırsa her birine düşen su azalabilir. Bu yüzden hesap yenilenir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/019-3.webp",
+      "aciklama": "Aynı boru iki durumda: 1 dört başlık açık, her birine yeterli su düşüyor; 2 sekiz başlık açık, her birine düşen su azalmış. Temsilî teknik çizim; başlıkların birlikte açıldığı varsayılmıştır.",
+      "genislik": 1600,
+      "yukseklik": 474
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Durum",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Hesaba uygun durum",
+          "Boru, birlikte açılması beklenen başlıklara yeterli suyu taşır."
+        ],
+        [
+          "2",
+          "Başlık eklenmiş durum",
+          "Aynı boruya daha çok başlık bağlanmıştır. Basınç düşebilir, su yangına yetmeyebilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bütün başlıklar birlikte mi açılır?",
+      "metin": "Yangında binadaki başlıkların tamamı açılmaz; yalnız yeterince ısınan başlıklar açılır. Hesap, birlikte açılması beklenen bir alan için yapılır. Bu alana sık aralıklı yeni başlıklar eklenirse hesabın değişip değişmediğine bakılır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Boru yetersizse ne yapılır?",
+      "metin": "Boru dar kalırsa çözüm yalnız pompayı büyütmek değildir. Berlin’de yaklaşık 1.000 metre boru değiştirildi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Akılda kalması gereken",
+      "metin": "Çok başlık, her zaman çok koruma demek değildir. Başlık, boru ve su birbirine yetmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "neden-denenerek-anlasilmaz",
+      "metin": "Sistem neden denenerek anlaşılmaz?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir musluğu açıp suyun geldiğini görmek kolaydır. Bitmiş bir terminalde yüzlerce metrekareye su püskürtmek ise mümkün değildir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yöntem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Test vanasını açmak",
+          "Suyun geldiğini ve alarmın çalıştığını",
+          "Bütün başlıkların yeterli su aldığını"
+        ],
+        [
+          "Pompayı çalıştırmak",
+          "Pompanın basınç ürettiğini",
+          "Bu basıncın en uzak başlığa ulaştığını"
+        ],
+        [
+          "Başlıklara bakmak",
+          "Başlığın yerinde ve sağlam olduğunu",
+          "Borunun yeterli olduğunu"
+        ],
+        [
+          "Su hesabı",
+          "En zor noktada bile suyun yeteceğini",
+          "Sahadaki sistemin çizime uyduğunu"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Berlin’de hesap neden bu kadar önemliydi?",
+      "metin": "Bir tanık, komisyona bunu şöyle anlattı: Sistem canlı olarak denenemez, çalışacağı yalnız hesapla gösterilir. Bu yüzden hesap yanlışsa elde güvenilir bir kanıt kalmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Hesap üç şeye dayanır"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Sahadaki borular: Çap, uzunluk ve dönüş sayısı",
+        "Başlıklar: Tür, sayı ve aralarındaki uzaklık",
+        "Su kaynağı: Pompanın ve deponun verebileceği su"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Hesap ne zaman eskir?",
+      "metin": "Bu üç bilgiden biri değişirse hesap eski binayı anlatır. Sayfalarca hesap, yanlış çizime dayanıyorsa bir şey kanıtlamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Her sistemde aynı hesap mı yapılır?",
+      "metin": "Küçük sistemlerde bazı uzmanlar hazır tablolar da kullanır. Hangi yöntemin geçerli olduğu, projede belirtilen standartta yazar."
+    },
+    {
+      "tip": "h2",
+      "id": "degisiklik-cizime-nasil-islenir",
+      "metin": "Değişiklik çizime nasıl işlenir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Sahada yapılan değişiklik önce çizim üzerinde kırmızı kalemle gösterilir. Sonra çizim ve hesap birlikte yenilenir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/019-4.webp",
+      "aciklama": "Çizim üzerinde değişikliğin işaretlenmesi: mavi ilk çizim, kırmızı sonradan eklenen başlık. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Ne yapılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "İşaretle",
+          "Yeni başlık, boru ve engel o gün çizime işlenir."
+        ],
+        [
+          "2",
+          "Hesapla",
+          "Proje sorumlusu su hesabını yeni duruma göre yapar."
+        ],
+        [
+          "3",
+          "Onayla",
+          "Değişiklik, gerekiyorsa ilgili idarenin onayına sunulur."
+        ],
+        [
+          "4",
+          "Yenile",
+          "Eski çizim “geçersiz” diye işaretlenir, yeni çizim numaralanır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Berlin’de çizimler nasıl tamamlandı?",
+      "metin": "Raporda, hesapları düzeltebilmek için sonradan kırmızı kalemli çizimler hazırlandığı anlatılıyor. Bazı değişikliklerin yazılı bir planı olmadan yapıldığı da belirtiliyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonraya bırakmanın bedeli",
+      "metin": "Aylar sonra çizim yapmak için tavanı yeniden açmak, boruları tek tek ölçmek gerekebilir. Aynı gün tutulan not, bu işin en ucuz hâlidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kırmızı kalem yeterli mi?",
+      "metin": "Kırmızı kalemli kâğıt geçici bir belgedir. Güncel çizimin ve hesabın yerini tutmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de sistemin onaylı projeye ve standarda uygun yapılmasını ister. Sonradan yapılan değişiklik yeni yönetmelikte ayrıca yazılıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Tasarım",
+          "Yağmurlama sistemi TS EN 12845’e göre tasarlanmalıdır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Ayrı proje",
+          "Söndürme projesi, tesisat projesinden ayrı hazırlanır ve onaylandıktan sonra uygulanır.",
+          "Kural değişmedi; onaydan önce itfaiyenin veya gerekli görülürse YGU’nun uygunluk görüşü alınır."
+        ],
+        [
+          "Eksik proje, eksik yapım",
+          "Eksik projeden proje müellifi, eksik yapımdan müteahhit veya yapımcı firma sorumludur.",
+          "Benzer kural sürer; onaylı projeye aykırı yapım açıkça yazılmıştır."
+        ],
+        [
+          "Sonradan değişiklik",
+          "Bu maddede ayrı bir kural yazmaz.",
+          "Güvenlik tedbirlerini etkileyen izinsiz değişiklikten yapı sahibi, kullanıcı veya işletmeci sorumludur."
+        ],
+        [
+          "Kabul testi",
+          "Söndürme sistemi, standardına göre kontrol, test ve bakıma tabidir.",
+          "Kabul işlemlerinde de standarda uyulur; belgeler saklanır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Yağmurlama sistemi onaylı projeye uygun olmalıdır. Başlığın çalışmasını engelleyen bir durum bulunmamalı, kat vanaları açık olmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, su hesabının sahadaki sisteme göre yapılıp yapılmadığını ayrıca sormaz. YGU, hesabın hangi çizime ait olduğunu sorabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU su hesabını yeniden yapmaz. Çizimi tavanla karşılaştırır, hesabın aynı çizime ait olup olmadığına bakar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Çizimi aç",
+          "metin": "Çizim hangi tarihli, kaç numaralı değişiklik? Onaylı olup olmadığına bak."
+        },
+        {
+          "baslik": "Tavana bak",
+          "metin": "Çizimde olmayan başlık veya boru var mı? Her bölümde birkaç nokta seç."
+        },
+        {
+          "baslik": "Engeli ara",
+          "metin": "Kablo tavası, kanal veya raf başlığın önünü kapatıyor mu? Fotoğrafını çek."
+        },
+        {
+          "baslik": "Hesabı oku",
+          "metin": "Hesapta yazan çizim numarası, elindeki çizimle aynı mı? Farklıysa nedenini sor."
+        },
+        {
+          "baslik": "Değişikliği sor",
+          "metin": "Son yıllarda bölme, tavan veya raf değişti mi? Tarihleri not al."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Çizimle saha arasındaki farkı yazar.",
+        "Önü kapanan başlığı gösterir.",
+        "Güncel çizimi ve hesabı yazılı ister."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "“Su yeter” veya “yetmez” demez.",
+        "Yeni başlık eklenmesini tasarlamaz.",
+        "Çizimi kendisi düzeltmez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dolapta kalın bir hesap dosyası olabilir. Önemli olan, dosyanın bugünkü tavanı anlatıp anlatmadığıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı söndürme projesi",
+          "Yapılması istenen sistemi",
+          "Sahada aynısının yapıldığını"
+        ],
+        [
+          "Güncel çizim",
+          "Bugünkü başlıkları ve boruları",
+          "Suyun yeterli olduğunu"
+        ],
+        [
+          "Su hesabı",
+          "Dayandığı çizimdeki suyun yeterliliğini",
+          "Sahanın o çizime uyduğunu"
+        ],
+        [
+          "Kabul tutanağı",
+          "Teslim günündeki durumu",
+          "Sonraki değişiklikleri"
+        ],
+        [
+          "Bakım raporu",
+          "Vanaların ve başlıkların durumunu",
+          "Hesabın güncel olduğunu"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Belgeleri birbirine bağlayan üç bilgi"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Neye bakılır?"
+      ],
+      "satirlar": [
+        [
+          "Çizim numarası",
+          "Hesabın ilk sayfasında, kullanılan çizimin numarası yazmalıdır."
+        ],
+        [
+          "Değişiklik numarası",
+          "Çizim ile hesap aynı değişikliği göstermelidir."
+        ],
+        [
+          "Alan adı",
+          "“2. kat kuzey” gibi bir ad, iki belgede de aynı olmalıdır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bakım raporunun sınırı",
+      "metin": "Bakım raporunda “bütün başlıklar sağlam” yazabilir. Bu cümle, sonradan eklenen başlıkların hesaba girip girmediğini anlatmaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "İki çizim çıkarsa",
+      "metin": "Dosyada iki farklı çizim bulursan yenisini kendin seçme. Hangisinin geçerli olduğunu yönetimden yazılı olarak iste."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Çizim eski” cümlesi yeterli değildir. Hangi alanda, neyin çizimde olmadığı yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Çizimde olmayan başlıklar (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "2. kattaki arşiv odasında 12 yağmurlama başlığı var. Onaylı projede aynı odada 8 başlık görünüyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört başlık sonradan eklenmiş. Güncel çizim ve bu değişikliğe ait su hesabı sunulamadı; ikisi de yönetimden istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yağmurlama sistemi onaylı projesine uygun olarak yerinde bulunmalıdır (EK-6, Söndürme Projesi, 1-c).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede işaretli oda, dört başlığın fotoğrafı, istek yazısının tarihi",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Kablo tavasının altında kalan alan (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Teknik koridorda başlığın 20 cm altından geniş bir kablo tavası geçiyor. Tava projede yok.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tava, suyun koridorun ortasına ulaşmasını engelleyebilir. Çözümün proje sorumlusu tarafından belirlenmesi istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Başlığın çalışmasını engelleyecek bir durum bulunmamalıdır (EK-6, Yağmurlama Sistemi, 2. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tava ile başlığı birlikte gösteren fotoğraf, projede işaretli koridor",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İki örnekte de “su yetmez” denmiyor. Yazılan şey, farkın kendisi ve eksik olan kanıttır."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Berlin Brandenburg Havalimanı ile ilgisi yoktur. 20 cm değeri örnektir."
+    },
+    {
+      "tip": "h2",
+      "id": "dosyayi-kapatmak",
+      "metin": "Sonraki süreç: dosyayı kapatmak"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik başlığı takmak işin yarısıdır. Dosya, çizim ve hesap da yenilendiğinde kapanır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Farkı bul",
+          "metin": "Saha ile çizim karşılaştırılır."
+        },
+        {
+          "baslik": "İşaretle",
+          "metin": "Farklar kırmızı kalemle çizime işlenir."
+        },
+        {
+          "baslik": "Hesapla",
+          "metin": "Su hesabı yeni duruma göre yapılır."
+        },
+        {
+          "baslik": "Düzelt",
+          "metin": "Boru veya başlık gerekiyorsa değiştirilir."
+        },
+        {
+          "baslik": "Yenile",
+          "metin": "Yeni çizim ve hesap onaya sunulur."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Sadece dört başlık ekledik.”",
+          "Bu dört başlık hangi borudan besleniyor?"
+        ],
+        [
+          "“Sistemden su geliyor.”",
+          "En uzak noktada yeterli su olduğunu ne gösteriyor?"
+        ],
+        [
+          "“Hesap dosyada var.”",
+          "Dosyadaki hesap hangi çizime göre yapılmış?"
+        ],
+        [
+          "“Eksiği giderdik, kapatın.”",
+          "Çizimin yeni hâli nerede?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun baştan nasıl önlenir?",
+      "metin": "Tadilat sözleşmesine şu koşul eklenebilir: “İş, güncel çizim ve gerekiyorsa yeni hesap teslim edilmeden bitmiş sayılmaz.” Bu bir öneridir, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-alan",
+      "metin": "Sen YGU olsaydın? Dört alan"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir alışveriş merkezinde dört alanın çizimdeki ve sahadaki başlık sayısı ile su hesabı aşağıda. Hangi alanlar için güncel çizim veya hesap istersin?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/019-5.webp",
+      "aciklama": "Dört alan: 1 Mağaza, çizim 20, saha 20, hesap bu çizime göre; 2 Depo, çizim 24, saha 32, hesap bu çizime göre; 3 Arşiv, çizim 16, saha 16, hesap 12 başlıklı eski çizim; 4 Otopark, çizim 40, saha 40, hesap sunulmadı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 687
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 2. Çünkü saha ile çizim farklı.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 4. Çünkü birinde fark var, birinde hesap yok.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "2, 3 ve 4. Çünkü üçünde de belgeler sahayı kanıtlamıyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü bütün alanlarda başlık var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "4 numaralı alanda hesap hiç sunulmamış. 3 numarada ise hesap eski çizime göre yapılmış."
+        ],
+        [
+          "B neden eksik?",
+          "Arşivde çizim sahaya uyuyor, ama hesap 12 başlıklı eski çizime ait. Bugünkü 16 başlığı anlatmıyor."
+        ],
+        [
+          "D neden yanlış?",
+          "Başlığın bulunması, ona yeterli su ulaşacağını göstermez."
+        ],
+        [
+          "C neden doğru?",
+          "Saha, çizim ve hesabın üçünü birden karşılaştırır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Üç soruyu sırayla sor: Saha çizime uyuyor mu? Hesap var mı? Hesap bu çizime mi ait? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-fazladan-baslik",
+      "metin": "Sen YGU olsaydın? Fazladan başlık"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir fabrikanın deposunda periyodik kontrol yapıyorsun. Yönetici gururla anlatıyor: “Güvenlik için projeden fazla başlık taktık.” Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Onaylı projede 30 başlık var, sahada 42 başlık saydın.",
+          "Bugün kendin gördün."
+        ],
+        [
+          "2",
+          "Su hesabı 30 başlıklı projeye göre yapılmış.",
+          "Belgeden okudun."
+        ],
+        [
+          "3",
+          "Test vanası açıldı, su geldi.",
+          "Bugün kendin gördün."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazarım. Fazla başlık daha güvenlidir.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun değil” yazar, güncel çizim ve hesap isterim.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "12 başlığın sökülmesini isterim.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Test vanasından su geldiği için “uygun” yazarım.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Aynı borudan daha çok başlık beslenirse her birine düşen su azalabilir."
+        ],
+        [
+          "C neden yanlış?",
+          "Başlıkların kalıp kalmayacağına proje sorumlusu karar verir. Belki de bir engel yüzünden gerçekten gereklidirler."
+        ],
+        [
+          "D neden yanlış?",
+          "Test vanası suyun geldiğini gösterir, en uzak başlığa yettiğini göstermez."
+        ],
+        [
+          "B neden doğru?",
+          "Sistem onaylı projeden farklıdır ve yeterli olduğunu gösteren güncel bir kanıt yoktur."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "İyi niyetle yapılan bir ekleme de değişikliktir. “Bunu hangi hesaba göre ekledik?” diye sor."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Çizime ve hesaba da işlenmelidir. Yoksa sistemin yeterli olduğu gösterilemez.",
+      "vurgu": "Sahada yapılan iş yetmez."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tavandaki başlıkları onaylı çizimle karşılaştır.",
+        "Su hesabının hangi çizime ait olduğuna bak.",
+        "Kablo tavası, kanal ve rafın suyu kesip kesmediğini kontrol et.",
+        "Fazla başlığı fazla koruma sayma; suyun yettiğini gösteren hesabı iste.",
+        "Değişikliği aynı gün çizime işlet."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Berlin Eyalet Parlamentosu (Abgeordnetenhaus), 2. Araştırma Komisyonu Raporu, belge no 18/4010, 09.08.2021: s. 83–86, 112, 116, 121 ve 157–159 (parlament-berlin.de)."
+    },
+    {
+      "metin": "Brandenburg Eyalet Hükûmeti basın açıklaması, 28.04.2020; Berlin Eyaleti havalimanı sayfası (brandenburg.de, berlin.de)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 6, 91, 96 ve 100. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 5, 6, 98 ve 102. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Söndürme Projesi 1-c, Yağmurlama Sistemi 1 ve 2."
+    }
+  ],
+  "not": "Bu vaka, yayımlanmış bir parlamento raporuna dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 28.12.2026."
+}

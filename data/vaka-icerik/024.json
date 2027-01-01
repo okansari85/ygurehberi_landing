@@ -1,0 +1,1027 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Denetçiler kapıları denedi. Sekiz oda kapısı tam kapanmadı."
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’nin New Jersey eyaletindeki bir bakım evinde denetçiler koridordaki oda kapılarını denedi. Birinin kilit dili yuvasına oturmadı, birinin kenarında boşluk kaldı, birinin önünde yatak duruyordu. Sekiz kapıda dört ayrı kusur vardı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/024-1.webp",
+      "aciklama": "Koridorda dört kapı: tam kapalı, kenarı açık, yatağın tuttuğu ve kilidi oturmayan kapı; son üçünden duman geçiyor. Temsilî teknik çizimdir. Duman, yangın çıksaydı nereden geçebileceğini gösterir; kayıt bir yangınla ilgili değildir.",
+      "genislik": 1600,
+      "yukseklik": 600
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Koridordan geçen kişi",
+          "metin": "Kapının kapalı durduğunu görür, odanın korunduğunu düşünür."
+        },
+        {
+          "baslik": "Kapıyı inceleyen uzman",
+          "metin": "Kapıyı açar, bırakır ve kilit dilinin yerine oturup oturmadığına bakar."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Bir kapının kapalı görünmesi, dumanı tutacağını gösterir mi?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vakada bir yangın yok. Bilgiler, New Jersey Sağlık Bakanlığının yayımladığı denetim kaydından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "30 Ağustos 2022, Lakeland bakım evi (Haskell, New Jersey)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "11.26 – Duvardan geçen kablolar görüldü",
+          "metin": "Duman bölmesindeki kabloların çevresi kapatılmamıştı."
+        },
+        {
+          "baslik": "12.06 – Üçüncü duvar geçişi bulundu",
+          "metin": "İkinci katta bir boru, duvarı çevresi açık biçimde geçiyordu."
+        },
+        {
+          "baslik": "13.31–14.33 – Oda kapıları denendi",
+          "metin": "Sekiz kapı tam kapanmadı."
+        },
+        {
+          "baslik": "13.58 – Merdiven kapısına bakıldı",
+          "metin": "Yangın kapısının kanadında iki delik vardı."
+        },
+        {
+          "baslik": "3 Eylül – Oda kapıları için yazılan giderme tarihi",
+          "metin": "Yataklar çekildi, kilitler değiştirildi."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kimse zarar gördü mü?",
+      "metin": "Kayda göre o gün hiç kimse zarar görmedi. Denetçiler, binada yaşayan 107 kişinin bir yangında risk altında kalabileceğini yazdı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapılar burada neden önemli?",
+      "metin": "Bakım evinde yaşayanların birçoğu binadan tek başına çıkamaz. Yangında çoğu kişi bir süre odasında veya koridorun güvenli bölümünde bekler. Bu süreyi kapılar kazandırır."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: sekiz kapı"
+    },
+    {
+      "tip": "p",
+      "metin": "Her oda kapısından beklenen aynıydı: kapanmak ve kapalı kalmak. Sahada dört ayrı kusur görüldü."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Oda",
+        "Denetimde görülen",
+        "Nasıl giderildi?"
+      ],
+      "satirlar": [
+        [
+          "252, 260, 115, 108",
+          "Kapı kapatıldı, kilit dili yerine oturmadı.",
+          "Kilitler değiştirildi."
+        ],
+        [
+          "258",
+          "Kapı ile kasa arasında yaklaşık 2,5 cm boşluk kaldı.",
+          "Kasadaki kilit karşılığı yenilendi."
+        ],
+        [
+          "102, 129",
+          "Yatak kapıya engel oldu, kapı kapanmadı.",
+          "Yataklar çekildi."
+        ],
+        [
+          "139",
+          "Kapı kasaya sürttü, tam kapanmadı.",
+          "Kapının sürten yeri tıraşlandı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden daha önce fark edilmedi?",
+      "metin": "Kilit dili oturmayan bir kapı uzaktan kapalı gibi görünür. Kusur ancak kapı denenince ortaya çıkar."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bütün kusurlar aynı yolla mı çözülür?",
+      "metin": "Kilidi değiştirmek bir teknisyenin işidir. Yatağı çekmek ise her gün, her vardiyada dikkat ister. Yeri değiştirilen yatak ertesi gün yine kapının önüne gelebilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kusuru adıyla söyle",
+      "metin": "“Kapılar bozuk” demek yetmez. Hangi kapıda hangi kusurun olduğu bilinirse doğru çözüm bulunur."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Hangi kapıda ne görüldüğü açıkça yazılı. Ama kusurların ne zamandan beri sürdüğü yazmıyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Sekiz oda kapısı tam kapanmadı.",
+        "Üç yerde duvar geçişi açıktı.",
+        "Merdiven kapısında iki delik vardı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Duman küçük boşluktan da geçer.",
+        "Kilitlenmeyen kapı itilince açılabilir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapı bakılarak değil, denenerek kontrol edilir.",
+        "Her kusurun çözümü ayrıdır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta bulamadığımız bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kusurların ne zaman oluştuğu",
+        "Binadaki bütün oda kapılarının sayısı",
+        "Oda kapılarının yangına dayanım süresi",
+        "Merdiven kapısındaki deliklerin neden açıldığı"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sayıyı dikkatli kullan",
+      "metin": "Kayıt “sekiz kapı” diyor. Binada kaç kapı olduğunu yazmadığı için “kapıların yarısı bozuktu” gibi bir cümle kuramayız."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bina hakkında ne biliyoruz?",
+      "metin": "Binanın ek bölümü üç katlıdır ve bir bodrumu vardır. Denetçiler, bu bölümün yanıcı malzemeyle yapıldığını da ayrıca yazdı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Çalışmanın sınırı",
+      "metin": "Bu çalışma denetim kaydındaki bilgileri eğitim amacıyla aktarır; hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "kapi-neden-kapanmaz",
+      "metin": "Bir kapı kaç farklı biçimde kapanmaz?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapının kanadı, kasası, kilidi ve önündeki alan birlikte çalışır. Biri aksarsa kapı görevini yapamaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/024-2.webp",
+      "aciklama": "Dört kusur: 1 kilit dili yuvasının hizasında değil, 2 kenarda duman geçen boşluk, 3 kanadı tutan yatak, 4 kasaya sürten kanat. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 479
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Kusur",
+        "Neden olur?",
+        "Nasıl fark edilir?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kilit oturmuyor",
+          "Kilit dili ile yuvası karşı karşıya gelmiyor.",
+          "Kapıyı hafifçe it: açılıyor mu?"
+        ],
+        [
+          "2",
+          "Kenarda boşluk",
+          "Kanat kasaya tam yaslanmıyor.",
+          "Kenar boyunca ışık görünüyor mu?"
+        ],
+        [
+          "3",
+          "Önünde eşya",
+          "Yatak veya araba kanadı tutuyor.",
+          "Kapı bırakılınca sonuna kadar gidiyor mu?"
+        ],
+        [
+          "4",
+          "Sürtünme",
+          "Kanat kasaya değip duruyor.",
+          "Son birkaç santimde takılıyor mu?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kilit neden bu kadar önemli?",
+      "metin": "Yangında odanın içindeki basınç artar ve kapıyı zorlar. Kilit dili yerine oturmamışsa kapı aralanabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bir kusur ötekini doğurur mu?",
+      "metin": "Menteşeler zamanla gevşer, kanat sarkar. Sarkan kanat altta sürter, üstte boşluk bırakır. Kilit dili de yuvasının altında kalır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Denemenin püf noktası",
+      "metin": "Kapıyı elinle çekip kapatma. Bırak ve bekle: kendi kendine kapanması gereken bir kapı, yardım almadan kapanmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "bosluk-ne-kadar-buyuk",
+      "metin": "2,5 cm boşluk ne kadar büyük?"
+    },
+    {
+      "tip": "p",
+      "metin": "258 numaralı odada kapı ile kasa arasında yaklaşık 2,5 cm boşluk vardı. Küçük görünür, ama kapı boyunca uzarsa büyür."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/024-3.webp",
+      "aciklama": "Solda 210 cm yüksekliğindeki kapının kenarında 2,5 cm boşluk, sağda 525 cm² alanın A4 kâğıdının yaklaşık %84’ünü kapladığını gösteren çizim. Temsilî teknik çizim. 210 cm’lik kapı yüksekliği bizim varsayımımızdır, kayıtta yazmaz.",
+      "genislik": 1600,
+      "yukseklik": 573
+    },
+    {
+      "tip": "h3",
+      "metin": "Birlikte hesaplayalım"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Adım",
+        "Hesap"
+      ],
+      "satirlar": [
+        [
+          "Boşluğun genişliği",
+          "2,5 cm (denetim kaydından)"
+        ],
+        [
+          "Kapının yüksekliği",
+          "210 cm (varsayım)"
+        ],
+        [
+          "Boşluğun alanı",
+          "2,5 × 210 = 525 cm²"
+        ],
+        [
+          "A4 kâğıdının alanı",
+          "21 × 29,7 = yaklaşık 624 cm²"
+        ],
+        [
+          "Karşılaştırma",
+          "525 ÷ 624 = yaklaşık %84"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonuç ne anlatıyor?",
+      "metin": "Boşluk bütün kenar boyunca sürüyorsa kapıda neredeyse bir A4 kâğıdı büyüklüğünde bir açıklık var demektir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Hesabın sınırı",
+      "metin": "Kayıt, boşluğun kapının kenarı boyunca ne kadar uzadığını yazmıyor. Bu yüzden hesap yalnız boşluğun ne kadar büyüyebileceğini gösterir."
+    },
+    {
+      "tip": "h2",
+      "id": "duman-baska-nereden-gecer",
+      "metin": "Duman başka nereden geçer?"
+    },
+    {
+      "tip": "p",
+      "metin": "Denetçiler aynı gün oda kapılarından başka iki yerde daha açıklık gördü: merdiven kapısının kanadında ve duvardaki kablo geçişlerinde."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/024-4.webp",
+      "aciklama": "Solda kolunun üstünde ve altında birer delik olan merdiven kapısı, sağda kabloların geçtiği ve çevresi açık kalmış duvar. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 582
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yer",
+        "Kayıtta yazan"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Merdiven kapısı",
+          "Zemin kattaki kliniğin yanındaydı. Kapı kolunun üstünde ve altında birer delik vardı."
+        ],
+        [
+          "2",
+          "Duman bölmesi",
+          "Üç yerde kablo veya boru duvarı geçiyordu. Çevrelerindeki boşluk kapatılmamıştı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Duman bölmesi nedir?",
+      "metin": "Duman bölmesi, katı ikiye ayıran ve dumanın öteki tarafa geçmesini geciktiren duvardır. Bakım evinde insanlar önce bu duvarın arkasına taşınır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Delik nasıl kapatıldı?",
+      "metin": "Kayda göre kapıdaki delikler ya kapıyla aynı malzemeyle ya da çelik bağlantı parçasıyla kapatılacaktı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Gelişigüzel kapatma",
+      "metin": "Yangın kapısındaki deliği silikon, macun veya bantla kapatmak yeterli sayılmaz. Kapatma yöntemi kapının belgesine uygun olmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "kapi-yarin-da-kapanir-mi",
+      "metin": "Kapı yarın da kapanır mı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kusurların giderilmesi yetmez. Aynı kapının birkaç ay sonra da kapanması gerekir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bakım evinin kayda geçen izleme planı"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Ne kontrol edilecek?",
+        "İlk dönem",
+        "Devamı"
+      ],
+      "satirlar": [
+        [
+          "Bütün oda kapıları",
+          "Altı ay boyunca her ay",
+          "Sonra üç ayda bir"
+        ],
+        [
+          "Sekiz koridor kapısı (yönetici bakar)",
+          "Dört hafta boyunca her hafta",
+          "Yazmıyor"
+        ],
+        [
+          "Beş yangın kapısı",
+          "Dört hafta boyunca her hafta",
+          "Sonra üç ayda bir, üç dönem"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden önce sık, sonra seyrek?",
+      "metin": "İlk haftalarda sık bakılır, çünkü onarımın tutup tutmadığı en çok bu dönemde anlaşılır. Sonra aralık açılır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapıya her gün kim bakar?",
+      "metin": "Kapıyı en çok gören kişi uzman değildir; temizlik görevlisi, hemşire ve bakım elemanıdır. Onlara tek bir hareket öğretmek yeter: kapıyı bırak, kapanmasını bekle."
+    },
+    {
+      "tip": "h3",
+      "metin": "Odanın düzeni de kapıyı etkiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yatağın yeri, kapının açılma alanının dışında seçilir.",
+        "Bu yer zeminde çizgiyle gösterilebilir.",
+        "Yeni yatak alınırken uzunluğu da hesaba katılır."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Benzer alışkanlıklar",
+      "metin": "Kapının önüne takoz koymak, kapıyı iple bağlamak veya yanına çamaşır arabası bırakmak aynı sonucu doğurur: kapı kapanmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "Denetim ABD kurallarına göre yapıldı. Türkiye’de merdiven kapıları, yangın duvarları ve bakım evleri için ayrı hükümler vardır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Kaçış merdiveni kapısı",
+          "Duman sızdırmaz olmalı, kendiliğinden kapanmalıdır. Hizmet ettiği katlara göre en az 60 veya 90 dakika dayanmalıdır.",
+          "60 ve 90 dakika ayrımında bina yüksekliği de hesaba katılır. Sınır 15,50 m’dir."
+        ],
+        [
+          "Yangın duvarındaki kapı",
+          "Duvarın dayanım süresinin en az yarısı kadar dayanmalı, kendiliğinden kapanmalıdır.",
+          "Kapı, duvarla en az aynı süre dayanmalıdır."
+        ],
+        [
+          "Duvardan geçen tesisat",
+          "Yangın duvarında çevresi, yangını ve dumanı geçirmeyecek biçimde yalıtılmalıdır.",
+          "Açıklık yine kalmamalıdır. Yalıtım için yalnız yangın anılıyor, duman ayrıca yazmıyor."
+        ],
+        [
+          "Bakım evi katları",
+          "Yatılan kat 300 m²’den büyükse en az iki yangın bölümüne ayrılır veya korunumlu yatay tahliye alanı yapılır.",
+          "Aynı 300 m² sınırı sürüyor."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Yangın kapılarının kendiliğinden kapatma düzeneği çalışmalıdır. Kapıda sıkışma, gevşeme veya bozulma olmamalıdır. Kapı boşluk kalmadan tam kapanmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Oda kapısı için dikkat",
+      "metin": "Her oda kapısı yangın kapısı değildir. Bugünkü yönetmeliğin bakım evleri için ayrılan maddesi, oda kapısına özel bir süre yazmaz. Bu yüzden önce projeye bakılır: bu kapı yangına dayanıklı gösterilmiş mi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kapıyı onarmaz, kilidi sökmez. Kapıyı açar, bırakır ve sonucu yazar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projede bul",
+          "metin": "Bu kapı yangın kapısı olarak gösterilmiş mi? Dayanım süresini not et."
+        },
+        {
+          "baslik": "Aç ve bırak",
+          "metin": "Kapı kendi kendine sonuna kadar gidiyor mu? Elinle itme."
+        },
+        {
+          "baslik": "Kilidi dene",
+          "metin": "Kilit dili yerine oturdu mu? Kapıyı hafifçe it."
+        },
+        {
+          "baslik": "Kenara bak",
+          "metin": "Kanat ile kasa arasında boşluk kaldı mı? Ölç ve fotoğrafla."
+        },
+        {
+          "baslik": "Yüzeye bak",
+          "metin": "Kanatta delik, çatlak veya eksik parça var mı? İki yüzünü de incele."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapıyı numarasıyla yazar.",
+        "Kusurun türünü ayrı ayrı belirtir.",
+        "Ölçünün fotoğrafını çeker."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "“Kapalıydı, uygundur” demez.",
+        "Kilidi sökmez, kapıyı tıraşlamaz.",
+        "Hastanın yatağını kendisi çekmez."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Ölçmek zorunlu mu?",
+      "metin": "Hazırlık metnindeki form (EK-6), ölçüm yapmadan gözle incelemeyi esas alır. Boşluğun yanına cetvel koyup fotoğraf çekmek bu çalışmanın önerisidir; kusuru anlatmayı kolaylaştırır."
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapının sertifikası, kapının üretildiği günü anlatır. Bugün kapanıp kapanmadığını anlatmaz."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge veya gözlem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı proje",
+          "Hangi kapının yangına dayanıklı olması gerektiğini",
+          "Sahaya o kapının takıldığını"
+        ],
+        [
+          "Kapı sertifikası veya etiketi",
+          "Kapının üretildiği andaki dayanımını",
+          "Sonradan delinip delinmediğini"
+        ],
+        [
+          "Bakım formu",
+          "O gün bakılan kapıları",
+          "Listede olmayan kapıların durumunu"
+        ],
+        [
+          "Onarım faturası",
+          "Bir kilit alındığını",
+          "Kilidin doğru kapıya takıldığını"
+        ],
+        [
+          "Bugünkü deneme",
+          "Kapının bugün kapandığını",
+          "Yangına kaç dakika dayanacağını"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "İyi bir kapı kontrol satırında ne yazar?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sütun",
+        "Bilgi"
+      ],
+      "satirlar": [
+        [
+          "Kapı numarası",
+          "Projedeki numarayla aynı"
+        ],
+        [
+          "Kapanma",
+          "Kendiliğinden sonuna kadar gitti mi?"
+        ],
+        [
+          "Kilit",
+          "Kilit dili yerine oturdu mu?"
+        ],
+        [
+          "Boşluk",
+          "Ölçülen değer ve yeri"
+        ],
+        [
+          "Yüzey",
+          "Delik, çatlak veya eksik parça"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeyi okurken",
+      "metin": "Tek bir “uygun” kutusu, kapının neresinin denendiğini anlatmaz. Sütunlar ayrı olursa eksik bırakılan deneme hemen görünür."
+    },
+    {
+      "tip": "not",
+      "etiket": "Belge ve deneme",
+      "metin": "Sertifika kapının dayanımını, deneme de bugünkü işlevini gösterir. İkisi birlikte okunur."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Kapılar uygun değil” cümlesi yeterli değildir. Hangi kapıda hangi kusurun görüldüğü yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Merdiven kapısındaki delikler (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "K-20 numaralı kaçış merdiveni kapısının kanadında iki delik var. Delikler kanadın iki yüzünden de görülüyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede bu kapı 90 dakika yangına dayanıklı gösterilmiş. Kanattaki delikler kapının bütünlüğünü bozuyor.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangına dayanıklı kapılarda işlevi azaltan bozulma bulunmamalıdır (EK-6, Kaçış Yolu Kapıları, 14. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Cetvelle çekilmiş iki fotoğraf, kapı numarası, projedeki kapı listesi",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Türü bilinmeyen oda kapısı (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "K-12 numaralı oda kapısı kapanıyor, ama kilit dili yerine oturmuyor. Kapıda etiket yok, kapı listesi bulunamadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapının yangın kapısı olarak tasarlanıp tasarlanmadığı bilinmiyor. Kilit kusuru yönetime aynı gün bildirildi, kapı listesi istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede gösterilen yangın kapılarının belgesi ve çalışma durumu aranır (EK-6, Kaçış Yolu Kapıları, 13. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kilidin yakın fotoğrafı, istek yazısı, tarih ve saat",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte kusur gizlenmiyor. Kilidin oturmadığı yazılıyor; bilinmeyen tek şey, kapının hangi ölçüte göre değerlendirileceği."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Lakeland bakım evi ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "kusurdan-onarima",
+      "metin": "Sonraki süreç: kusurdan onarıma"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı onarılır ve aynı deneme tekrarlanır. Onarım faturası, kapının kapandığını göstermez."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Ayır",
+          "metin": "Kusurlar türüne göre ayrılır."
+        },
+        {
+          "baslik": "Boşalt",
+          "metin": "Kapıyı tutan eşya aynı gün çekilir."
+        },
+        {
+          "baslik": "Onar",
+          "metin": "Kilit, menteşe ve kanat onarılır."
+        },
+        {
+          "baslik": "Dene",
+          "metin": "Kapı bırakılır, kilide bakılır."
+        },
+        {
+          "baslik": "İzle",
+          "metin": "Kapı aralıklarla yeniden denenir."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Kilidi değiştirdik.”",
+          "Yeni kilit dili yerine oturuyor mu, eski delik kapandı mı?"
+        ],
+        [
+          "“Yatağı çektik.”",
+          "Gece vardiyası yatağın yerini biliyor mu?"
+        ],
+        [
+          "“Kapıyı tıraşladık.”",
+          "Yangın kapısıysa belgesi buna izin veriyor mu?"
+        ],
+        [
+          "“Bütün kapılar kontrol edildi.”",
+          "Liste nerede, kaç kapı denendi?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangın kapısını onarırken",
+      "metin": "Yangın kapısını kesmek, delmek veya tıraşlamak dayanımını azaltabilir. Böyle bir onarım, üreticinin yazılı bilgisine göre yapılır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-kapi",
+      "metin": "Sen YGU olsaydın? Dört kapı"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört kapının dördü de projede yangına dayanıklı gösterilmiş. Hangileri bugün görevini yapamaz?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/024-5.webp",
+      "aciklama": "Dört kapı: 1 oda kapısı K-11; kendiliğinden kapanıyor, kilit dili yuvasına oturuyor. 2 oda kapısı K-12; kendiliğinden kapanıyor, kilit dili yuvasına girmiyor. 3 merdiven kapısı K-20; tam kapanıyor, kilit oturuyor, kanatta eski kilitten kalan iki delik var. 4 koridor kapısı K-31; kapatma düzeneği sağlam, çamaşır arabası kapıyı açık tutuyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 692
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 4. Çünkü açık duran tek kapı o.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 4. Çünkü ikisi de tam kapanmıyor.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "2, 3 ve 4. Çünkü üçünde de duman geçebilecek bir yer var.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü dördünün de kapatma düzeneği çalışıyor.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "2 numaralı kapı itilince açılabilir. 3 numaralı kapının kanadı delik."
+        ],
+        [
+          "B neden eksik?",
+          "3 numaralı kapı tam kapanıyor, ama duman deliklerden geçebilir."
+        ],
+        [
+          "D neden yanlış?",
+          "Düzenek çalışsa da 4 numaralı kapıyı çamaşır arabası tutuyor."
+        ],
+        [
+          "C neden doğru?",
+          "Kapanmayı, kilidi ve kanadın yüzeyini ayrı ayrı değerlendirir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Üç soruyu sırayla sor: Kapandı mı? Kilitlendi mi? Kanadı sağlam mı? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-tiraslanan-kapi",
+      "metin": "Sen YGU olsaydın? Tıraşlanan kapı"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir bakım evinde periyodik kontrol yapıyorsun. Koridoru ikiye ayıran yangın kapısı geçen hafta onarılmış. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kapı kendiliğinden kapanıyor, kilit dili oturuyor.",
+          "Bugün kendin denedin."
+        ],
+        [
+          "2",
+          "Kapı sürttüğü için üst kenarı iki santimetre kesilmiş.",
+          "Bakım elemanından duydun."
+        ],
+        [
+          "3",
+          "Kapının üstünde iki santimetre boşluk var.",
+          "Bugün kendin ölçtün."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazarım. Kapı kapanıyor ve kilitleniyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşluğa köpük sıkmalarını söylerim.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapıyı “uygun değil” yazar, ölçüyü ve kesilen kenarı belirtirim.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir sonraki kontrole kadar beklerim.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Kapı kapanınca boşluk kalmamalıdır. Burada iki santimetre boşluk var."
+        ],
+        [
+          "B neden yanlış?",
+          "Köpük kapının parçası değildir. Çözümü kapının üreticisi veya yetkili firma belirler."
+        ],
+        [
+          "D neden yanlış?",
+          "Kusur bugün görüldü; bugün yazılır ve bildirilir."
+        ],
+        [
+          "C neden doğru?",
+          "Gördüğünü ölçüyle yazar, kesilen kenarı da kayda geçirir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir kusuru gideren onarım yeni bir kusur doğurabilir. Onarımdan sonra kapının tamamına yeniden bak."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Kilit oturmalı, boşluk kalmamalıdır. Kapı bakılarak değil, denenerek kontrol edilir.",
+      "vurgu": "Kapalı görünen kapı, kapanmış kapı değildir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapıyı aç, bırak ve kendi kendine kapanmasını bekle.",
+        "Kapıyı hafifçe iterek kilit dilini dene.",
+        "Kenardaki boşluğu ölç ve fotoğrafla.",
+        "Kapının önündeki yatağı, arabayı ve takozu yaz.",
+        "Kanadın iki yüzünde delik olup olmadığına bak."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "New Jersey Sağlık Bakanlığı, Lakeland Nursing & Rehab denetim kaydı, 30.08.2022; K161, K363, K372 ve K761 başlıkları (healthapps.nj.gov/facilities/documents/8ZUF11.pdf)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 25, 47 ve 49. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 25, 47 ve 49. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Kaçış Yolu Kapıları 6, 7, 13–15; Yangın Kompartımanı 1 ve 4."
+    }
+  ],
+  "not": "Bu vaka, resmî bir denetim kaydına dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 01.01.2027."
+}

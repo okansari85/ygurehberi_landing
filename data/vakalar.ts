@@ -66,9 +66,10 @@ export const VAKA_SAYFA = {
       yol: 'davutpasa-patlamasi', yayin: '2026-12-25'
     },
     {
-      no: '06', baslik: 'Yangın Pompası Testi Sınırda: Nameplate Farkı Tek Başına “Uygun Değil” Demek İçin Yeterli mi?', yer: 'Bridge Point 4 – Vaka 163',
-      ozet: 'Test sonuçları sınırda olan bir yangın pompasında, nameplate değerlerindeki farklılığın tek başına “uygun değil” değerlendirmesi için yeterli olup olmadığı incelenmektedir.',
-      gorsel: 'vaka-pompa-test', alt: 'Yangın pompası etiket plakası', etiketler: ['pompa', 'denetim']
+      no: '06', baslik: 'Hortumda Su Vardı, Basınç Neden Yetmedi?', yer: 'One Meridian Plaza – Philadelphia / ABD, 1991',
+      ozet: 'Üç itfaiyecinin hayatını kaybettiği yangın üzerinden, hortuma su ulaştığı hâlde yanlış ayarlanan basınç düşürücü vanaların söndürmeyi nasıl zorlaştırdığı ve basıncın neden su akarken ölçülmesi gerektiği ele alınmaktadır.',
+      gorsel: 'vaka-yetmeyen-su-basinci', alt: 'Temsilî çizim: 38 katlı binanın 22. katında yangın ve hortumundan zayıf su akan itfaiyeci', etiketler: ['pompa', 'denetim'],
+      yol: 'hortumda-su-vardi-basinc-neden-yetmedi', yayin: '2027-01-01'
     },
     {
       no: '07', baslik: 'Onaylı Yangın Alarm Projesi Yoksa “Sistem Çalışıyor” Demek Yeterli mi?', yer: 'The Shul – Vaka 189',
@@ -123,6 +124,66 @@ export const VAKA_SAYFA = {
       ozet: '80 kişinin balkonlardan indirildiği Mut yangını üzerinden, alt kattaki iş yerinden çıkan dumanın üst katların merdivenini nasıl kullanılamaz hâle getirebileceği ve iş yeri ile merdiven arasında nelerin kontrol edileceği ele alınmaktadır.',
       gorsel: 'vaka-dumanli-merdiven', alt: 'Temsilî çizim: zemin kattaki depoda yangın, dumanla dolan merdiven, balkonlarda bekleyenler ve itfaiye merdiveni', etiketler: ['kacis', 'kapi', 'depolama'],
       yol: 'merdiven-vardi-neden-kullanilamadi', yayin: '2026-12-28'
+    },
+    {
+      no: '16', baslik: 'Raporda “Geçti” Yazıyor, Peki Ne Denendi?', yer: 'Savannah River Tesisi – Güney Karolina / ABD, 2019',
+      ozet: 'Bir tesisin alarm test kayıtlarında yalnız “geçti” veya “kaldı” yazması üzerinden (bir yangın değil, kayıt incelemesi), test yöntemi, ölçülen değer ve kabul sınırı yazmayan bir raporun neyi kanıtladığı ele alınmaktadır.',
+      gorsel: 'vaka-alarm-test-raporu', alt: 'Temsilî çizim: bütün satırlarında “geçti” yazan alarm test raporu ve testin nasıl yapıldığını soran büyüteç', etiketler: ['alarm', 'denetim'],
+      yol: 'raporda-gecti-yaziyor-peki-ne-denendi', yayin: '2027-01-01'
+    },
+    {
+      no: '17', baslik: 'Alarm Çalıştı, Kapı Neden Açılmadı?', yer: 'İki bakım evi – Kuzey Karolina / ABD, 2016 ve 2025',
+      ozet: 'İki bakım evinin denetim tutanakları üzerinden (bir yangın değil, denetim bulgusu), alarm çaldığı hâlde açılmayan veya alarm susturulunca yeniden kilitlenen manyetik kilitli çıkış kapılarının nasıl kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-manyetik-kilitli-kapi', alt: 'Temsilî çizim: alarm çalarken manyetik kilidi açılmayan çıkış kapısı ve önünde bekleyen iki kişi', etiketler: ['alarm', 'kacis', 'kapi', 'denetim'],
+      yol: 'alarm-calisti-kapi-neden-acilmadi', yayin: '2027-01-01'
+    },
+    {
+      no: '18', baslik: '107 Yangın Kapısı Var, Rapor Hangilerini Atladı?', yer: 'Sharon hastanesi – Pennsylvania / ABD, 2026',
+      ozet: '107 yangın kapısı bulunan bir hastanede üçüncü kat ile çatı katındaki kapıların yıllık rapora girmemesi üzerinden (bir yangın değil, denetim bulgusu), raporun bütün kapıları kapsadığının nasıl anlaşılacağı ele alınmaktadır.',
+      gorsel: 'vaka-eksik-kapi-listesi', alt: 'Temsilî çizim: alt katlardaki kapıları rapora girmiş, üçüncü kat ve çatı katındaki kapıları soru işaretli bina', etiketler: ['kapi', 'denetim'],
+      yol: '107-yangin-kapisi-var-rapor-hangilerini-atladi', yayin: '2027-01-01'
+    },
+    {
+      no: '19', baslik: 'Başlıklar Eklendi, Hesap Yenilendi mi?', yer: 'Berlin Brandenburg Havalimanı – Almanya, 2012–2020',
+      ozet: 'Berlin Havalimanı’nın yağmurlama sistemine ilişkin parlamento raporu üzerinden (bir yangın değil, inceleme kaydı), sahaya yeni başlık eklendiğinde çizimin ve su hesabının da yenilenip yenilenmediğinin nasıl kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-eklenen-basliklar', alt: 'Temsilî çizim: solda 4 başlıklı çizim ve su hesabı, sağda 8 yağmurlama başlığı bulunan saha', etiketler: ['sprinkler', 'denetim'],
+      yol: 'basliklar-eklendi-hesap-yenilendi-mi', yayin: '2027-01-01'
+    },
+    {
+      no: '20', baslik: 'Tahliye Kararı Verildi, Peki Ne Zaman Kaldırılır?', yer: 'Toledo / ABD, 2026',
+      ozet: 'Toledo’da bir kimyasal tanktaki sızıntı nedeniyle boşaltılan alanın üç adımda yeniden açılması üzerinden, dönüşün güvenli olduğunu hangi ölçümlerin gösterdiği ve dönüş koşulunun acil durum planında nasıl aranacağı ele alınmaktadır.',
+      gorsel: 'vaka-kimyasal-tank', alt: 'Temsilî çizim: buhar sızan kimyasal tank, havadan ölçüm yapan dron ve güvenli uzaklıkta bekleyen itfaiyeciler', etiketler: ['depolama', 'denetim'],
+      yol: 'tahliye-karari-ne-zaman-kaldirilir', yayin: '2027-01-01'
+    },
+    {
+      no: '21', baslik: 'Su Basıldı, Hortuma Neden Ulaşmadı?', yer: '130 Liberty Street yangını – New York / ABD, 2007',
+      ozet: 'İki itfaiyecinin hayatını kaybettiği, sökülmekte olan binadaki yangın üzerinden, bodrumda bir bölümü eksik olan yangın suyu borusunun suyu neden katlara ulaştıramadığı ve hattın baştan sona bağlı olduğunun nasıl anlaşılacağı ele alınmaktadır.',
+      gorsel: 'vaka-kesik-yangin-hatti', alt: 'Temsilî çizim: itfaiye aracının bastığı su, bodrumda eksik olan borudan akıyor ve üst katlara ulaşmıyor', etiketler: ['tadilat', 'denetim'],
+      yol: 'su-basildi-hortuma-neden-ulasmadi', yayin: '2027-01-01'
+    },
+    {
+      no: '22', baslik: 'Alarm Bakımlıydı, Dolapta Dedektör Var mıydı?', yer: 'Cameron House Oteli yangını – Loch Lomond / İskoçya, 2017',
+      ozet: 'İki konuğun hayatını kaybettiği otel yangını üzerinden, bakımlı ve çalışan bir alarm sisteminin neden binanın her yerini izlediği anlamına gelmediği ve dedektörsüz kalan bölümlerin projeyle sahada nasıl bulunacağı ele alınmaktadır.',
+      gorsel: 'vaka-dedektorsuz-dolap', alt: 'Temsilî çizim: dedektörü bulunan danışma bölümü ve yangının çıktığı dedektörsüz dolap', etiketler: ['alarm', 'denetim'],
+      yol: 'alarm-bakimliydi-dolapta-dedektor-var-miydi', yayin: '2027-01-01'
+    },
+    {
+      no: '23', baslik: 'İtfaiye Geldi, Asansör Anahtarı Neden Çalışmadı?', yer: 'Grenfell Kulesi – Londra / Birleşik Krallık, 2017',
+      ozet: '72 kişinin hayatını kaybettiği Grenfell Kulesi yangını üzerinden, itfaiyenin asansörlerin kontrolünü neden alamadığı ve araç yolu, asansör anahtarı ile kat bilgisinin önceden nasıl kontrol edileceği ele alınmaktadır.',
+      gorsel: 'vaka-itfaiye-asansor-anahtari', alt: 'Temsilî çizim: asansörlerin önünde bekleyen iki itfaiyeci ve çalışmayan itfaiye anahtarı yuvası', etiketler: ['kacis', 'denetim'],
+      yol: 'itfaiye-geldi-asansor-anahtari-neden-calismadi', yayin: '2027-01-01'
+    },
+    {
+      no: '24', baslik: 'Kapı Kapandı, Peki Dumanı Tutacak mı?', yer: 'Lakeland bakım evi – Haskell, New Jersey / ABD, 2022',
+      ozet: 'Bir bakım evindeki denetimde sekiz oda kapısının tam kapanmaması üzerinden (bir yangın değil, denetim bulgusu), kapalı görünen bir kapının kilidinin, kenar boşluğunun ve kanadının nasıl deneneceği ele alınmaktadır.',
+      gorsel: 'vaka-tam-kapanmayan-kapi', alt: 'Temsilî çizim: biri tam kapalı, üçü kusurlu dört oda kapısı ve kusurlu kapılardan geçebilecek duman', etiketler: ['kapi', 'kacis', 'denetim'],
+      yol: 'kapi-kapandi-peki-dumani-tutacak-mi', yayin: '2027-01-01'
+    },
+    {
+      no: '25', baslik: 'Alarm Çaldı, Peki Yangın Nerede?', yer: 'Rosepark bakım evi – Uddingston / İskoçya, 2004 ve bir fabrika – Bangladeş, 2018',
+      ozet: '14 kişinin hayatını kaybettiği Rosepark yangını ve Bangladeş’teki bir fabrikanın alarm kabul testi üzerinden, panelin yangının yerini doğru gösterip göstermediği ve çizim, tavan ile panelin nasıl karşılaştırılacağı ele alınmaktadır.',
+      gorsel: 'vaka-alarm-paneli-bolge', alt: 'Temsilî çizim: üst katta yangın ve alarm paneli, aşağı katta yangını arayan görevliler', etiketler: ['alarm', 'denetim'],
+      yol: 'alarm-caldi-peki-yangin-nerede', yayin: '2027-01-01'
     }
   ] as VakaKart[]
 }

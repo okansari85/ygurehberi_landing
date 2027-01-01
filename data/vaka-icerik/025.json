@@ -1,0 +1,1006 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Alarm çaldı. Görevliler yangını yanlış katta aradı."
+    },
+    {
+      "tip": "p",
+      "metin": "2004’te İskoçya’daki Rosepark bakım evinde gece yangın çıktı ve alarm çalıştı. Görevliler panele baktı, ama yazıdan yangının yerini anlayamadı. Önce aşağı katı aradılar. Yangın ise üst kattaki koridordaydı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/025-1.webp",
+      "aciklama": "Üst katta panele bakan görevli ve yangının çıktığı dolap; panel “Bölge 3” gösteriyor, görevliler önce aşağı katı arıyor. Temsilî teknik çizimdir; binanın gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 630
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Alarmı duyan kişi",
+          "metin": "Sistemin çalıştığını düşünür."
+        },
+        {
+          "baslik": "Sistemi inceleyen uzman",
+          "metin": "Paneldeki yazının gerçek yeri gösterip göstermediğini sorar."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Alarm çaldığında görevli, yangının yerini panelden hemen bulabilir mi?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilgiler, ölümlü olayı inceleyen İskoç mahkemesinin 2011 tarihli resmî kararından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "31 Ocak 2004, Rosepark bakım evi (Uddingston, İskoçya)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "27 Ocak – Alarm paneli yenilendi",
+          "metin": "Yangından dört gün önceydi. Gece görevlilerine yeni panel anlatılmamıştı."
+        },
+        {
+          "baslik": "04.25 – Yangın başladı",
+          "metin": "Üst koridordaki bir dolapta elektrik arızası çıktı."
+        },
+        {
+          "baslik": "Alarm – Panel “Bölge 3” gösterdi",
+          "metin": "Görevliler bunu aşağı katta, asansörün yanı diye anladı."
+        },
+        {
+          "baslik": "İlk dakikalar – Giriş ve aşağı kat arandı",
+          "metin": "Yangının olduğu koridora hemen bakılmadı."
+        },
+        {
+          "baslik": "9 dakika sonra – İtfaiye arandı",
+          "metin": "Bakım evinin uygulamasına göre önce yangının yeri bulunuyordu."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangının sonucu",
+      "metin": "Yangında 14 kişi hayatını kaybetti. On kişi olay yerinde, dört kişi hastanede yaşamını yitirdi. Bu vakayı, aynı belirsizlik başka binalarda kalmasın diye inceliyoruz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Mahkeme ne dedi?",
+      "metin": "Mahkeme, panelin yanında bir bölge planı bulunmasının makul bir önlem olduğunu yazdı. Bu önlemin, ölümlerin bir bölümünü veya tamamını önleyebileceğini belirtti."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: fabrikadaki sistem"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci kayıt Bangladeş’ten. Bir hazır giyim fabrikasının yeni alarm sistemi, çizimdeki sistemle aynı değildi."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Beklenen",
+        "8 Temmuz 2018 testinde görülen"
+      ],
+      "satirlar": [
+        [
+          "Çizim ve saha",
+          "Son çizim, yapılan işi gösterir.",
+          "Çizim ile saha birbirini tutmuyordu."
+        ],
+        [
+          "Dedektörler",
+          "Gereken her yerde bulunur.",
+          "Merdiven sahanlıklarında ve asma tavan üstünde eksikti."
+        ],
+        [
+          "Cihaz adresleri",
+          "Her cihazın adresi açıkça yazar.",
+          "Adresler yeterince belli değildi."
+        ],
+        [
+          "Bağlı sistemler",
+          "Alarm, egzoz fanlarına ve anonsa da iletilir.",
+          "Bağlantıları doğru kurulmamıştı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Fabrikada yangın oldu mu?",
+      "metin": "Kayıtta bir yangından söz edilmiyor. Eksikler, sistem kullanıma alınmadan önce yapılan kabul testinde bulundu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Eski cihazlar ne oldu?",
+      "metin": "Kayda göre eski alarm sistemi bazı yerlerde hâlâ duruyordu. Yeni ve eski cihazlar yan yana kalırsa hangisinin panele bağlı olduğu bakınca anlaşılmaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "İki kaydın ortak noktası",
+      "metin": "Rosepark’ta panel yeri anlatamadı. Fabrikada ise bazı yerlerde haber verecek dedektör yoktu. İki durumda da sistem binayı doğru tanımıyordu."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "İki kaynak da eksikleri açıkça yazıyor. Ama farklı bir panelin sonucu kesin olarak değiştireceğini söylemiyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Rosepark’ta bölge bilgisi belirsizdi.",
+        "Panelin yanında plan yoktu.",
+        "Fabrikada adresler belli değildi."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Alarmın çalması yetmez.",
+        "Panel, yangının yerini de anlatmalıdır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Paneldeki yazı, sahada yürünerek denenir.",
+        "Çizim, son duruma göre yenilenir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda bulamadığımız bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yer hemen bulunsaydı kaç kişinin kurtulacağı",
+        "Fabrikada toplam kaç dedektörün eksik olduğu",
+        "Fabrikadaki adreslerin neden belirsiz kaldığı"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Tek neden panel miydi?",
+      "metin": "Mahkeme “ölümler önlenebilirdi” derken bir olasılıktan söz ediyor. Karar; eğitimi, kapıları ve itfaiyenin geç aranmasını da ayrı ayrı inceliyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Fabrikanın adı neden yok?",
+      "metin": "Fabrikanın adı resmî kayıtta yer alıyor. Dersi anlamak için gerekmediğinden burada yazmadık."
+    },
+    {
+      "tip": "not",
+      "etiket": "Çalışmanın sınırı",
+      "metin": "Bu çalışma resmî kayıtlardaki bilgileri eğitim amacıyla aktarır; hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "panel-yanginin-yerini-nasil-anlatir",
+      "metin": "Panel yangının yerini nasıl anlatır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Panel bir numara gösterir. Görevli, bu numaranın binada neresi olduğunu hemen anlamalıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/025-2.webp",
+      "aciklama": "1 bölge kartı: Bölge 3 ve Bölge 5 için aynı “merdivene kadar” sözü yazıyor. 2 bölge planı: beş bölge krokide gösterilmiş, 3 numaralı bölge işaretli. Temsilî teknik çizim; 2 numaralı plan örnektir, Rosepark’ın planı değildir.",
+      "genislik": 1600,
+      "yukseklik": 539
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yöntem",
+        "Ne anlatır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Bölge kartı",
+          "Rosepark’ta iki ayrı bölge aynı sözle anlatılmıştı: “merdivene kadar”. Kartta yedi bölge yazıyordu, panelde altı bölge vardı."
+        ],
+        [
+          "2",
+          "Bölge planı",
+          "Binanın krokisinde her bölge gösterilir. Görevli, yanan numarayı planda bulur."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İki sistem arasındaki fark",
+      "metin": "Bölgeli sistem, bir grup dedektörün bulunduğu alanı gösterir. Görevli o alanın içinde arama yapar. Adresli sistem, alarm veren cihazın kendisini gösterir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangından sonra ne değişti?",
+      "metin": "Bakım evine sonradan adresli bir sistem kuruldu. Çalışan dedektörün yeri artık paneldeki planda görünüyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Adresli sistem her şeyi çözer mi?",
+      "metin": "Adresli sistem de yanlış bilgi verebilir. Cihazın yanına yanlış oda adı yazılmışsa görevli yanlış odaya koşar."
+    },
+    {
+      "tip": "h2",
+      "id": "yeri-bilinseydi-ne-degisirdi",
+      "metin": "Yeri bilinseydi ne değişirdi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangının yeri bilinseydi görevliler dolaba yarım dakikadan kısa sürede ulaşabilirdi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/025-3.webp",
+      "aciklama": "Dakika çizelgesi: dolaba ulaşmak 30 saniyeden az, söndürmeye elverişli süre 2–5 dakika, itfaiyeyi aramak 9 dakika sonra. Temsilî çizim; süreler mahkeme kararından alındı.",
+      "genislik": 1600,
+      "yukseklik": 461
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "İş",
+        "Kararda yazan süre"
+      ],
+      "satirlar": [
+        [
+          "Dolaba ulaşmak",
+          "Koşarak 30 saniyeden az. Söndürme cihazları da yol üzerindeydi."
+        ],
+        [
+          "Söndürmeye elverişli süre",
+          "Alarmdan sonra yaklaşık 2 ile 5 dakika"
+        ],
+        [
+          "İtfaiyeyi aramak",
+          "Alarmdan 9 dakika sonra"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Süreleri karşılaştıralım",
+      "metin": "İtfaiyenin arandığı an, söndürmeye elverişli sürenin en uzun hâlinden bile 4 dakika sonradır: 9 − 5 = 4."
+    },
+    {
+      "tip": "not",
+      "etiket": "Söndürmek tek seçenek miydi?",
+      "metin": "Karara göre yangın söndürülemese bile dolabın ve yatak odalarının kapılarını kapatmak önemli bir süre kazandırırdı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Önce haber ver",
+      "metin": "Yangının yerini bulmak için itfaiyeyi bekletme. Alarm çalınca önce haber verilir, yer aynı anda aranır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Uygulama nasıl değişti?",
+      "metin": "Karara göre yangından sonra alarm, itfaiyeye kendiliğinden gitmeye başladı. Görevliler de hemen telefon etmek üzere eğitildi."
+    },
+    {
+      "tip": "h2",
+      "id": "cizimde-var-tavanda-yok",
+      "metin": "Çizimde var, tavanda yok"
+    },
+    {
+      "tip": "p",
+      "metin": "Fabrikadaki kabul testinde çizim ile saha karşılaştırıldı. Çizimdeki sistem ile tavandaki sistem aynı değildi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/025-4.webp",
+      "aciklama": "Solda çizimde numaralı beş dedektör; sağda sahada iki dedektörün numarası okunmuyor, merdiven sahanlığındaki dedektör yok. Temsilî teknik çizim; fabrikanın gerçek planı değildir.",
+      "genislik": 1600,
+      "yukseklik": 582
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Çizim",
+        "Ne görülüyor?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Çizimde",
+          "Her dedektörün bir numarası var. Merdiven sahanlığında da dedektör görünüyor."
+        ],
+        [
+          "2",
+          "Sahada",
+          "Sahanlıkta dedektör yok. İki dedektörün numarası okunamıyor."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu yerler neden önemli?",
+      "metin": "Merdiven sahanlığında dedektör yoksa merdivene giren duman geç fark edilir. Asma tavanın üstü ise aşağıdan bakınca görünmez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Numara neden yazılır?",
+      "metin": "Dedektörün numarası yazmıyorsa arızalı cihaz zor bulunur. Panelde “Cihaz 21” görünür, ama kimse 21 numaranın nerede olduğunu bilmez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Çizim neden sahadan ayrılır?",
+      "metin": "Sonradan örülen duvar, yeni asma tavan veya yer değiştiren depo çizimi eskitir. Çizim, her değişiklikten sonra yenilenmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "kuruldu-ama-testi-bitmedi",
+      "metin": "Kuruldu, ama testi bitmedi"
+    },
+    {
+      "tip": "p",
+      "metin": "Fabrikada dedektörlerin takılması işin sonu değildi. Sistem, bağlı olduğu öteki sistemlerle birlikte denenmeliydi."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "8 Temmuz 2018 – Kabul testi yapıldı",
+          "metin": "Eksik dedektör, belirsiz adres ve hatalı bağlantılar bulundu."
+        },
+        {
+          "baslik": "5 Mayıs 2019 – Çalışma sürüyordu",
+          "metin": "Kabul testi bekleniyordu."
+        },
+        {
+          "baslik": "28 Aralık 2020 – Dedektörler takılmıştı",
+          "metin": "Test ertelendi; birlikte denenecek öteki sistem hazır değildi."
+        },
+        {
+          "baslik": "20 Nisan 2022 – Sistem tamamlandı",
+          "metin": "İki sistemin birlikte çalıştığı bildirildi."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İlk testten son kayda kadar ne kadar geçti?",
+      "metin": "Yaklaşık üç yıl dokuz ay. Bu sürede fabrikada yeni dedektörler vardı, ama sistemin tamamı denenmiş sayılmıyordu."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bir dedektör denendiğinde neler izlenir?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Nereye bakılır?",
+        "Soru"
+      ],
+      "satirlar": [
+        [
+          "Panel",
+          "Doğru yer adı görünüyor mu?"
+        ],
+        [
+          "Siren ve ışık",
+          "Gereken bölümlerde çalışıyor mu?"
+        ],
+        [
+          "Havalandırma",
+          "Durması gereken fan duruyor mu?"
+        ],
+        [
+          "Anons",
+          "Yayın doğru bölüme gidiyor mu?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Testin en kısa özeti",
+      "metin": "“Siren çaldı” sonucu tek başına yetmez. Panelde yazan yer ile denenen yer aynı olmalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de algılama sisteminin standarda uygun kurulmasını ve düzenli muayene edilmesini ister."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Sistemin kurulması",
+          "Algılama sistemi ve parçaları TS EN 54’e uygun tasarlanır, kurulur ve işletilir.",
+          "TS EN 54 serisine uyulur. Sistem çalışır hâlde tutulur ve bakımı yapılır."
+        ],
+        [
+          "Hangi alanlar?",
+          "Otomatik algılama zorunlu olan binada bütün alanlara dedektör konur. Belirli koşulları taşıyan kapalı boşluklar bunun dışındadır.",
+          "Aynı ilke sürüyor."
+        ],
+        [
+          "Panelin yeri",
+          "Tercihen zemin katta veya kolay ulaşılan, sürekli görevli bulunan bir yerdedir.",
+          "Kural sürüyor. Panel ayrıca elle kapatılamaz."
+        ],
+        [
+          "Muayene ve kabul",
+          "Sistem, standartlara göre düzenli kontrol ve test edilir. Kabulde de aynı hususlara uyulur.",
+          "Kural sürüyor. Belgeler, periyodik kontrolde gösterilmek üzere saklanır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Algılama sisteminin güncel muayene belgesi ön şarttır. Dedektörler ve butonlar onaylı projeye göre yerinde olmalıdır. Panelde hata, arıza veya devre dışı uyarısı bulunmamalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, paneldeki yer adının doğru olup olmadığını ve panelin yanında bölge planı bulunup bulunmadığını ayrıca sormaz. Bunları sormak bu çalışmanın önerisidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU alarmı kendisi çaldırmaz, panelin ayarına dokunmaz. Çizimi, tavanı ve paneldeki yazıyı karşılaştırır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Çizimi al",
+          "metin": "Onaylı projede dedektörler nerede? Tarihini not et."
+        },
+        {
+          "baslik": "Tavana bak",
+          "metin": "Çizimdeki dedektör yerinde mi? Sahanlıkları atlama."
+        },
+        {
+          "baslik": "Numarayı oku",
+          "metin": "Cihazın numarası okunuyor mu? Çizimdekiyle karşılaştır."
+        },
+        {
+          "baslik": "Panele bak",
+          "metin": "Arıza veya devre dışı uyarısı var mı? Ekranın fotoğrafını çek."
+        },
+        {
+          "baslik": "Görevliye sor",
+          "metin": "“Bölge 3 nerede?” sorusuna hemen cevap verebiliyor mu? Gece görevlisini de sor."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Eksik dedektörün yerini yazar.",
+        "Paneldeki uyarıyı kayda geçirir.",
+        "Yer adlarının test kaydını ister."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "“Siren çalıyor, uygundur” demez.",
+        "Dedektörü sökmez, duman sıkmaz.",
+        "Paneldeki uyarıyı silmez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm firmasının “sistem çalışıyor” yazısı, hangi dedektörlerin denendiğini anlatmayabilir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge veya gözlem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı proje",
+          "Dedektörlerin nerede olması gerektiğini",
+          "Hepsinin takıldığını"
+        ],
+        [
+          "Son durum çizimi",
+          "Kurulum bittiğindeki durumu",
+          "Sonradan yapılan değişiklikleri"
+        ],
+        [
+          "Cihaz listesi",
+          "Panele tanıtılan cihazları ve adlarını",
+          "Adların sahadaki yerle aynı olduğunu"
+        ],
+        [
+          "Muayene belgesi",
+          "O gün denenen cihazların sonucunu",
+          "Denenmeyen cihazların durumunu"
+        ],
+        [
+          "Paneldeki yeşil ışık",
+          "Panelin bir arıza bildirmediğini",
+          "Gereken her yerde dedektör bulunduğunu"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "İyi bir dedektör testi satırında ne yazar?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sütun",
+        "Bilgi"
+      ],
+      "satirlar": [
+        [
+          "Cihaz numarası",
+          "Çizimdeki ve tavandaki numara"
+        ],
+        [
+          "Gerçek yeri",
+          "Kat ve oda adı"
+        ],
+        [
+          "Panelde yazan",
+          "Ekranda görünen yer adı"
+        ],
+        [
+          "Sonuç",
+          "İki ad aynı mı, siren çaldı mı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yeşil ışığın sınırı",
+      "metin": "Panel, hiç takılmamış bir dedektörün eksikliğini bildirmez. Panel yalnız kendisine tanıtılan cihazları bilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeler birlikte okunur",
+      "metin": "Çizim olması gerekeni, cihaz listesi panelin bildiğini, saha ise gerçeği gösterir. Üçü yan yana konur."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Alarm sistemi eksik” cümlesi yeterli değildir. Hangi katta, hangi cihazın eksik olduğu yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Sahanlıkta eksik dedektör (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı projede ikinci kat merdiven sahanlığında D-18 numaralı dedektör var. Sahada bu yerde dedektör yok.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavanda montaj izi de görülmedi. Öteki katların sahanlıklarında dedektörler yerinde.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektörler, onaylı projeye uygun biçimde yerinde bulunmalıdır (EK-6, Algılama Projesi, 2-a).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Sahanlık tavanının fotoğrafı, projede işaretli bölüm, kat ve saat",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Yer adı denenmemiş cihazlar (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene belgesinde “40 dedektör denendi” yazıyor. Cihaz numarası ve panelde görünen yer adı yazmıyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Binada 64 dedektör var. Hangi 40 cihazın denendiği belgeden anlaşılmıyor. Ayrıntılı liste yönetimden istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Algılama sisteminin uygun olduğunu gösteren güncel muayene belgesine bakılır (EK-6, Ön Şartlar, 4-c).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Belgenin kopyası, paneldeki cihaz listesi, istek yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte 64 − 40 = 24 cihazın durumu bilinmiyor. “Sistem bozuk” denmiyor, eksik bilgi yazılıyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Rosepark ve fabrika ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "paneli-binayla-eslestirmek",
+      "metin": "Sonraki süreç: paneli binayla eşleştirmek"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik dedektör takılır, yer adı düzeltilir ve cihaz yeniden denenir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Karşılaştır",
+          "metin": "Çizim ile saha yan yana konur."
+        },
+        {
+          "baslik": "Tamamla",
+          "metin": "Eksik dedektör takılır."
+        },
+        {
+          "baslik": "Adlandır",
+          "metin": "Her cihaza gerçek yeri yazılır."
+        },
+        {
+          "baslik": "Dene",
+          "metin": "Paneldeki ad kontrol edilir."
+        },
+        {
+          "baslik": "Öğret",
+          "metin": "Bütün vardiyalara panel gösterilir."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Panelde arıza yok.”",
+          "Projedeki bütün dedektörler panele tanıtılmış mı?"
+        ],
+        [
+          "“Dedektörü taktık.”",
+          "Panelde hangi yer adı görünüyor?"
+        ],
+        [
+          "“Paneli yeniledik.”",
+          "Gece görevlilerine anlatıldı mı, bölge planı değişti mi?"
+        ],
+        [
+          "“Çizim bizde var.”",
+          "Son tadilattan sonra yenilendi mi?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Panel yenilenirken",
+      "metin": "Panel değiştiğinde eski bölge kartı aynı gün kaldırılır. İki farklı liste yan yana kalırsa görevli yanlış olana bakabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-dedektor",
+      "metin": "Sen YGU olsaydın? Dört dedektör"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm firması, çizimdeki dört dedektörü senin yanında kontrol etti. Hangisi yangının yerini görevliye doğru anlatır?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/025-5.webp",
+      "aciklama": "Dört dedektör: 1 D-07, zemin kat depo; panelde “Zemin kat depo” yazıyor, siren çalıyor. 2 D-12, birinci kat arşiv; panelde “Birinci kat mutfak” yazıyor, siren çalıyor. 3 D-18, merdiven sahanlığı; çizimde var, tavanda dedektör yok. 4 D-21, ikinci kat ofis; panelde “Cihaz 21” yazıyor, siren çalıyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 692
+    },
+    {
+      "tip": "p",
+      "metin": "1, 2 ve 4. Çünkü üçünde de siren çalıyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "1 ve 4. Çünkü ikisinde de yanlış yer adı yok.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 1. Çünkü panel gerçek yeri yazıyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Dördü de. Çünkü hepsi çizimde var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "2 numarada duman arşivde, panelde ise mutfak yazıyor. Görevli yanlış odaya gider."
+        ],
+        [
+          "B neden yanlış?",
+          "“Cihaz 21” yanlış değildir, ama yeri söylemez. Görevli listeye bakmak zorunda kalır."
+        ],
+        [
+          "D neden yanlış?",
+          "3 numaralı dedektör çizimde var, tavanda yok."
+        ],
+        [
+          "C neden doğru?",
+          "Sirenin çalmasını, panelin doğru yeri göstermesinden ayırır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Üç soruyu sırayla sor: Dedektör yerinde mi? Alarm veriyor mu? Panel doğru yeri yazıyor mu? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-yeni-panel",
+      "metin": "Sen YGU olsaydın? Yeni panel"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir yurtta periyodik kontrol yapıyorsun. Alarm paneli geçen ay yenilenmiş. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Panelde arıza veya devre dışı uyarısı yok.",
+          "Bugün kendin gördün."
+        ],
+        [
+          "2",
+          "Muayene belgesi eski panele ait; üç ay önce düzenlenmiş.",
+          "Belgeden okudun."
+        ],
+        [
+          "3",
+          "Gece görevlisi, paneldeki bölge adlarını bilmiyor.",
+          "Görevliden duydun."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazarım. Panelde arıza yok, belge de bir yılı doldurmamış.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Paneli eski hâline getirmelerini isterim.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yeni panelin muayene belgesini isterim; görevlinin paneli bilmediğini de yazarım.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir dedektöre duman sıkıp sonucu kendim görürüm.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Belge eski paneli anlatıyor. Yeni panelin denendiğini göstermez."
+        ],
+        [
+          "B neden yanlış?",
+          "Yenileme kötü bir şey değildir. Eksik olan, deneme ve eğitimdir."
+        ],
+        [
+          "D neden yanlış?",
+          "Denemeyi yetkili firma yapar. YGU kaydı inceler."
+        ],
+        [
+          "C neden doğru?",
+          "Hem belgenin kapsamını hem de görevlinin bilgisini sorgular."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Sistem değiştiğinde iki şey birlikte yenilenir: belge ve görevlinin bilgisi."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Panel, yangının yerini de doğru anlatmalıdır. Çizim, tavan ve panel aynı binayı göstermelidir.",
+      "vurgu": "Alarmın çalması yetmez."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Çizimdeki her dedektörü tavanda ara.",
+        "Cihaz numarasını çizimle ve panelle karşılaştır.",
+        "Panelin yanında bölge planı olup olmadığına bak.",
+        "Gece görevlisine bir bölgenin yerini sor.",
+        "Alarmda itfaiyenin bekletilmeden arandığını sor."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Rosepark bakım evi yangını: İskoç mahkemesinin kararı, 2011 FAI 18, Nisan 2011; RP4.1, RP4.2, RP5, RP7, OF9 ve 9. bölüm (scotcourts.gov.uk)."
+    },
+    {
+      "metin": "Bangladeş Fabrika ve İş Yerleri Denetim Dairesi (DIFE), 2203 numaralı fabrikanın kamuya açık raporu (dife.gov.bd)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 74–77 ve 84. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 75–78 ve 85. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Ön Şartlar 4-c; Algılama Projesi 2-a ve 2-b; Algılama ve Uyarı Sistemleri 2 ve 3."
+    }
+  ],
+  "not": "Bu vaka, resmî kayıtlara dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 01.01.2027."
+}

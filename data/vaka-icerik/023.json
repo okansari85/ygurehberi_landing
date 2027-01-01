@@ -1,0 +1,1035 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Anahtar yuvaya girdi. Ama asansörler itfaiyenin kontrolüne geçmedi."
+    },
+    {
+      "tip": "p",
+      "metin": "14 Haziran 2017’de Londra’daki Grenfell Kulesi’nde yangın çıktı; 72 kişi hayatını kaybetti. İlk gelen ekip asansörlerin kontrolünü almak istedi, ama anahtar düzeneği çalıştırmadı. Asansörler sıradan birer asansör gibi katlarda durmaya devam etti."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/023-1.webp",
+      "aciklama": "İki itfaiyeci asansörlerin önünde; aradaki itfaiye anahtarı yuvasının üstü çarpılı, asansörler katlarda durmaya devam ediyor. Temsilî teknik çizimdir; binanın gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 661
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Duvara bakan kişi",
+          "metin": "“İtfaiye anahtarı” yazısını görür, asansörün itfaiyeye hazır olduğunu düşünür."
+        },
+        {
+          "baslik": "Erişimi inceleyen uzman",
+          "metin": "Anahtarın bu yuvaya uyup uymadığını ve en son ne zaman denendiğini sorar."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "İtfaiye bir binaya geldiğinde yolu, asansörü ve kat bilgisini gerçekten kullanabilir mi?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilgiler, Birleşik Krallık’taki kamu soruşturmasının 2019 ve 2024 tarihli resmî raporlarından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "14 Haziran 2017, Grenfell Kulesi (Londra)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "00.54 – Yangın ihbar edildi",
+          "metin": "Yangın, 4. kattaki bir dairenin mutfağında başlamıştı."
+        },
+        {
+          "baslik": "00.59 – İlk itfaiyeciler binaya ulaştı",
+          "metin": "Binada tek merdiven ve iki asansör vardı."
+        },
+        {
+          "baslik": "İlk dakikalar – Asansörlerin kontrolü alınamadı",
+          "metin": "Anahtar yuvaya girdi, ama düzeneği çalıştırmadı."
+        },
+        {
+          "baslik": "Gece boyunca – Katlar kolayca ayırt edilemedi",
+          "metin": "Merdivendeki kat numaraları, tadilatta eklenen katları göstermiyordu."
+        },
+        {
+          "baslik": "08.00 dolayı – Kat planları itfaiyenin eline geçti",
+          "metin": "Planlar binada da itfaiyenin veri tabanında da bulunmuyordu."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangının sonucu",
+      "metin": "Yangın dış cepheden hızla yayıldı ve 72 kişi hayatını kaybetti. Bu vakayı, itfaiyenin işini zorlaştıran eksikler başka binalarda kalmasın diye inceliyoruz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu çalışmanın konusu",
+      "metin": "Yangının büyümesinde dış cephe kaplaması belirleyici oldu. Biz bu vakada yalnız itfaiyenin binaya ve katlara ulaşmasını ele alıyoruz."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: yazı var, işlev yok"
+    },
+    {
+      "tip": "p",
+      "metin": "Duvarda itfaiye anahtarının yuvası vardı. Ama bir yuvanın bulunması, asansörün itfaiyeye geçeceğini göstermiyordu."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Parça",
+        "Beklenen",
+        "O gece"
+      ],
+      "satirlar": [
+        [
+          "Zemin kattaki yuva",
+          "Ekip anahtarla asansörü kontrol eder.",
+          "Anahtar düzeneği çalıştırmadı."
+        ],
+        [
+          "2. kattaki yuva",
+          "Aynı işi o kattan yapar.",
+          "Yangından sonraki incelemede kablosunun bağlı olmadığı görüldü."
+        ],
+        [
+          "Kat numaraları",
+          "Ekip hangi katta olduğunu bilir.",
+          "Tadilatta eklenen katları göstermiyordu."
+        ],
+        [
+          "Kat planları",
+          "Ekip dairelerin yerini önceden öğrenir.",
+          "Saat 08.00 dolayına kadar bulunamadı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Asansörün adı ne diyordu?",
+      "metin": "Kayıtlarda asansörler “itfaiye asansörü” olarak geçiyordu. Uzman raporuna göre ise bu asansörler, günümüz standardındaki itfaiye asansörünün koşullarını taşımıyordu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bunun sonucu ne oldu?",
+      "metin": "Ekipler asansörü, kontrolünü almadan, sıradan bir asansör gibi kullanarak 2. kata çıktı. Kaçmak için asansöre binenler de oldu; bazıları hayatını kaybetti."
+    },
+    {
+      "tip": "not",
+      "etiket": "Yazıdan işleve geçmek",
+      "metin": "İtfaiye için konan her parçaya iki soru sorulur: Yerinde mi? Gerçekten çalışıyor mu?"
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrolün alınamadığı kesin. Nedeni için soruşturma “en olası” açıklamayı veriyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporda yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kontrol alınamadı.",
+        "En olası neden, uymayan anahtardı.",
+        "Yuva gereken ilgiyi görmemişti."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yuva ile anahtar birlikte denenmelidir.",
+        "Kablosu bağlı olmayan yuva işe yaramaz."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İtfaiye düzenekleri düzenli denenir.",
+        "Deneme yazılı kayda geçer."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kesinleşmeyen bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "O gece kullanılan anahtarın tam olarak hangisi olduğu",
+        "Yuvadaki kirin ve eğilmenin ne zaman oluştuğu",
+        "Kontrol alınabilseydi sonucun ne kadar değişeceği"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yuva neden ayrıca incelendi?",
+      "metin": "Yangından sonra yuvanın içinde toz ve harç parçaları, metal parçalarında da eğilme bulundu. Soruşturma yine de bakım eksikliğinin neden olduğunun gösterilemediğini yazdı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun yalnız bu binada mıydı?",
+      "metin": "Ülkede satılan anahtarların ve yuvaların ölçüleri birbirini tutmuyordu. Rapora göre ilk denenen anahtarın uyması büyük ölçüde şansa kalmıştı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Çalışmanın sınırı",
+      "metin": "Bu çalışma raporlardaki bilgileri eğitim amacıyla aktarır; hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "itfaiye-anahtari-ne-ise-yarar",
+      "metin": "İtfaiye anahtarı ne işe yarar?"
+    },
+    {
+      "tip": "p",
+      "metin": "İtfaiyeci anahtarı çevirdiğinde asansör çağrılara yanıt vermeyi bırakır ve yalnız ekibe hizmet eder."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/023-2.webp",
+      "aciklama": "Dört adım: 1 asansörde bina sakinleri, 2 itfaiye anahtarının yuvası, 3 aşağı inen boş asansör, 4 asansörü kullanan itfaiyeci. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 461
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Ne olur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Normal kullanım",
+          "Asansör her kattan gelen çağrıya gider."
+        ],
+        [
+          "2",
+          "Anahtar çevrilir",
+          "İtfaiyeci, giriş katındaki yuvada anahtarı çevirir."
+        ],
+        [
+          "3",
+          "Asansör iner",
+          "Kabin katlarda durmadan giriş katına gelir, kapısı açık bekler."
+        ],
+        [
+          "4",
+          "Ekip kullanır",
+          "Asansör yalnız kabindeki ekibin komutuyla çalışır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden bu kadar önemlidir?",
+      "metin": "Yüksek bir binada ekip; hortum, tüp ve kurtarma malzemesiyle yukarı çıkar. Asansör çalışmazsa bu yük merdivenden taşınır, müdahale gecikir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Anahtar çalışmazsa kim tehlikededir?",
+      "metin": "Bina sakinleri yangında asansöre binmemelidir. Kabin dumanlı bir katta durabilir veya kapısı orada açılabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "İki asansör aynı şey midir?",
+      "metin": "Genel asansör, yangın uyarısında belirlenen kata gidip bekler. Acil durum (itfaiyeci) asansörü ise yangın sürerken ekibin kullanması için ayrıca korunur ve jeneratörle beslenir."
+    },
+    {
+      "tip": "h2",
+      "id": "anahtar-neden-uymadi",
+      "metin": "Anahtar neden uymadı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Soruşturma farklı anahtarları aynı yuvada denedi. Birbirine benzeyen anahtarlar aynı sonucu vermedi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/023-3.webp",
+      "aciklama": "Solda ucu yuvaya uyan anahtar, sağda ucu yuvaya göre büyük olan ve girmeyen anahtar. Temsilî teknik çizim; gerçek anahtarın ölçüsünü göstermez.",
+      "genislik": 1600,
+      "yukseklik": 461
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Durum",
+        "Ne olur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Uyan anahtar",
+          "Ucu yuvaya tam girer ve düzeneği çevirir."
+        ],
+        [
+          "2",
+          "Uymayan anahtar",
+          "Ucu yuvaya göre büyük veya küçüktür. Girse de düzeneği çalıştırmayabilir, zorlanırsa yuvaya zarar verebilir."
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Soruşturmadaki denemelerden örnekler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bir anahtar yuvaya girdi, ama dönmedi.",
+        "Bir başka anahtar zor girdi; güç uygulanınca çalıştı.",
+        "İnternetten alınan bir anahtar ise yuvaya tam uydu."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Anahtarlar neden farklıydı?",
+      "metin": "Kurumdan yeni anahtar gelmesi dört haftayı bulabiliyordu. Bu yüzden bazı itfaiyeciler anahtarı internetten kendileri alıyordu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Sonra ne yapıldı?",
+      "metin": "Londra İtfaiyesi 2019’da bütün araçlardaki anahtarların tek tek kontrol edilmesini istedi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bizim için çıkarım",
+      "metin": "Binanın asansör yuvası, o bölgedeki itfaiyenin anahtarıyla denenebilir. Bu bir öneridir, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "arac-binaya-nereden-yaklasir",
+      "metin": "Araç binaya nereden yaklaşır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kulenin dört cephesi de itfaiye aracı için aynı ölçüde uygun değildi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/023-4.webp",
+      "aciklama": "67 metre yüksekliğindeki kulenin dört cephesi: 1 kuzeyde çimli yamaç, 2 batıda oyun alanı, 3 doğuda sert zemin ve ağaçlar, 4 güneyde itfaiye aracının durduğu sert zemin. Temsilî teknik çizim; ölçekli plan değildir. Kaynak: 1. aşama raporu, 3.28 ve 6.46. paragraflar.",
+      "genislik": 1600,
+      "yukseklik": 673
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Cephe",
+        "Raporda yazan"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kuzey",
+          "Sert zemin ve araç geçişini engelleyecek kadar dik, çimli bir yamaç"
+        ],
+        [
+          "2",
+          "Batı",
+          "Çocuk oyun alanı"
+        ],
+        [
+          "3",
+          "Doğu",
+          "Binanın hemen yanında sert zemin, ilerisinde ağaçlar"
+        ],
+        [
+          "4",
+          "Güney",
+          "Ana giriş ve tadilatta genişletilen sert zemin"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yollar nasıldı?",
+      "metin": "Binaya kısıtlama olmadan ulaşan tek araç yolu güneydeydi. Öteki yollar yaya alanından veya açılır kapanır direklerin arasından geçiyordu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Çevre düzenlemesi neyi değiştirir?",
+      "metin": "Peyzaj düzenlemesi yapılırken yalnız görünüşe bakılmaz. Ağaç, bank, direk veya yamaç, merdivenli aracın yerini kapatabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "İki ayrı soru",
+      "metin": "Yolun açık olması ile aracın cepheye yeterince yaklaşabilmesi iki ayrı sorudur. İkisi de ayrı ayrı kontrol edilir."
+    },
+    {
+      "tip": "h2",
+      "id": "itfaiye-ilk-dakikalarda-ne-bilmeli",
+      "metin": "İtfaiye ilk dakikalarda ne bilmeli?"
+    },
+    {
+      "tip": "p",
+      "metin": "Ekip binayı ilk kez görüyor olabilir. Soruşturma, gerekli bilgilerin girişte hazır bulunmasını önerdi."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Ekibin sorusu",
+        "Grenfell’de"
+      ],
+      "satirlar": [
+        [
+          "Kat planları",
+          "Daireler ve merdivenler nerede?",
+          "Planlar saat 08.00 dolayında bulundu."
+        ],
+        [
+          "Kat numaraları",
+          "Şu anda hangi kattayım?",
+          "Eklenen katları göstermiyordu."
+        ],
+        [
+          "Asansör bilgisi",
+          "Hangi asansör bana ait, anahtarı hangisi?",
+          "Kontrol alınamadı."
+        ],
+        [
+          "Su bağlantısı",
+          "Aracın hortumu nereye takılacak?",
+          "Ağız, tadilatta binanın dışına alınmıştı."
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Soruşturmanın önerileri"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Güncel kat planları itfaiyeye verilsin, bir örneği binadaki bilgi kutusunda dursun.",
+        "İtfaiyenin kullanacağı asansör ve anahtar düzeneği düzenli olarak denensin.",
+        "Sonuçlar her ay itfaiyeye bildirilsin.",
+        "Kat numaraları, duman ve az ışıkta da görülecek biçimde yazılsın."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Plan eksikliği ne kadar etkiledi?",
+      "metin": "4. kattan yukarıdaki katların düzeni birbirine benziyordu. Bu yüzden plan eksikliği o gece müdahaleyi çok zorlaştırmadı. Rapor, başka bir binada sonucun çok daha ağır olabileceğini yazıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Öneriler nerede geçerli?",
+      "metin": "Bu öneriler Birleşik Krallık içindir. Türkiye’deki kurallar bir sonraki bölümdedir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de yolun açık olmasını ve belirli yapılarda acil durum asansörü bulunmasını ister. Yeni yönetmelik bu yapıların kapsamını genişletiyor."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Acil durum asansörü",
+          "Yapı yüksekliği 51,50 m’yi aşan yapılarda en az bir tane",
+          "Konutta sınır 51,50 m’dir; öteki yapılarda 30,50 m’ye iner. Yataklı sağlık yapılarında her yatay tahliye alanında istenir."
+        ],
+        [
+          "Kontrol kimde?",
+          "Yangında asansörün kontrolü acil durum ekiplerine geçer.",
+          "Kural değişmedi."
+        ],
+        [
+          "Genel asansörler",
+          "Yüksek ve topluma açık yapılarda, uyarı gelince çıkış katına döner ve bekler.",
+          "Otomatik algılaması olan yapılarda istenir. Çıkış katında yangın varsa güvenli başka bir kata gider."
+        ],
+        [
+          "Araç yolu",
+          "İç yol en az 4 m, çıkmaz sokakta en az 8 m olmalıdır.",
+          "İç yol en az 4 m’dir. Kısa çıkmaz yolda en az 6 m, daha uzunlarda manevra alanı istenir."
+        ],
+        [
+          "Cepheye uzaklık",
+          "Aracın son noktasından cepheye en çok 45 m",
+          "Kural sürer; yağmurlama sistemi olan binada iki katına çıkabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "İç yolda itfaiye aracını engelleyen araç veya eşya bulunmamalıdır. Acil durum asansörünün güncel muayene belgesi ön şarttır. Merdiven sahanlıklarında kat numarası bulunmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, itfaiye anahtarının yuvaya uyup uymadığını ayrıca sormaz. YGU deneme kaydını isteyebilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU asansörü kendisi kullanıma almaz. Yolu yürür, anahtar yuvasını bulur ve deneme kaydını okur."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yolu yürü",
+          "metin": "İtfaiye aracı ana yoldan binaya kadar engelsiz gelebilir mi? Park eden araç, direk ve ağaca bak."
+        },
+        {
+          "baslik": "Girişe bak",
+          "metin": "Bahçe kapısı kilitliyse nasıl açılacak? Anahtarın yerini sor."
+        },
+        {
+          "baslik": "Yuvayı bul",
+          "metin": "İtfaiye anahtarının yuvası nerede, hangi asansöre bağlı? Yazısı okunuyor mu?"
+        },
+        {
+          "baslik": "Kaydı oku",
+          "metin": "Anahtar düzeneği en son ne zaman denenmiş? Muayene belgesine bak."
+        },
+        {
+          "baslik": "Katları izle",
+          "metin": "Her sahanlıkta kat numarası var mı? Tadilatta eklenen katı ara."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yoldaki engeli yerini belirterek yazar.",
+        "Yuvanın ve kat numarasının fotoğrafını çeker.",
+        "Deneme kaydı yoksa bunu belirtir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "“Yuva var, asansör hazır” demez.",
+        "Anahtarı zorlayarak denemez.",
+        "Park eden aracı çektirmez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Asansörün yıllık muayenesi yapılmış olabilir. Bu, itfaiye düzeneğinin denendiği anlamına gelmeyebilir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge veya gözlem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı proje",
+          "Hangi asansörün acil durum asansörü olduğunu",
+          "Bugün öyle çalıştığını"
+        ],
+        [
+          "Asansör muayene belgesi",
+          "Denenen bölümlerin o günkü durumunu",
+          "Belgede yazmayan bir düzeneğin denendiğini"
+        ],
+        [
+          "Duvardaki yazı",
+          "Bir yuva bulunduğunu",
+          "Yuvanın kablosunun bağlı olduğunu"
+        ],
+        [
+          "Deneme kaydı",
+          "Anahtarın o gün çalıştığını",
+          "Başka bir anahtarın da uyacağını"
+        ],
+        [
+          "Vaziyet planı",
+          "Yolun tasarlanan genişliğini",
+          "Bugün yola araç park edilmediğini"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Deneme kaydında ne yazmalı?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Satır",
+        "Bilgi"
+      ],
+      "satirlar": [
+        [
+          "Anahtar",
+          "Hangi anahtar kullanıldı, nerede saklanıyor?"
+        ],
+        [
+          "Sonuç",
+          "Asansör çağrıları bıraktı mı, giriş katına geldi mi?"
+        ],
+        [
+          "Kullanım",
+          "Kabinden verilen komutla istenen kata gitti mi?"
+        ],
+        [
+          "Kişi ve tarih",
+          "Deneyen yetkilinin adı, tarih ve imza"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeyi okurken",
+      "metin": "Muayene belgesinde “itfaiye çalışması denendi” gibi bir satır ara. Böyle bir satır yoksa sonucu var sayma, sor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeler birlikte okunur",
+      "metin": "Proje asansörün türünü, belge bakımını, deneme kaydı da işlevini anlatır. Üçü birlikte okunur."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“İtfaiye erişimi kötü” cümlesi yeterli değildir. Nerede, neyin engellediği yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Park edilen araçlar (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Binanın kuzeyindeki iç yola iki sıra araç park etmiş. Ortada yalnız bir otomobilin geçebileceği kadar boşluk var.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "İtfaiye aracı B blok girişine ulaşamaz. Yönetime aynı gün bildirildi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "İç ulaşım yolunda itfaiye aracını engelleyen araç veya engel bulunmamalıdır (EK-6, Bina İç Ulaşım Yolları, 1. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yolun iki ucundan fotoğraf, vaziyet planında işaretli bölüm, saat",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Deneme kaydı olmayan yuva (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Giriş katında “itfaiye” yazılı bir anahtar yuvası var. Görevli anahtarın yerini bilmiyor. Muayene belgesinde bu düzeneğe ait satır yok.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Asansörün itfaiye kontrolüne geçip geçmediği bilinmiyor. Yetkili firmanın deneme kaydı yönetimden istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Acil durum asansörünün uygun olduğunu gösteren güncel muayene belgesine bakılır (EK-6, Ön Şartlar, 4-a).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yuvanın fotoğrafı, muayene belgesinin kopyası, istek yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte “asansör çalışmıyor” denmiyor. Çalıştığını gösteren kayıt bulunmadığı yazılıyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Grenfell Kulesi ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "erisimi-hazir-tutmak",
+      "metin": "Sonraki süreç: erişimi hazır tutmak"
+    },
+    {
+      "tip": "p",
+      "metin": "Aracı bir kez çektirmek veya anahtarı bir kez denemek yetmez. Düzenli tekrar gerekir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Aç",
+          "metin": "Yoldaki engel kaldırılır, yer işaretlenir."
+        },
+        {
+          "baslik": "Eşleştir",
+          "metin": "Anahtar ve yuva birlikte denenir."
+        },
+        {
+          "baslik": "Hazırla",
+          "metin": "Kat planı ve asansör bilgisi girişe konur."
+        },
+        {
+          "baslik": "İşaretle",
+          "metin": "Her sahanlığa kat numarası yazılır."
+        },
+        {
+          "baslik": "Tekrarla",
+          "metin": "Denemeler takvime bağlanır, kaydedilir."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Asansörün bakımı düzenli yapılıyor.”",
+          "İtfaiye anahtarı da bu bakımda deneniyor mu?"
+        ],
+        [
+          "“Anahtar güvenlikte duruyor.”",
+          "Gece görevlisi yerini biliyor mu, yuvaya uyuyor mu?"
+        ],
+        [
+          "“Yola yalnız misafirler park ediyor.”",
+          "Yangın misafir varken çıkarsa araç nereden geçecek?"
+        ],
+        [
+          "“Planlar yönetim ofisinde.”",
+          "Ofis gece kilitliyken itfaiye planı nasıl alacak?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun baştan nasıl önlenir?",
+      "metin": "Yönetim, yerel itfaiyeyi binayı tanıma gezisine davet edebilir. Anahtar, yol ve planlar o gün birlikte görülür. Bu bir öneridir, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-bina",
+      "metin": "Sen YGU olsaydın? Dört bina"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört binada itfaiye erişimiyle ilgili bilgiler aşağıda. Hangi binalarda itfaiye yolu veya asansörü bugün kullanamaz?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/023-5.webp",
+      "aciklama": "Dört bina: 1 ofis kulesi, 60 m; anahtar her ay deneniyor, kaydı var; yol 4 m, açık. 2 konut, 68 m; anahtar var, hiç denenmemiş; yol açık. 3 hastane; asansör belgesi güncel; yolda araçlar park etmiş, 2,5 m kalmış. 4 otel, 40 m; anahtar kayıp, yuva boyayla kapanmış; yol açık. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 691
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 3. Çünkü yolu kapalı olan tek bina o.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "3 ve 4. Çünkü birinde yol, birinde anahtar yuvası kapalı.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "2, 3 ve 4. Çünkü üçünde de bir eksik var.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü hepsinde asansör var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "4 numaralı binada anahtar kayıp, yuva da boyayla kapanmış. Ekip asansörün kontrolünü alamaz."
+        ],
+        [
+          "C neden yanlış?",
+          "2 numaralı binada düzenek çalışabilir de çalışmayabilir de. Burada “bilinmiyor” demek gerekir."
+        ],
+        [
+          "D neden yanlış?",
+          "Asansörün bulunması, itfaiyenin onu kontrol edebileceğini göstermez."
+        ],
+        [
+          "B neden doğru?",
+          "Kesin engeli, bilinmeyen durumdan ayırır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Üç soruyu sırayla sor: Araç gelebilir mi? Anahtar çalışır mı? Ekip hangi katta olduğunu bilir mi? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-yeni-anahtar",
+      "metin": "Sen YGU olsaydın? Yeni anahtar"
+    },
+    {
+      "tip": "p",
+      "metin": "22 katlı bir konutta periyodik kontrol yapıyorsun. Yönetici, itfaiye anahtarını kaybettiklerini ve internetten yenisini aldıklarını söylüyor. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Yeni anahtar yuvanın yanındaki kutuda duruyor.",
+          "Bugün kendin gördün."
+        ],
+        [
+          "2",
+          "Asansörün muayene belgesi güncel; anahtar değişmeden önce düzenlenmiş.",
+          "Belgeden okudun."
+        ],
+        [
+          "3",
+          "Yeni anahtarla deneme yapılmamış.",
+          "Bugün yöneticiden duydun."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazarım. Anahtar yerinde, belge güncel.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Anahtarı yuvaya sokar, dönmezse biraz zorlarım.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Belgenin eski anahtara ait olduğunu yazar, yetkili firmanın yeni anahtarla denemesini isterim.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Binayı boşaltmalarını isterim.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Belge, yeni anahtarın yuvaya uyduğunu göstermez."
+        ],
+        [
+          "B neden yanlış?",
+          "Uymayan anahtar zorlanırsa yuva bozulabilir. Denemeyi yetkili firma yapar."
+        ],
+        [
+          "D neden yanlış?",
+          "Böyle bir karar YGU’nun yetkisinde değildir ve eldeki bilgi bunu gerektirmez."
+        ],
+        [
+          "C neden doğru?",
+          "Değişen parçayı fark eder ve eksik denemeyi doğru kişiden ister."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir parça değiştiğinde eski belge yeni parçayı anlatmaz. “Bu parçayla denendi mi?” diye sor."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Yuvanın ve yazının bulunması yetmez. Yol, anahtar ve kat bilgisi önceden denenir.",
+      "vurgu": "İtfaiye için konan düzenek, itfaiyenin elinde çalışmalıdır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İtfaiye aracının yolunu ana yoldan girişe kadar yürü.",
+        "Asansör anahtarının deneme kaydını iste.",
+        "“İtfaiye asansörü” yazısını projeyle karşılaştır.",
+        "Merdiven sahanlıklarında kat numarasını kontrol et.",
+        "Kat planının gece de ulaşılabilir olup olmadığını sor."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Grenfell Kulesi Kamu Soruşturması, 1. aşama raporu, Ekim 2019: 2.22, 3.9–3.28, 6.39–6.46, 33.12–33.27 ve 34.11. paragraflar (gov.uk)."
+    },
+    {
+      "metin": "Grenfell Kulesi Kamu Soruşturması, 2. aşama raporu, 3. cilt, Eylül 2024: 44.42–44.61. paragraflar (gov.uk)."
+    },
+    {
+      "metin": "Soruşturma için hazırlanan uzman raporu, Ek L: asansörler (grenfelltowerinquiry.org.uk)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 22, 62 ve 63. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 22, 62, 63 ve 74. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Ön Şartlar 4-a; Bina İç Ulaşım Yolları 1; Kaçış Yolu Kapıları 11."
+    }
+  ],
+  "not": "Bu vaka, yayımlanmış soruşturma raporlarına dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 01.01.2027."
+}

@@ -1,0 +1,1029 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "İtfaiye hatta su bastı. Su, hortumlar yerine bodruma aktı."
+    },
+    {
+      "tip": "p",
+      "metin": "18 Ağustos 2007’de New York’ta, sökülmekte olan yüksek bir binanın 17. katında yangın çıktı. Yangın suyu borusunun bir bölümü bodrumda yoktu. Ekipler üst katlara ancak bir saatten uzun süre sonra su ulaştırabildi. İki itfaiyeci hayatını kaybetti."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/021-1.webp",
+      "aciklama": "İtfaiye aracının bastığı su, bodrumda borunun eksik olduğu yerden akıyor; üst katlardaki hortuma ulaşmıyor. Temsilî teknik çizimdir; binanın gerçek planını ve kat sayısını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 718
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Dışarıdan bakan kişi",
+          "metin": "Duvarda su verme ağzını görür, hattın çalıştığını düşünür."
+        },
+        {
+          "baslik": "Hattı izleyen uzman",
+          "metin": "Borunun bodrumdan en üst kata kadar kesintisiz olup olmadığına bakar."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Yangın suyu borusunun gerçekten baştan sona bağlı olduğunu nasıl anlarız?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilgiler, ABD Ulusal İş Güvenliği ve Sağlığı Enstitüsünün (NIOSH) 5 Ağustos 2010 tarihli resmî inceleme raporundan alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "18 Ağustos 2007, 130 Liberty Street (New York)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "15.36 – Yangın ihbar edildi",
+          "metin": "Yangın, 17. kattaki arındırma ve duş bölümünün yanında başlamıştı."
+        },
+        {
+          "baslik": "15.43 – Hatta dışarıdan su basılmaya başlandı",
+          "metin": "Su yukarı çıkmadı, borunun eksik olduğu yerden bodruma aktı."
+        },
+        {
+          "baslik": "15.59 – Ekiplere “hat çalışıyor” bilgisi verildi",
+          "metin": "Bilgiyi bina teknik sorumlusu vermişti. Bilgi doğru değildi."
+        },
+        {
+          "baslik": "16.07 – 16. kattaki çıkış kuru bulundu",
+          "metin": "Ekipler dışarıdan hortum çekmeye karar verdi."
+        },
+        {
+          "baslik": "16.44 – Dışarıdan çekilen hortuma su verildi",
+          "metin": "Hortum, binanın dış cephesinden yukarı çıkarılmıştı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangının sonucu",
+      "metin": "İki itfaiyeci hayatını kaybetti, 115 itfaiyeci yaralandı. Bu vakayı, aynı eksik bir daha yaşanmasın diye inceliyoruz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangın nasıl başladı?",
+      "metin": "İtfaiyenin incelemesine göre yangını, söndürülmeden atılan bir sigara başlattı."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: eksik boru"
+    },
+    {
+      "tip": "p",
+      "metin": "Binada yangın suyu hattı vardı. Ama hattın dış ağızdan kolona giden bölümünde boru parçaları yoktu."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Parça",
+        "Hattın düzeni",
+        "Yangın günü"
+      ],
+      "satirlar": [
+        [
+          "Su verme ağızları",
+          "Binanın her cephesinde bir ağız",
+          "Bir cephedeki ağız sökülmüştü"
+        ],
+        [
+          "Bodrumdaki boru",
+          "Ağızları kolonlara bağlar",
+          "Bazı parçalar yoktu"
+        ],
+        [
+          "Merdiven kolonları",
+          "Suyu katlara taşır",
+          "Biri devre dışıydı, ötekinin çıkışları sökülmüş veya kapatılmıştı"
+        ],
+        [
+          "Yangın pompaları",
+          "Hattın basıncını sağlar",
+          "İki pompa da çalışmıyordu"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Neyi karşılaştırıyoruz?",
+      "metin": "Raporda binanın onaylı projesi yer almıyor. Bu yüzden “projeye aykırıydı” demiyoruz. Karşılaştırdığımız şey, hattın çalışması için gereken düzen ile o günkü durumdur."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bina neden sökülüyordu?",
+      "metin": "Bina 11 Eylül 2001’de ağır hasar görmüştü. Asbest temizliği ve kat kat söküm aynı anda sürüyordu; 40 katlı bina 26 kata inmişti. Yağmurlama sistemi de 2001’den beri devre dışıydı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Fark ne zaman büyür?",
+      "metin": "Söküm veya tadilat başlayınca proje değişmez, ama saha her gün değişir. Yangın suyu hattı her değişiklikten sonra yeniden izlenmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Borunun eksik olduğunu biliyoruz. Ama raporda onu kimin ve ne zaman söktüğü yazmıyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporda yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bodrumda boru parçaları eksikti.",
+        "Hiçbir ağızdan su verilemiyordu.",
+        "Ekiplere yanlış bilgi verildi."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tek bir eksik parça bütün hattı susuz bırakır.",
+        "Sağlam görünen ağız, hattı kanıtlamaz."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Hat uçtan uca izlenir.",
+        "“Çalışıyor” sözü denemeyle doğrulanır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporda bulunmayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Borunun hangi tarihte ve kimin kararıyla söküldüğü",
+        "Eksik bölümün uzunluğu",
+        "Hattın en son ne zaman denendiği",
+        "Yangın algılama sisteminin o günkü durumu"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Rapor neden her soruyu yanıtlamıyor?",
+      "metin": "Dava sürdüğü için NIOSH uzmanı binaya giremedi ve söküm çalışanlarıyla görüşemedi. Rapor bu sınırı açıkça yazıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tek neden boru muydu?",
+      "metin": "Raporda yangının sonucu tek bir nedene bağlanmıyor. Geç ihbar, kapatılmış merdivenler ve karmaşık kat düzeni de etkili oldu. Bu çalışma hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "su-hortuma-nasil-ulasir",
+      "metin": "Su hortuma nasıl ulaşır?"
+    },
+    {
+      "tip": "p",
+      "metin": "İtfaiye aracının bastığı su, hortuma gelene kadar dört halkadan geçer. Bir halka eksikse su yukarı çıkmaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/021-2.webp",
+      "aciklama": "Suyun geçtiği dört halka: 1 su verme ağzı, 2 bodrum borusu, 3 kolon, 4 kat çıkışı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Halka",
+        "Ne işe yarar?",
+        "Hangi soru sorulur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Su verme ağzı",
+          "İtfaiye aracının hortumu buraya bağlanır.",
+          "Kapağı yerinde mi, önü boş mu?"
+        ],
+        [
+          "2",
+          "Bodrum borusu",
+          "Suyu ağızdan kolona taşır.",
+          "Boru baştan sona görünüyor mu?"
+        ],
+        [
+          "3",
+          "Kolon",
+          "Suyu katlara çıkarır.",
+          "Her katta devam ediyor mu?"
+        ],
+        [
+          "4",
+          "Kat çıkışı",
+          "İtfaiyeci hortumunu buraya bağlar.",
+          "Vana ve rakor yerinde mi?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Hangi halka kopmuştu?",
+      "metin": "New York’taki binada eksik olan halka ikincisiydi. Dışarıdaki ağız ve bir merdivendeki kolon yerinde duruyordu."
+    },
+    {
+      "tip": "not",
+      "etiket": "En kolay unutulan bölüm",
+      "metin": "Bodrum borusu çoğu zaman otoparkın, deponun veya teknik odanın tavanından geçer. Burada çalışanlar onu sıradan bir su borusu sanabilir. Borunun üzerindeki “yangın suyu” yazısı bu yüzden önemlidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Su akıyorsa hat sağlam mıdır?",
+      "metin": "Söküm sırasında hat, bazı katlara yalnız bahçe hortumu verecek biçimde değiştirilmişti. Bir kattan su akması, itfaiyenin ihtiyacı olan suyun geleceğini göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "su-kacinci-dakikada-geldi",
+      "metin": "Su kaçıncı dakikada geldi?"
+    },
+    {
+      "tip": "p",
+      "metin": "İhbardan, üst katlardaki hortuma su verilmesine kadar 68 dakika geçti."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/021-3.webp",
+      "aciklama": "Zaman çizgisi: 3. dakikada ilk ekip geldi, 23. dakikada “hat çalışıyor” bilgisi verildi, 31. dakikada boru kuru çıktı, 68. dakikada su geldi. İhbardan sonra geçen süre (dakika). Kaynak: NIOSH F2007-37, zaman çizelgesi.",
+      "genislik": 1600,
+      "yukseklik": 341
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "İhbardan sonra",
+        "Ne oldu?"
+      ],
+      "satirlar": [
+        [
+          "3. dakika",
+          "İlk ekip binaya ulaştı. Bir çalışan, ağızdan verilen suyun hatta gitmeyeceğini söyledi."
+        ],
+        [
+          "7. dakika",
+          "Bir araç hatta su basmaya başladı."
+        ],
+        [
+          "23. dakika",
+          "Komuta noktasına hattın çalıştığı bildirildi."
+        ],
+        [
+          "31. dakika",
+          "16. kattaki çıkıştan su gelmediği görüldü."
+        ],
+        [
+          "68. dakika",
+          "Dış cepheden 15. kata çekilen hortuma su verildi."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İki çelişen bilgi",
+      "metin": "Aynı binada iki farklı bilgi verildi: Biri “su gitmez”, öteki “hat çalışıyor” dedi. Yazılı ve güncel bir kayıt olmadığında hangisinin doğru olduğu ancak deneyince anlaşılır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Her dakika neden önemlidir?",
+      "metin": "Üst katlarda su olmadan ilerlemek çok tehlikelidir. Raporun ilk önerilerinden biri, ekiplerin dolu hortum hattı olmadan tehlikeli alanda çalışmamasıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Yedek plan",
+      "metin": "Rapor, binadaki hat çalışmazsa kullanılacak başka bir su yolunun önceden düşünülmesini öneriyor."
+    },
+    {
+      "tip": "h2",
+      "id": "cikis-yollari-da-kapaliydi",
+      "metin": "Çıkış yolları da kapalıydı"
+    },
+    {
+      "tip": "p",
+      "metin": "Su hattı tek sorun değildi. Söküm için alınan önlemler, merdivenleri de kullanılması zor hâle getirmişti."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Durum",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "Merdivenler",
+          "Bazı katlarda ahşap kapaklarla kapatılmıştı.",
+          "Ekipler kapakları keserek geçti."
+        ],
+        [
+          "Kat düzeni",
+          "Asbest temizliği için geçici bölmeler yapılmıştı.",
+          "Dumanda yön bulmak zorlaştı."
+        ],
+        [
+          "Yağmurlama sistemi",
+          "2001’den beri devre dışıydı.",
+          "Yangın kendiliğinden yavaşlatılamadı."
+        ],
+        [
+          "İhbar",
+          "Yangın geç bildirildi.",
+          "Ekipler yangın büyüdükten sonra ulaştı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Eksikler neden birlikte değerlendirilir?",
+      "metin": "Bir binada yağmurlama sistemi, yangın pompası, su hattı ve merdivenler aynı anda yetersizse bir önlemin eksiğini öteki kapatamaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Tadilat ve sökümde sorulacak dört soru"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Bugün hangi yangın güvenliği sistemi devre dışı?",
+        "Hangi merdiven her an kullanılabilir durumda?",
+        "Ekipler suyu hangi ağızdan verecek?",
+        "Bu bilgileri itfaiye biliyor mu?"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İtfaiye binayı tanıyor muydu?",
+      "metin": "Rapor, binada asbest temizliği sürdüğü için yakın tarihte bir ön inceleme gezisi yapılmadığını yazıyor. Zor girilen bina, daha çok bilgi gerektirir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu tablo nasıl okunmalı?",
+      "metin": "Tablodaki “Sonuç” sütunu raporun saydığı etkenleri özetler. Hangi etkenin sonucu ne kadar değiştirdiği raporda ölçülmüyor."
+    },
+    {
+      "tip": "h2",
+      "id": "hat-kesilecekse-ne-yapilir",
+      "metin": "Hat kesilecekse ne yapılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın suyu borusu bazen onarım veya tadilat için gerçekten sökülür. Önemli olan, bunun bilinmesi ve süreli olmasıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/021-4.webp",
+      "aciklama": "Solda sökük boru ve 12.03 – 14.03 tarihli “devre dışı” levhası; sağda kesinti kaydı: hangi sistem, nerede, ne zamana kadar, kime bildirildi. Temsilî teknik çizim; kayıttaki bilgiler örnektir.",
+      "genislik": 1600,
+      "yukseklik": 481
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Ne yapılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Haber ver",
+          "Kesinti başlamadan itfaiyeye, güvenliğe ve bina yönetimine bildirilir."
+        ],
+        [
+          "2",
+          "İşaretle",
+          "Borunun yanına ve su verme ağzına “devre dışı” levhası asılır."
+        ],
+        [
+          "3",
+          "Önlem al",
+          "Korumasız kalan bölümler ek görevliyle denetlenir, yedek su yolu belirlenir."
+        ],
+        [
+          "4",
+          "Geri aç",
+          "Boru takılır, hatta su verilir ve en üst çıkıştan su geldiği görülür."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Raporun önerisi",
+      "metin": "Rapor, devre dışı kalan yangın güvenliği sistemlerinin itfaiyeye bildirilmesi için kent çapında bir bildirim düzeni kurulmasını öneriyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kesinti neden unutulur?",
+      "metin": "Levhası ve bitiş tarihi olmayan bir kesinti kısa sürede unutulur. Yeni gelen ekip, sökük boruyu eskiden beri öyle sanabilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Öneri mi, kural mı?",
+      "metin": "Dört adımın tamamı bu çalışmanın teknik önerisidir. Yönetmelik, devre dışı kalan sistem için ek görevliyle denetimi ve önlemi açıkça ister (bkz. 08)."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de itfaiyenin binaya dışarıdan su basabilmesini ister. Devre dışı kalan sistemler için yazılan kural yeni yönetmelikte genişliyor."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Su verme ağzı",
+          "Yüksek, geniş oturumlu veya uzun cepheli binalarda sulu söndürme sistemine bağlanır. Araç, ağza en çok 18 m yaklaşabilmelidir.",
+          "Sulu söndürme sistemi olan yapılarda ve cephesi 75 m’yi aşan binalarda istenir. 18 m sınırı sürer."
+        ],
+        [
+          "Kat çıkışları",
+          "Yüksek binalarda ve kat alanı 1.000 m²’yi aşan bazı yapılarda korunmuş bölümlere konur.",
+          "Yüksek yapılarda ve herhangi bir katı 1.000 m²’yi aşan binalarda istenir. En az 400 l/dk ve 400 kPa sağlanmalıdır."
+        ],
+        [
+          "Devre dışı kalma",
+          "Kural yalnız yangın uyarı sistemi için yazılmıştır: Ek güvenlik personeliyle denetim yapılır.",
+          "Devre dışı kalan her sistem kısa sürede çalıştırılır; o zamana kadar ek personelle denetlenir, önlem alınır."
+        ],
+        [
+          "Değişiklik",
+          "Bu konuda aynı açıklıkta bir kural bulamadık.",
+          "Güvenlik tedbirlerini etkileyen izinsiz değişiklikten yapı sahibi, kullanıcı veya işletmeci sorumludur."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Su alma ve verme ağızları projedeki yerinde bulunmalı, kapakları takılı, önleri açık olmalıdır. Su verme ağzında çek valf bulunmalı, sistemin güncel muayene belgesi olmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, ağız ile kolon arasındaki borunun kesintisiz olup olmadığını ayrı bir satırda sormaz. YGU hattı projeden izleyebilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU hatta su basmaz, boruyu sökmez. Borunun yolunu projeden izler ve sahada göremediği bölümü yazar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeyi aç",
+          "metin": "Su verme ağzı nerede, boru hangi bodrumdan geçiyor? Yolu renkli kalemle işaretle."
+        },
+        {
+          "baslik": "Ağza bak",
+          "metin": "Kapağı yerinde mi? Önünde araç veya eşya var mı? Üzerindeki yazıyı oku."
+        },
+        {
+          "baslik": "Boruyu izle",
+          "metin": "Bodrumda boru baştan sona görünüyor mu? Kesik uç, kör tapa veya yeni ek ara."
+        },
+        {
+          "baslik": "Katlara çık",
+          "metin": "Her kattaki çıkış projedeki yerinde mi? Vana kolu ve rakor eksik mi?"
+        },
+        {
+          "baslik": "Belgeyi oku",
+          "metin": "Muayene belgesi hangi ağzı ve hangi kolonu kapsıyor? Deneme tarihini not al."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kesik veya sökük boruyu yerini belirterek yazar.",
+        "Göremediği bölümü ayrıca belirtir.",
+        "Muayene belgesinin kapsamını kontrol eder."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "“Ağız var, hat çalışır” demez.",
+        "Hatta su basıp deneme yapmaz.",
+        "Boruyu kimin söktüğünü araştırmaz."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Yangın tesisatı var” sözü, suyun en üst kata ulaştığını göstermez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge veya gözlem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı söndürme projesi",
+          "Borunun geçmesi gereken yolu",
+          "Borunun bugün yerinde olduğunu"
+        ],
+        [
+          "Su verme ağzının fotoğrafı",
+          "Ağzın dışarıda bulunduğunu",
+          "Arkasındaki borunun bağlı olduğunu"
+        ],
+        [
+          "Basınç göstergesi",
+          "Göstergenin bulunduğu noktadaki basıncı",
+          "Kesik bölümün ötesindeki durumu"
+        ],
+        [
+          "Su verme denemesi",
+          "O gün suyun hangi çıkışa ulaştığını",
+          "Sonraki tadilatta borunun sökülmediğini"
+        ],
+        [
+          "Kesinti kaydı",
+          "Hattın ne zaman, nerede kesildiğini",
+          "Yeniden bağlandığını; bunun için ayrı kayıt gerekir"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Su verme denemesinin kaydında ne aranır?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Soru"
+      ],
+      "satirlar": [
+        [
+          "Giriş",
+          "Su hangi ağızdan verildi?"
+        ],
+        [
+          "Çıkış",
+          "Su hangi katta ve hangi merdivende görüldü?"
+        ],
+        [
+          "Değer",
+          "Basınç ve debi ölçüldü mü, kaç çıktı?"
+        ],
+        [
+          "Tarih",
+          "Denemeden sonra tadilat yapıldı mı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaydın tarihi neden önemlidir?",
+      "metin": "Denemeden bir hafta sonra bodrumda tadilat yapıldıysa deneme kaydı eski hattı anlatır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeler birlikte okunur",
+      "metin": "Proje borunun yolunu, deneme suyun geldiğini, kesinti kaydı da bugünkü durumu anlatır. Üçü birlikte okunur."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Yangın hattında sorun var” cümlesi yeterli değildir. Hangi borunun, nerede kesildiği yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Otoparkta sökülmüş boru (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "1. bodrum otoparkında, kuzey cephedeki su verme ağzından gelen boru K-4 kolonundan önce bitiyor. Arada yaklaşık 3 metrelik bölüm yok.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu ağızdan verilen su kolonlara ulaşamaz. Levha ve kesinti kaydı yok. Durum yönetime aynı gün bildirildi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Su alma ve verme ağzı onaylı projesine uygun olmalı, kullanılmasını engelleyen bir olumsuzluk bulunmamalıdır (EK-6, Söndürme Projesi 1-b; İtfaiye Su Alma ve Verme Ağzı, 3. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Borunun iki ucunun fotoğrafı, projede işaretli bölüm, bildirim saati",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Asma tavanın üstünden geçen hat (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Borunun 12 metrelik bölümü kapalı asma tavanın üstünden geçiyor. Kontrol kapağı yok. Muayene belgesinde bu hattın denendiği yazmıyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Borunun kesintisiz olup olmadığı görülemedi. Kontrol kapağı açılması ve deneme kaydı istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Su verme ağzının uygun olduğunu gösteren güncel muayene belgesine bakılır (EK-6, Ön Şartlar, 4-e).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavanın fotoğrafı, belgenin kopyası, istek yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte “boru eksik” denmiyor. Görülmeyen yer için görülmediği yazılıyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; 130 Liberty Street ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "hatti-geri-kazanmak",
+      "metin": "Sonraki süreç: hattı geri kazanmak"
+    },
+    {
+      "tip": "p",
+      "metin": "Boruyu takmak işi bitirmez. Suyun en üst çıkıştan geldiği de gösterilmelidir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Bildir",
+          "metin": "Yönetim, itfaiyeye ve güvenliğe haber verir."
+        },
+        {
+          "baslik": "Önlem al",
+          "metin": "Ek görevli ve yedek su yolu belirlenir."
+        },
+        {
+          "baslik": "Onar",
+          "metin": "Eksik boru projeye göre tamamlanır."
+        },
+        {
+          "baslik": "Dene",
+          "metin": "Su verilir, en üst çıkışta görülür."
+        },
+        {
+          "baslik": "Kapat",
+          "metin": "Deneme kaydı ve fotoğraf dosyaya konur."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Boru yalnız iki gün sökük kalacak.”",
+          "Bu iki günde yangın çıkarsa su nereden verilecek?"
+        ],
+        [
+          "“Hat çalışıyor, geçen yıl denendi.”",
+          "Denemeden sonra bodrumda tadilat yapıldı mı?"
+        ],
+        [
+          "“O boru kullanılmıyordu.”",
+          "Projede bu boru hangi ağza bağlı görünüyor?"
+        ],
+        [
+          "“Ağzın önünü boşalttık.”",
+          "Arkasındaki boruyu en son kim gördü?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun baştan nasıl önlenir?",
+      "metin": "Tadilat sözleşmesine şu koşul eklenebilir: “Yangın borusu, yazılı izin ve bitiş saati olmadan kesilmez.” Bu bir öneridir, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-yangin-hatti",
+      "metin": "Sen YGU olsaydın? Dört yangın hattı"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört binanın yangın suyu hattıyla ilgili bilgiler aşağıda. Hangi bina için “uygun değil” yazarsın?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/021-5.webp",
+      "aciklama": "Dört bina: 1 İş merkezi, boru kesintisiz, son su verme denemesi bu yıl; 2 Otel, boru bodrumda sökük, levha ve kayıt yok; 3 Hastane, boru bodrumda sökük, kayıt var, itfaiyeye bildirilmiş; 4 Alışveriş merkezi, tavan kapalı, boru görülmedi, deneme kaydı yok. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 687
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 2. Çünkü kaydı olmayan tek kesik boru o.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 3. Çünkü ikisinde de boru sökük.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "2, 3 ve 4. Çünkü üçünde de belge veya boru eksik.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü hepsinde hat var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "3. binadaki kayıt, kesintiyi açıklar ve önlem alındığını gösterir. Ama boru bugün sökük olduğu için hat yine çalışmaz."
+        ],
+        [
+          "C neden yanlış?",
+          "4. binada boru görülmedi. Görülmeyen boru için “uygun değil” değil, “kontrol edilemedi” yazılır."
+        ],
+        [
+          "D neden yanlış?",
+          "Hattın bir bölümünün bulunması, suyun katlara ulaşacağını göstermez."
+        ],
+        [
+          "B neden doğru?",
+          "Kaydın varlığı ile hattın çalışmasını birbirinden ayırır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "İki soruyu ayrı ayrı sor: Hat bugün çalışır mı? Kesinti biliniyor mu? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-hat-calisiyor",
+      "metin": "Sen YGU olsaydın? “Hat çalışıyor”"
+    },
+    {
+      "tip": "p",
+      "metin": "Tadilatı yeni biten bir iş merkezinde periyodik kontrol yapıyorsun. Teknik sorumlu “Yangın hattı çalışıyor” diyor. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Bodrumda 6 metre yeni boru var; rengi ve ek yerleri farklı.",
+          "Bugün kendin gördün."
+        ],
+        [
+          "2",
+          "Su verme denemesi 11 ay önce yapılmış. Tadilat 3 ay önce bitmiş.",
+          "Belgeden okudun."
+        ],
+        [
+          "3",
+          "Teknik sorumlu, yeni borudan sonra deneme yapılmadığını söylüyor.",
+          "Bugün kendisinden duydun."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazarım. Boru yenilenmiş, daha sağlamdır.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun değil” yazarım. Yeni boru projeye aykırıdır.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Gördüğümü yazar, denemenin tadilattan önceye ait olduğunu belirtir, yeni deneme kaydı isterim.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hatta su verip sonucu kendim görürüm.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Borunun yeni olması, iki ucunun da doğru bağlandığını göstermez."
+        ],
+        [
+          "B neden yanlış?",
+          "Elindeki bilgiler projeye aykırılığı göstermiyor. Yalnız güncel deneme eksik."
+        ],
+        [
+          "D neden yanlış?",
+          "Hatta su basmak YGU’nun işi değildir; yetkili firma yapar."
+        ],
+        [
+          "C neden doğru?",
+          "Belgenin hangi güne ait olduğunu gösterir ve eksik kanıtı ister."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir deneme kaydı gördüğünde hemen şunu sor: “Bu tarihten sonra ne değişti?”"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Boru, en üst kata kadar kesintisiz olmalıdır. Bunu ancak boruyu izlemek ve denemek gösterir.",
+      "vurgu": "Dışarıdaki ağız yetmez."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangın suyu borusunu ağızdan kolona kadar izle.",
+        "Denemeden sonra tadilat yapılıp yapılmadığını sor.",
+        "Kesik hatta levha, kayıt ve bitiş tarihi ara.",
+        "Devre dışı kalan sistemin itfaiyeye bildirilmesini öner.",
+        "“Çalışıyor” sözünü kanıt yerine koyma."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "ABD Ulusal İş Güvenliği ve Sağlığı Enstitüsü (NIOSH), F2007-37 sayılı inceleme raporu, 05.08.2010: s. 3, 5–14, 18–22, 28 ve 39–44 (stacks.cdc.gov/view/cdc/163545)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 74, 94 ve 97."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 5, 6, 96 ve 99. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Ön Şartlar 4-d ve 4-e; Söndürme Projesi 1-b; İtfaiye Su Alma ve Verme Ağzı 1–3."
+    }
+  ],
+  "not": "Bu vaka, yayımlanmış bir resmî rapora dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 01.01.2027."
+}

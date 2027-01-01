@@ -1,0 +1,1016 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Kapı raporu hazırdı. Üçüncü katın kapıları raporda yoktu."
+    },
+    {
+      "tip": "p",
+      "metin": "ABD’nin Pennsylvania eyaletindeki bir hastanede 107 yangın kapısı bulunuyor. Denetçiler Ocak 2026’da yıllık kapı raporunu inceledi. Rapor kapıların çoğunu kapsıyordu, ama üçüncü kattaki ve çatı katındaki yangın kapıları listede yer almıyordu."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/018-1.webp",
+      "aciklama": "Alt katlardaki kapılar rapora girmiş; üçüncü kat ile çatı katındaki kapılarda soru işareti var. Temsilî teknik çizimdir; hastanenin gerçek planını ve kapı sayısını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 694
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Rapora bakan kişi",
+          "metin": "Sonuçları görür, bütün binanın kontrol edildiğini düşünür."
+        },
+        {
+          "baslik": "Listeyi karşılaştıran kişi",
+          "metin": "Önce şunu sorar: Bu raporda hangi kapılar yok?"
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Bir kapı raporunun binadaki bütün yangın kapılarını kapsadığını nasıl anlarız?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vakada bir yangın yok. Bilgiler, Pennsylvania Sağlık Bakanlığının Sharon Regional hastanesi için yayımladığı denetim kayıtlarından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "2023–2026, Sharon, Pennsylvania (ABD)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Mayıs 2023 – Bütün kapıları kapsayan son kontrol yapıldı",
+          "metin": "Raporda 23 eksiklik vardı. Bunların giderildiğini gösteren bir belge bulunamadı."
+        },
+        {
+          "baslik": "2024–2025 – Düzenli kontrol kaydı sunulamadı",
+          "metin": "Yangın kapılarının her yıl kontrol edilmesi gerekiyordu."
+        },
+        {
+          "baslik": "Şubat 2025 – Alarmda kapanmayan kapılar görüldü",
+          "metin": "Binanın iki bölümünü ayıran yangın kapıları, alarm verildiğinde açık kaldı."
+        },
+        {
+          "baslik": "Ocak 2026 – Yeni rapor incelendi",
+          "metin": "Üçüncü kat ile çatı katındaki yangın kapıları raporda yoktu."
+        },
+        {
+          "baslik": "Eylül 2026 – Hastane yeniden denetlendi",
+          "metin": "İki eksikliğin de giderilmediği kayda geçti."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Hastane hangi önlemi aldı?",
+      "metin": "Eylül 2026’da, iki bölümü ayıran kapıların mıknatıslı tutucuları sökülmüştü. Böylece kapılar sürekli kapalı duruyordu. Kapsamlı kontrol için de bir firmayla görüşülüyordu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kayıt neyi söylüyor?",
+      "metin": "Kayıtlar kapıların bir yangında işe yaramadığını söylemiyor. Söylenen şudur: Bütün kapıların kontrol edildiği gösterilemedi."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: üç liste"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir binada yangın kapılarının üç ayrı listesi vardır: projedekiler, sahadakiler ve rapordakiler. Üçü aynı olmalıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/018-2.webp",
+      "aciklama": "Proje, saha ve rapor listeleri yan yana: K-03 numaralı kapı projede ve sahada var, raporda yok. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Fark",
+        "Ne anlama gelebilir?"
+      ],
+      "satirlar": [
+        [
+          "Sahada var, raporda yok",
+          "Kapı hiç kontrol edilmemiş olabilir. Bu vakadaki sorun budur."
+        ],
+        [
+          "Sahada var, projede yok",
+          "Kapı sonradan eklenmiş veya değiştirilmiş olabilir."
+        ],
+        [
+          "Projede var, sahada yok",
+          "Kapı sökülmüş veya yeri duvarla kapatılmış olabilir."
+        ],
+        [
+          "Raporda var, sahada yok",
+          "Kapının numarası karışmış veya eski liste kullanılmış olabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İlk bakılacak yer",
+      "metin": "Raporun ilk sayfasında iki sayı aranır: Binada kaç yangın kapısı var? Bu raporda kaç kapı kontrol edildi? Sayılar farklıysa eksik kapıların numaraları istenir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kaç kapı eksikti?",
+      "metin": "Hastanenin onaylı projesi yayımlanmadı. 107 sayısı denetim kaydında geçiyor. Raporda tam olarak kaç kapının eksik olduğu kayıtta yazmıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Raporun hangi katları atladığını biliyoruz. Ama bu kapıların sağlam mı, bozuk mu olduğunu bilmiyoruz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Binada 107 yangın kapısı var.",
+        "Rapor çoğunu kapsıyor.",
+        "Üçüncü kat ve çatı katı eksik."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Listede olmayan kapının durumu bilinmez.",
+        "“Bilinmiyor”, “sağlam” demek değildir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Sonuçtan önce kapsam okunur.",
+        "Kapılar numarayla eşleştirilir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda bulunmayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Rapora girmeyen kapıların sayısı ve numaraları",
+        "Bu kapıların neden atlandığı",
+        "2023’te bulunan 23 eksikliğin hangi kapılarda olduğu",
+        "Alarmda açık kalan kapıların arızasının nedeni"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "2023 raporunda ne vardı?",
+      "metin": "2023 raporundaki eksikliklerden ikisi kayıtta örnek olarak veriliyor: Bazı kasaların yangına dayanma süresi yetersizdi, bazı kapı parçalarında da etiket yoktu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu bilgiler nasıl okunmalı?",
+      "metin": "Kayıt, denetim günlerindeki durumu anlatır. Hastanenin bugünkü hâlini göstermez ve hiçbir kişiye veya kuruluşa kusur yüklemek için kullanılmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-kapilar-kolay-unutulur",
+      "metin": "Hangi kapılar kolay unutulur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı kontrolü genellikle kalabalık koridorlardan başlar. Az kullanılan yerler sona kalır ve bazen hiç yazılmaz."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yer",
+        "Neden unutulur?",
+        "Ne yapılmalı?"
+      ],
+      "satirlar": [
+        [
+          "Çatı katı ve teknik oda",
+          "Buraya yalnız bakım ekibi çıkar.",
+          "Anahtar kimdeyse kontrole o da katılmalıdır."
+        ],
+        [
+          "Kullanılmayan kat",
+          "“Boş” sanılır, listeden çıkarılır.",
+          "Bina içinde kaldıkça kapısı da kontrol edilir."
+        ],
+        [
+          "Tesisat boşluğu kapağı",
+          "Kapı gibi görünmez.",
+          "Projede yangına dayanıklı olarak gösterilmiş olabilir."
+        ],
+        [
+          "Depo ve arşiv",
+          "Kapının önü eşyayla dolar.",
+          "Önü açılmadan kontrol tamamlanmaz."
+        ],
+        [
+          "Tadilat görmüş bölüm",
+          "Kapı numaraları değişir.",
+          "Eski ve yeni numara yan yana yazılır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Az kullanılan kapı neden önemlidir?",
+      "metin": "Üst katlardaki bir yangın kapısı, alttan gelen dumanın son engeli olabilir. Az kullanılması, onu önemsiz yapmaz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kapıları saymanın en güvenli yolu"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "En üst kattan başla, kat kat aşağı in.",
+        "Her kapıyı kat planında işaretle; işaretsiz kapı kalmasın.",
+        "Kilitli bir yer varsa “kontrol edilemedi” diye yaz, boş bırakma."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Hastanede de böyle mi oldu?",
+      "metin": "Tablo genel bir öneridir. Kayıtta hastanenin üçüncü katının ve çatı katının neden atlandığı yazmıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kapi-kendini-nasil-tanitir",
+      "metin": "Kapı kendini nasıl tanıtır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir kapının yangına dayanıklı olduğunu etiketi ve belgesi gösterir. Etiketi olmayan çelik bir kapı, sıradan bir kapı olabilir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/018-3.webp",
+      "aciklama": "Yangın kapısının parçaları: 1 kasa etiketi, 2 kanat etiketi, 3 kapatıcı, 4 kilit ve kol. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 596
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Parça",
+        "Neye bakılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kasa etiketi",
+          "Kasanın dayanma süresi kanatla uyumlu mu? 2023’te bazı kasaların süresi yetersiz bulunmuştu."
+        ],
+        [
+          "2",
+          "Kanat etiketi",
+          "Üretici, seri numarası ve dayanma süresi okunuyor mu? Üzeri boyanmış olabilir."
+        ],
+        [
+          "3",
+          "Kapatıcı",
+          "Kapı bırakılınca kendiliğinden kapanıyor mu?"
+        ],
+        [
+          "4",
+          "Kilit ve kol",
+          "Kilit dili yuvasına tam oturuyor mu?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Hangi numara yazılmalı?",
+      "metin": "Kapı numarası ile etiketteki seri numarası aynı şey değildir. İkisi birlikte yazılırsa kapı değiştirildiğinde fark hemen anlaşılır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Etiket okunmuyorsa",
+      "metin": "Etiketi okunmayan kapı için “dayanıksız” denmez. “Dayanma süresi gösterilemedi” yazılır ve üreticiden veya satın alma belgesinden bilgi istenir."
+    },
+    {
+      "tip": "h2",
+      "id": "acik-duran-kapi",
+      "metin": "Açık duran kapı alarmda kapanmalı"
+    },
+    {
+      "tip": "p",
+      "metin": "Yoğun koridorlarda yangın kapıları mıknatısla açık tutulabilir. Ama alarm verildiğinde mıknatıs kapıyı bırakmalıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/018-4.webp",
+      "aciklama": "Alarm verildiğinde: 1 kapı açık kalır, duman geçer; 2 kapı kapanır, duman tutulur. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Alarm verildiğinde",
+        "Ne olur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kapı açık kalır",
+          "Duman bir bölümden öbürüne geçer. Hastanede iki bölümü ayıran kapılarda bu durum görüldü."
+        ],
+        [
+          "2",
+          "Kapı kapanır",
+          "Duman bir süre tutulur. Hastalar aynı katta güvenli bölüme alınabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Hastanede neden daha önemli?",
+      "metin": "Yatağından kalkamayan bir hasta, merdivenden hızla indirilemez. İlk hedef çoğu zaman aynı kattaki dumansız bölümdür. Bu yüzden iki bölümü ayıran kapı hayati önem taşır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Geçici önlemin iki yüzü",
+      "metin": "Arıza giderilene kadar mıknatısları sökmek, kapıyı sürekli kapalı tutar. Bu, kapıyı takozla açık bırakmaktan çok daha güvenlidir. Ama sedye geçişini zorlaştırır; bu yüzden kapının takozlanmadığı her gün kontrol edilmelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapı raporu bunu gösterir mi?",
+      "metin": "Kapı raporu kanadı, kasayı ve kilidi gösterir. Kapının alarmla kapandığını ise ayrı bir deneme gösterir."
+    },
+    {
+      "tip": "h2",
+      "id": "eski-eksikler-kapandi-mi",
+      "metin": "Eski eksikler kapandı mı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Mayıs 2023 raporunda 23 eksiklik vardı. Üç yıl sonra bile giderildiklerini gösteren bir belge yoktu."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Aşama",
+        "Yeterli kayıt",
+        "Yetersiz kayıt"
+      ],
+      "satirlar": [
+        [
+          "Bulundu",
+          "Kapı numarası, kusur ve tarih",
+          "“Bazı kapılarda sorun var”"
+        ],
+        [
+          "İş verildi",
+          "Onaracak kişi ve son tarih",
+          "“Firmaya söylendi”"
+        ],
+        [
+          "Onarıldı",
+          "Yapılan iş ve değişen parça",
+          "“Yapıldı”"
+        ],
+        [
+          "Yeniden bakıldı",
+          "Aynı kapının ikinci sonucu ve fotoğrafı",
+          "Boş satır"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Bir eksiklik ne zaman kapanır?"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Onarım bittiğinde değil, kapıya yeniden bakıldığında kapanır.",
+        "Yeni sonuç, eski eksikliğin numarasıyla birlikte yazılır.",
+        "Kapı değiştirildiyse yeni etiketin fotoğrafı eklenir."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yeni rapor eski eksiği kapatır mı?",
+      "metin": "Yeni rapor eskisini silmez. 2026 raporunda bir kapı “uygun” görünüyorsa, 2023’teki kusurun nasıl giderildiği yine de gösterilmelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kayıttan bir ayrıntı",
+      "metin": "Eylül 2026’da denetçiye, kapsamlı kontrol için yalnız genel bir fiyat listesi gösterildi. Fiyat listesi, işin sipariş edildiğini veya yapıldığını kanıtlamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Örnekler nereden geliyor?",
+      "metin": "Tablodaki kayıt örnekleri eğitim amacıyla yazıldı; hastanenin belgelerinden alınmadı."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de yangın kapısının dayanımını ve kendiliğinden kapanmasını ister. Kapıların tek tek listelenmesi ise açıkça yazmaz."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Merdiven ve hol kapıları",
+          "Hizmet verdiği kata göre en az 60 veya 90 dakika dayanmalıdır.",
+          "Süreler benzerdir; ayrıca bina yüksekliği de dikkate alınır (15,50 m sınırı)."
+        ],
+        [
+          "Kapanma",
+          "Kapı kendiliğinden kapanan bir düzenekle donatılmalıdır.",
+          "Yangın kapısı, tanımı gereği kendiliğinden kapanan bir kapıdır."
+        ],
+        [
+          "Mıknatıslı tutucu",
+          "Yangında kapanması gereken kapıları açık tutan düzenekler, alarm sistemi tarafından serbest bırakılmalıdır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Onaylı proje",
+          "Projeler onaylandıktan sonra uygulanır.",
+          "Projeye aykırı yapımdan yüklenici ve şantiye şefi; izinsiz değişiklikten yapı sahibi, kullanıcı veya işletmeci sorumludur."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Yangın kapıları projedeki yerinde ve sayıda olmalıdır. Kapı bozulmamış olmalı, boşluk kalmadan kapanmalıdır. Yeni binalarda etiket veya sertifika aranır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Formdaki muayene belgeleri listesinde yangın kapıları ayrıca yer almaz. YGU, kapıların numaralı listesini yönetimden isteyebilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kapıyı yakarak veya sökerek denemez. Projedeki her yangın kapısını sahada bulur, sonra raporla karşılaştırır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeden say",
+          "metin": "Projede kaç yangın kapısı var, hangi katlarda? Kat kat bir liste çıkar."
+        },
+        {
+          "baslik": "Sahada bul",
+          "metin": "Her kapı yerinde mi? Etiketi okunuyor mu? En üst kattan başla."
+        },
+        {
+          "baslik": "Raporla eşleştir",
+          "metin": "Listedeki her kapının raporda bir satırı var mı? Olmayanları kırmızıyla işaretle."
+        },
+        {
+          "baslik": "Eskiyi sor",
+          "metin": "Önceki raporda yazan eksikler giderilmiş mi? Onarım kaydını iste."
+        },
+        {
+          "baslik": "Kapanışı gör",
+          "metin": "Kapı bırakılınca tam kapanıyor mu? Açık tutulan kapıyı not al."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Rapora girmeyen kapıları numarasıyla yazar.",
+        "Kapının kapanmasını gözle görür.",
+        "Okunmayan etiketi fotoğraflar."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Etiketsiz kapıya süre biçmez.",
+        "Kapıyı onarmaz, ayarını değiştirmez.",
+        "Eksik kapıyı “uygun” saymaz."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı raporu, yalnız içinde yazan kapılar için bilgi verir. Listede olmayan kapı hakkında hiçbir şey söylemez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı mimari proje",
+          "Kapının yerini ve istenen dayanma süresini",
+          "Kapının bugün yerinde olduğunu"
+        ],
+        [
+          "Kapının sertifikası",
+          "Aynı tür bir kapının deneyden geçtiğini",
+          "Sahadaki kapının o kapı olduğunu"
+        ],
+        [
+          "Kapıdaki etiket",
+          "Kapının kimliğini ve süresini",
+          "Kapının doğru takıldığını"
+        ],
+        [
+          "Yıllık kapı raporu",
+          "Listelenen kapıların o günkü durumunu",
+          "Listelenmeyen kapıların durumunu"
+        ],
+        [
+          "Fiyat teklifi",
+          "Bir işin konuşulduğunu",
+          "İşin yapıldığını"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kapı listesinde hangi bilgiler bulunmalı?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bölüm",
+        "Ne yazılır?"
+      ],
+      "satirlar": [
+        [
+          "Kimlik",
+          "Kapı numarası, kat, oda adı ve seri numarası"
+        ],
+        [
+          "Beklenen",
+          "Projede yazan dayanma süresi"
+        ],
+        [
+          "Görülen",
+          "Etiket, kapanma, kilit ve bozulma durumu"
+        ],
+        [
+          "Sonuç",
+          "Uygun, uygun değil veya kontrol edilemedi"
+        ],
+        [
+          "Takip",
+          "Eksiklik varsa onarım tarihi ve ikinci bakış"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Toplamı kontrol et",
+      "metin": "“60 kapının 48’i uygun” cümlesinde kalan 12 kapı sorulmalıdır. Uygun değiller mi, yoksa hiç bakılmadı mı? (Sayılar örnektir.)"
+    },
+    {
+      "tip": "not",
+      "etiket": "Boş satır bırakma",
+      "metin": "Kontrol edilemeyen kapı da listede yer almalıdır. Listeden silinen kapı, bir sonraki yıl da unutulur."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Kapı raporu eksik” cümlesi yeterli değildir. Hangi katın, hangi kapılarının eksik olduğu yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Kilitli çatı katı (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede çatı katında dört yangın kapısı var (K-61, K-62, K-63, K-64). Kat kilitliydi, anahtar bulunamadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu kapılar yıllık kapı raporunda da yer almıyor. Durumları bilinmiyor. Yönetimden katın açılacağı bir tarih istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın kapılarının konumu ve sayısı projeye uygun olmalıdır (EK-6, Mimari Kontrol Listesi, 1-b).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede işaretli dört kapı, kilitli girişin fotoğrafı, istek yazısının tarihi",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Alarmda açık kalan kapı (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "2. kat koridorundaki K-27 numaralı kapı mıknatısla açık tutuluyor. Yönetimin sunduğu test kaydına göre kapı alarmda kapanmamış, onarılmamış.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı, yatan hasta bölümünü ameliyathane bölümünden ayırıyor. Onarıma kadar kapının kapalı tutulacağı yazılı olarak bildirildi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapıyı kendiliğinden kapatan düzenek çalışır durumda olmalıdır (EK-6, Kaçış Yolu Kapıları, 6. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Test kaydının kopyası, açık kapının fotoğrafı, kat planı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "Birinci örnekte kapıların bozuk olduğu söylenmiyor. Yazılan şey, durumlarının bilinmediğidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Sharon Regional hastanesiyle ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "listeyi-tamamlamak",
+      "metin": "Sonraki süreç: listeyi tamamlamak"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik kapılar bulunur, kontrol edilir ve aynı listeye eklenir. Ayrı bir kâğıtta kalan bilgi kısa sürede kaybolur."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Eksikleri yaz",
+          "metin": "Raporda olmayan kapılar numarayla çıkarılır."
+        },
+        {
+          "baslik": "Tarih al",
+          "metin": "Kontrolün yapılacağı gün belirlenir."
+        },
+        {
+          "baslik": "Kontrol et",
+          "metin": "Eksik kapılara tek tek bakılır."
+        },
+        {
+          "baslik": "Onar",
+          "metin": "Bulunan kusurlar giderilir."
+        },
+        {
+          "baslik": "Birleştir",
+          "metin": "Sonuçlar tek listede toplanır."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Raporu firma hazırladı, tamdır.”",
+          "Firmaya kaç kapının listesi verildi?"
+        ],
+        [
+          "“Üçüncü kat kullanılmıyor.”",
+          "Yangın o kata ulaşırsa kapılar ne yapacak?"
+        ],
+        [
+          "“Teklif aldık, yapılacak.”",
+          "Sipariş tarihi ve bitiş tarihi nedir?"
+        ],
+        [
+          "“Eski eksikler giderildi.”",
+          "Hangi kapıya, hangi tarihte yeniden bakıldı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun baştan nasıl önlenir?",
+      "metin": "Kontrol sözleşmesine iki sayı yazılmalıdır: binadaki yangın kapısı sayısı ve kontrol edilecek kapı sayısı. Sayılar farklıysa nedeni baştan açıklanır. Bu bir öneridir, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-kapi",
+      "metin": "Sen YGU olsaydın? Dört kapı"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört kapının projede, sahada ve yıllık kapı raporunda bulunup bulunmadığı aşağıda. Hangi kapılar için ek bilgi istersin?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/018-5.webp",
+      "aciklama": "Dört kapının üç listedeki durumu: 1 K-11 projede, sahada ve raporda var; 2 K-12 raporda yok; 3 K-13 yalnız sahada var; 4 K-14 projede ve raporda var, sahada yok. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 687
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 2. Çünkü raporda olmayan bir tek o var.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 3. Çünkü ikisi de raporda yok.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "2, 3 ve 4. Çünkü üçünde de listeler birbirini tutmuyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü rapor zaten hazırlanmış.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "3 numaralı kapı da raporda yok. Üstelik projede de görünmüyor."
+        ],
+        [
+          "B neden eksik?",
+          "4 numaralı kapı raporda var, ama sahada yok. Sökülmüş mü, yoksa numara mı karışmış, sorulmalıdır."
+        ],
+        [
+          "D neden yanlış?",
+          "Raporun hazır olması, bütün kapıları kapsadığını göstermez."
+        ],
+        [
+          "C neden doğru?",
+          "Üç listeyi karşılaştırır ve her farkın nedenini sorar."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Raporu okumadan önce üç listeyi yan yana koy: Proje, saha, rapor. (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-48-kapi-48-satir",
+      "metin": "Sen YGU olsaydın? 48 kapı, 48 satır"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir otelde periyodik kontrol yapıyorsun. Yönetim, yangın kapılarının yıllık raporunu gösteriyor. İlk olarak ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Onaylı projede 48 yangın kapısı var.",
+          "Projeden okudun."
+        ],
+        [
+          "2",
+          "Yıllık raporda da 48 satır var ve hepsi “uygun”.",
+          "Rapordan okudun."
+        ],
+        [
+          "3",
+          "Raporda kapı numarası yok; yalnız “1. kat kapısı, 2. kat kapısı” yazıyor.",
+          "Rapordan okudun."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Sayılar aynı olduğu için bütün kapılara “uygun” yazarım.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Rapor geçersiz deyip kapılara bakmam.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapıları sahada tek tek bulur, satırların hangi kapıya ait olduğunu sorarım.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Rasgele beş kapıya bakar, sonucu hepsine yazarım.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Aynı kapı iki kez yazılmış, başka bir kapı unutulmuş olabilir. Eşit sayı, eşleşme demek değildir."
+        ],
+        [
+          "B neden yanlış?",
+          "Rapor eksik olsa bile kapılar sahada gözle kontrol edilir."
+        ],
+        [
+          "D neden yanlış?",
+          "Görülen beş kapı, öbür 43 kapının durumunu göstermez."
+        ],
+        [
+          "C neden doğru?",
+          "Hem sahayı görür hem de rapordaki her satırı gerçek bir kapıya bağlar."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Sayılar tuttuğunda bile şunu sor: “Bu satır hangi kapı?”"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Önce kapsama, sonra sonuca bakılır.",
+      "vurgu": "Rapor, yalnız içinde yazan kapıları anlatır. Yazmayan kapıların durumu bilinmez."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Binadaki yangın kapılarını projeden say.",
+        "Proje, saha ve rapor listelerini yan yana koy.",
+        "Çatı katını, teknik odayı ve kullanılmayan katı atlama.",
+        "Eski eksikliklerin nasıl giderildiğini gösteren belgeyi iste.",
+        "Görmediğin kapıya “uygun” yazma."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Pennsylvania Sağlık Bakanlığı, Sharon Regional Health System bina güvenliği denetim kayıtları: 04.02.2025, 18.12.2025, 27–29.01.2026 ve 24.09.2026 (sais.health.pa.gov)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 6, 47 ve 82."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 4, 6, 47 ve 83. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Ön Şartlar; Mimari Kontrol Listesi 1-b; Kaçış Yolu Kapıları 6, 13, 14 ve 15."
+    }
+  ],
+  "not": "Bu vaka, resmî denetim kayıtlarına dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 28.12.2026."
+}

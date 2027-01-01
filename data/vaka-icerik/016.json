@@ -1,0 +1,1020 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Raporda yalnız “geçti” veya “kaldı” yazıyordu. Testin nasıl yapıldığı belli değildi."
+    },
+    {
+      "tip": "p",
+      "metin": "2019’da ABD Enerji Bakanlığının denetçileri, Savannah River Tesisi’nde bir binanın yangın alarmı test kayıtlarını okudu. Kayıtlar eksiksizdi, ama her cihazın karşısında yalnız “geçti” veya “kaldı” yazıyordu. Test yöntemi ve kabul sınırı belirtilmemişti."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/016-1.webp",
+      "aciklama": "Alarm test raporunda dedektör, buton, siren ve akünün karşısında yalnız “geçti” yazıyor; büyüteçte üç soru: Nasıl denendi? Kaç ölçüldü? Sınır neydi? Temsilî teknik çizimdir; tesisin gerçek raporunu göstermez.",
+      "genislik": 1600,
+      "yukseklik": 639
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Raporu alan kişi",
+          "metin": "“Geçti” yazısını görür ve alarm sisteminin yangında çalışacağını düşünür."
+        },
+        {
+          "baslik": "Raporu okuyan uzman",
+          "metin": "Cihazın nasıl denendiğini, ne ölçüldüğünü ve sınırın ne olduğunu arar."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Bir alarm raporunda yalnız “geçti” yazıyorsa, bu rapor bize neyi kanıtlar?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vaka bir yangın değil, bir kayıt incelemesidir. Bilgiler, ABD Enerji Bakanlığının Ağustos 2019’da yayımladığı değerlendirme raporundan alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "Nisan–Ağustos 2019, Güney Karolina (ABD)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Tesis – Radyoaktif tuzlu atığı işleyecek bir bina",
+          "metin": "İnceleme sırasında bina henüz işletmeye alınmamıştı, devreye alma çalışmaları sürüyordu."
+        },
+        {
+          "baslik": "Nisan–Mayıs – Denetçiler iki kez sahaya geldi",
+          "metin": "İlk ziyaret 1–4 Nisan, ikinci ziyaret 29 Nisan–2 Mayıs tarihlerinde yapıldı."
+        },
+        {
+          "baslik": "Örnekleme – Alarm testlerine ait iki kayıt dosyası seçildi",
+          "metin": "Testleri, lisanslı bir dış firma yapmıştı."
+        },
+        {
+          "baslik": "Bulgu 1 – Kayıtlarda yalnız “geçti” veya “kaldı” vardı",
+          "metin": "Test yöntemi ve kabul sınırı yazmıyordu."
+        },
+        {
+          "baslik": "Bulgu 2 – Gerilim değerleri kaydedilmemişti",
+          "metin": "Oysa sistemin bazı parçalarında gerilimin ölçülmesi gerekiyordu."
+        },
+        {
+          "baslik": "Ağustos – Rapor yayımlandı",
+          "metin": "Yangın alarmının testi için yazılı bir yöntem bulunmaması, eksiklik olarak kayda geçti."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Tesisin tamamı yetersiz mi bulundu?",
+      "metin": "Rapor, tesisin yangından korunma çalışmalarının genel olarak kuralları karşıladığını da söylüyor. Eksiklik, alarm testinin nasıl yapıldığının ve neye göre kabul edildiğinin yazılmamasıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bir yangın yaşandı mı?",
+      "metin": "Raporda bu binada çıkmış bir yangından, bozuk bir alarm cihazından veya yaralanan bir kişiden söz edilmiyor."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: cihaz, test ve kayıt"
+    },
+    {
+      "tip": "p",
+      "metin": "Onaylı proje cihazın yerini, saha cihazın durumunu gösterir. Cihazın çalıştığını ise ancak iyi yazılmış bir test kaydı gösterebilir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sorulması gereken",
+        "Cevap nerede bulunur?"
+      ],
+      "satirlar": [
+        [
+          "Bu noktada bir cihaz olmalı mı?",
+          "Onaylı algılama projesinde"
+        ],
+        [
+          "Cihaz yerinde ve sağlam mı?",
+          "Sahada, gözle bakarak"
+        ],
+        [
+          "Cihaz nasıl denendi?",
+          "Yalnız test kaydında"
+        ],
+        [
+          "Ölçülen değer neydi, sınır neydi?",
+          "Yalnız test kaydında"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Aynı cihaz için üç ayrı kaynak"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kaynak",
+        "Örnek"
+      ],
+      "satirlar": [
+        [
+          "Projedeki cihaz",
+          "Koridorun ortasında bir duman dedektörü gösterilir."
+        ],
+        [
+          "Sahadaki cihaz",
+          "Dedektör yerindedir, ama toz kapağı hâlâ üzerinde olabilir."
+        ],
+        [
+          "Kayıttaki cihaz",
+          "“Dedektör: geçti” yazar. Hangi dedektörün, hangi yöntemle denendiği belli olmayabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Üç kaynak nasıl birleştirilir?",
+      "metin": "Projedeki numara, cihazın üzerindeki etiket ve kayıttaki satır aynı cihazı göstermelidir. Numaralar eşleşmiyorsa “geçti” yazısının hangi cihaza ait olduğu bilinemez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu örnek tesise mi ait?",
+      "metin": "İkinci tablo eğitim amacıyla hazırlanmış genel bir örnektir. Savannah River’daki cihazların yeri, sayısı ve numaraları raporda yazmıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kayıtların eksiksiz tutulduğunu biliyoruz. Ama testlerin nasıl yapıldığını bilmiyoruz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporda yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Her cihaz için bir sonuç var.",
+        "Yöntem ve kabul sınırı yok.",
+        "Gerilim değerleri yok."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "“Geçti” bir sonuçtur.",
+        "Sonucun değeri, yönteme ve sınıra bağlıdır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Raporun yalnız sonucuna bakılmaz.",
+        "Yöntem, ölçüm ve sınır birlikte aranır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Raporda bulunmayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İki dosyada kaç cihazın denendiği",
+        "“Geçti” yazılan cihazlardan herhangi birinin gerçekte arızalı olup olmadığı",
+        "Testleri yapan firmanın bu değerlendirmeye verdiği cevap",
+        "Dedektörlerin dumanla mı, başka bir yöntemle mi denendiği"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Eksiklik neydi?",
+      "metin": "Tesisi işleten kuruluşun, alarm testi için yazılı bir yöntemi ve kabul sınırı yoktu. Dış firmanın bildirdiği sonuçlara güveniliyordu. Rapor bu durumu eksiklik olarak yazdı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden kesin hüküm vermiyoruz?",
+      "metin": "Yöntemin yazılmaması, testin yapılmadığını veya yanlış yapıldığını göstermez. Yalnızca testin doğrulanamadığını gösterir. Bu yüzden hiçbir kişiye veya kuruluşa kusur yüklenmez."
+    },
+    {
+      "tip": "h2",
+      "id": "dedektor-nasil-denenir",
+      "metin": "Dedektör nasıl denenir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir duman dedektörü en az üç yolla denenebilir. Üçünün sonunda da “geçti” yazılabilir, ama üçü aynı şeyi kanıtlamaz."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/016-2.webp",
+      "aciklama": "Dedektör testinin üç yolu: 1 panelden uyarı, 2 mıknatıs veya test düğmesi, 3 test dumanı. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yöntem",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Panelden uyarı",
+          "Panel ile siren arasındaki bağlantı",
+          "Dedektörün dumanı algılayıp algılamadığı"
+        ],
+        [
+          "2",
+          "Mıknatıs veya test düğmesi",
+          "Dedektörün elektroniği ve panele uyarı göndermesi",
+          "Dumanın dedektörün içine girip giremediği"
+        ],
+        [
+          "3",
+          "Test dumanı",
+          "Dumanın içeri girdiği, algılandığı ve panele iletildiği",
+          "Gerçek bir yangında dumanın dedektöre kaç dakikada ulaşacağı"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yöntem neden önemli?",
+      "metin": "Üzerinde toz kapağı unutulmuş bir dedektör, mıknatısla yapılan denemede uyarı verebilir. Ama kapak dumanın girmesini engellediği için yangında geç uyarı verebilir veya hiç uyarı vermeyebilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Hangi yöntem kullanılmalı?",
+      "metin": "Bunlar genel teknik bilgilerdir. Her cihazın test yöntemi, üreticinin talimatına ve ilgili standarda göre seçilir. Savannah River’da hangi yöntemin kullanıldığı kayıtlarda yazmıyordu."
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-deger-olculur",
+      "metin": "Hangi değer ölçülür?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bazı sonuçlar bakarak verilemez; ölçmek gerekir. Akü ve siren bunun iki açık örneğidir."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/016-3.webp",
+      "aciklama": "Solda akünün gerilimi ölçülüyor; sağda siren sesi, kapalı kapının arkasında yerden 150 cm yükseklikte ölçülüyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Ne?",
+        "Neden ölçülür?"
+      ],
+      "satirlar": [
+        [
+          "Akü",
+          "Elektrik kesildiğinde alarm sistemini akü besler. Akünün yerinde durması yetmez; gerilimi ölçülür ve üreticinin verdiği sınırla karşılaştırılır."
+        ],
+        [
+          "Siren",
+          "Sesin duyulması yetmez. Yönetmeliğe göre ses, yerden 150 cm yükseklikte ölçülür ve ortam sesinden en az 15 dBA yüksek olur."
+        ],
+        [
+          "Uyunan yerler",
+          "Yatak odası gibi uyunan bölümlerde, banyolarda ve duşlarda ses en az 75 dBA olmalıdır. Ölçümün, odanın kapısı kapalıyken de yapılması önerilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Örnek hesap: 60 + 15 = 75",
+      "metin": "Bir büroda ortam sesi 60 dBA ise siren sesinin en az 75 dBA olması gerekir. Raporda ortam sesi yazmıyorsa siren için ölçülen değerin yeterli olup olmadığı anlaşılamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kapalı kapı önerisi nereden geliyor?",
+      "metin": "Kapı kapalıyken ölçme önerisi yönetmelikte yazmaz; çalışmanın teknik önerisidir. Amaç, kişinin uyurken sireni duyup duymayacağını görmektir."
+    },
+    {
+      "tip": "h2",
+      "id": "tek-bir-sayi-neden-yetmez",
+      "metin": "Tek bir sayı neden yetmez?"
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı rapor, kayıtlardaki ikinci bir belirsizliği de gösteriyor. Bu kez konu alarm değil, yer altındaki yangın suyu vanaları."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/016-4.webp",
+      "aciklama": "Solda yangın suyu vanası; sağda tek tur sayısı yazan vana kaydı: Kapatırken mi, açarken mi? Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 426
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Soru",
+        "Rapordaki bilgi"
+      ],
+      "satirlar": [
+        [
+          "Yöntem ne istiyor?",
+          "Vana tamamen kapatılır ve yeniden açılır. İki işlemde de kaç tur döndüğü yazılır."
+        ],
+        [
+          "Neden iki sayı?",
+          "Kapatırken ve açarken sayılan turlar karşılaştırılır. Böylece vananın tam açıldığı anlaşılır."
+        ],
+        [
+          "Kayıtta ne var?",
+          "Yalnız bir sayı var. Bu sayının kapatmaya mı, açmaya mı ait olduğu yazmıyor."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu neden önemli?",
+      "metin": "Tam açılmamış bir vana, yangın sırasında suyun akışını azaltabilir. Kayıttaki tek sayı ise vananın tam açıldığını doğrulamaya yetmez."
+    },
+    {
+      "tip": "not",
+      "etiket": "İki kaydın ortak yönü",
+      "metin": "Alarm kaydında sonuç vardı, yöntem yoktu. Vana kaydında sayı vardı, anlamı yoktu. İki durumda da kaydı okuyan kişi sonucu kendi başına doğrulayamaz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Vanalar kapalı mıydı?",
+      "metin": "Rapor, vanaların kapalı kaldığını söylemiyor. Yalnızca kaydın bunu doğrulamak için yeterli bilgi vermediğini belirtiyor."
+    },
+    {
+      "tip": "h2",
+      "id": "iyi-bir-test-satiri",
+      "metin": "İyi bir test satırı nasıl yazılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "İyi bir kayıt, testi görmeyen birinin de sonucu anlayabilmesini sağlar. Bunun için satırda altı bilgi bulunur."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Zayıf kayıt",
+        "Güçlü kayıt"
+      ],
+      "satirlar": [
+        [
+          "Hangi cihaz?",
+          "Dedektör",
+          "3. kat koridoru, D-314 numaralı duman dedektörü"
+        ],
+        [
+          "Nasıl denendi?",
+          "—",
+          "Üreticinin önerdiği test dumanıyla"
+        ],
+        [
+          "Ne ölçüldü?",
+          "—",
+          "Uyarı 14 saniyede panele ulaştı"
+        ],
+        [
+          "Sınır neydi?",
+          "—",
+          "Test yönteminde en çok 30 saniye"
+        ],
+        [
+          "Sonuç ne?",
+          "Geçti",
+          "Geçti"
+        ],
+        [
+          "Kim, ne zaman?",
+          "Kaşe",
+          "Testi yapanın adı, tarih, saat ve imza"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "“Kaldı” yazan satırda üç bilgi daha aranır"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Arızanın ne olduğu ve hangi bölgeyi etkilediği",
+        "Onarımın ne zaman ve kim tarafından yapıldığı",
+        "Onarımdan sonra cihazın yeniden denendiği ve yeni sonucun ne olduğu"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bütün satırlar aynıysa",
+      "metin": "Bir raporda bütün satırlar aynı saatte, aynı sözlerle ve hiç arıza yazılmadan doldurulmuş olabilir. Bu tek başına yanlış olduğunu göstermez, ama ayrıntılı kaydı istemek için iyi bir nedendir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tablodaki sayılar nereden geliyor?",
+      "metin": "Tablodaki cihaz numarası, süre ve sınır kurgusaldır. Gerçek sınır, üreticinin talimatından ve ilgili standarttan alınır."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de alarm sisteminin ilgili standarda göre test edilmesini ister. Yeni yönetmelik, belgelerin saklanmasını da açıkça düzenler."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Sistemin standardı",
+          "Algılama sistemi ve parçaları TS EN 54’e uygun üretilmeli, tasarlanmalı, kurulmalı ve işletilmelidir.",
+          "Aynı kural TS EN 54 serisi için geçerlidir. Sistemin çalışır hâlde tutulması ve bakımı da açıkça yazılmıştır."
+        ],
+        [
+          "Test ve bakım",
+          "Sistem, ilgili standartlardaki periyodik kontrole, teste ve bakıma tabi tutulur. Sorumluluk bina sahibinde ve yöneticidedir.",
+          "Periyodik muayeneyi yapı sahibi veya sorumluluğu yazılı olarak devralan yönetici ya da işletmeci yaptırır."
+        ],
+        [
+          "Belgeler",
+          "Bu maddede belgelerin saklanmasıyla ilgili bir kural yoktur.",
+          "Muayene belgeleri saklanır ve periyodik kontrolde itfaiyeye veya YGU’ya sunulur."
+        ],
+        [
+          "Muayeneyi yapan",
+          "Bu konuda aynı açıklıkta bir kural bulamadık.",
+          "Muayeneyi standarda uygun yapmayan kişi sorumlu tutulur."
+        ],
+        [
+          "Siren sesi",
+          "Ortam sesinden en az 15 dBA yüksek olmalı, uyunan bölümlerde en az 75 dBA olmalıdır.",
+          "Kural değişmedi."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Algılama ve uyarı sisteminin uygun olduğunu gösteren güncel muayene belgesi ön şarttır. Butonların önü açık olmalı, panelde “Hata”, “Arıza” veya “Devre Dışı” uyarısı bulunmamalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, muayene belgesinin güncel ve uygun olup olmadığını sorar; test yöntemini, ölçülen değeri ve kabul sınırını ayrıca sormaz. YGU bunları belgede arayabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU alarm testini kendisi yapmaz. Yapılmış testin belgesini okur ve belgedeki cihazı sahada bulur."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Tarihe bak",
+          "metin": "Muayene belgesi güncel mi? Binanın tamamını kapsıyor mu? Kapsam dışı bırakılan katları işaretle."
+        },
+        {
+          "baslik": "Yöntemi ara",
+          "metin": "Cihazların nasıl denendiği ve sınırın ne olduğu yazıyor mu? Yazmıyorsa ayrıntılı kaydı iste."
+        },
+        {
+          "baslik": "Cihazı eşleştir",
+          "metin": "Belgeden birkaç satır seç. Aynı numaralı cihazı sahada bul. Projedeki numarayla da karşılaştır."
+        },
+        {
+          "baslik": "Panele bak",
+          "metin": "Arıza veya devre dışı uyarısı var mı? Panel elle kapatılmış mı? Ekranın fotoğrafını çek."
+        },
+        {
+          "baslik": "“Kaldı” satırını izle",
+          "metin": "Arızalı cihaz onarılmış ve yeniden denenmiş mi? Onarım kaydını iste."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Belgenin tarihini ve kapsamını yazar.",
+        "Eksik bilgiyi yönetimden yazılı ister.",
+        "Belgeyi sahadaki cihazla karşılaştırır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dedektöre duman verip test yapmaz.",
+        "Siren sesini veya aküyü ölçmez.",
+        "Eksik kaydı kendisi tamamlamaz."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Rapor var” demek yetmez. Hangi raporun hangi soruyu cevapladığı bilinmelidir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı algılama projesi",
+          "Cihazların yerini ve türünü",
+          "Cihazların bugün çalıştığını"
+        ],
+        [
+          "Kabul testi tutanağı",
+          "Sistemin kurulduğu gün denendiğini",
+          "Sonraki yıllarda bakım yapıldığını"
+        ],
+        [
+          "Bakım sözleşmesi",
+          "Bir firmayla anlaşma yapıldığını",
+          "Testin yapıldığını"
+        ],
+        [
+          "Yalnız “geçti” yazan rapor",
+          "Bir sonuç bildirildiğini",
+          "Yöntemi, ölçülen değeri ve sınırı"
+        ],
+        [
+          "Panelin olay kaydı",
+          "Panele hangi uyarının, ne zaman geldiğini",
+          "Uyarının dumanla mı, mıknatısla mı verildiğini"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Belgeler birbirini nasıl doğrular?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Karşılaştırma",
+        "Neye bakılır?"
+      ],
+      "satirlar": [
+        [
+          "Rapor ile panel kaydı",
+          "Raporda 10 Mart’ta 40 dedektörün denendiği yazıyorsa panelin olay kaydında da o gün uyarılar görülmelidir."
+        ],
+        [
+          "Rapor ile proje",
+          "Projede 60 dedektör varken raporda 40 satır bulunuyorsa kalan 20 cihaz sorulur."
+        ],
+        [
+          "Rapor ile onarım kaydı",
+          "“Kaldı” yazan her satırın bir onarım ve yeniden deneme kaydı olmalıdır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Küçük ama önemli bir ayrıntı",
+      "metin": "Panelin saati yanlışsa olay kaydı ile rapor eşleşmez. Karşılaştırmaya başlamadan önce panelin saatini kontrol et ve farkı not al."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu karşılaştırmanın amacı",
+      "metin": "Karşılaştırma tablosundaki sayılar örnektir. Amaç test yapmak değil, elde bulunan belgelerin birbiriyle uyumlu olup olmadığını görmektir."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Alarm raporu mevcut” cümlesi yeterli değildir. Belgenin neyi içerdiği ve neyi içermediği de yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Panelde arıza uyarısı (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene belgesinde bütün cihazlar için “geçti” yazıyor. Kontrol sırasında ise ana panelde “Arıza: 2. kat” uyarısı yanıyordu.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "2. kattaki cihazların uyarı verip vermeyeceği bilinmiyor. Belge üç ay önce düzenlenmiş; arızanın ne zaman başladığı panel kaydından istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Panelde “Hata”, “Arıza” veya “Devre Dışı” uyarısı bulunmamalıdır (EK-6, Algılama ve Uyarı Sistemleri, 3. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Panel ekranının tarihli fotoğrafı, muayene belgesinin kopyası, istek yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Yalnız “geçti” yazan belge (Uygun)"
+    },
+    {
+      "tip": "p",
+      "metin": "Muayene belgesi güncel ve sonucu uygun. Belgede 60 cihaz için yalnız “geçti” yazıyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu sonuç, yalnız belgenin güncel ve uygun olduğunu gösterir. Test yöntemi, ölçülen değerler ve kabul sınırı belgede yer almıyor. Ayrıntılı kayıt yönetimden yazılı olarak istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Sistemin uygun olduğunu gösteren güncel muayene belgesine bakılır (EK-6, Ön Şartlar, 4-c).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Belgenin kopyası, istek yazısının tarihi, yönetimin cevabı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte “uygun” sonucu belgeyle sınırlıdır. Açıklama yazılmazsa okuyan kişi, bütün cihazların dumanla denendiğini sanabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Savannah River Tesisi ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "kaydi-tamamlamak",
+      "metin": "Sonraki süreç: kaydı tamamlamak"
+    },
+    {
+      "tip": "p",
+      "metin": "Önce eldeki belgenin neyi göstermediği belirlenir. Ardından bir sonraki testin nasıl kaydedileceği yazılı hâle getirilir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Belirle",
+          "metin": "Kayıtta hangi bilginin olmadığı yazılır."
+        },
+        {
+          "baslik": "İste",
+          "metin": "Testi yapandan ayrıntılı kayıt istenir."
+        },
+        {
+          "baslik": "Yeniden dene",
+          "metin": "Kayıt yoksa cihazlar yeniden denenir."
+        },
+        {
+          "baslik": "Yazılı hâle getir",
+          "metin": "Yöntem ve sınır sözleşmeye eklenir."
+        },
+        {
+          "baslik": "Sakla",
+          "metin": "Belge, sunulmak üzere dosyada tutulur."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Firma lisanslı, sonucu doğrudur.”",
+          "Sonucu doğrulayabileceğimiz yöntem ve ölçüm nerede yazıyor?"
+        ],
+        [
+          "“Sirenler çaldı, herkes duydu.”",
+          "Ses en uzak odada kaç dBA ölçüldü?"
+        ],
+        [
+          "“Aküyü geçen yıl değiştirdik.”",
+          "Son testte gerilim kaç volt ölçüldü, sınır neydi?"
+        ],
+        [
+          "“Raporda hiç arıza yok.”",
+          "Panelin olay kaydı da aynı şeyi gösteriyor mu?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun baştan nasıl önlenir?",
+      "metin": "Bakım sözleşmesine şu cümle eklenebilir: “Her cihaz için numara, test yöntemi, ölçülen değer, kabul sınırı ve sonuç ayrı ayrı yazılır.” Bu cümle bir öneridir; yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-test-satiri",
+      "metin": "Sen YGU olsaydın? Dört test satırı"
+    },
+    {
+      "tip": "p",
+      "metin": "Aşağıda bir alarm raporundan alınmış dört satır var. Hepsinin sonunda “geçti” yazıyor. Hangi satırdaki sonucu, verilen bilgilerle doğrulayabilirsin?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/016-5.webp",
+      "aciklama": "Hepsinde “geçti” yazan dört test satırı: 1 koridordaki dedektör, panelden uyarı verildi, dumanla deneme yazmıyor; 2 açık bürodaki siren, 68 dBA, ortam sesi yazmıyor; 3 ana paneldeki akü, yöntem ve ölçülen değer yazmıyor; 4 otel odasındaki siren, 81 dBA, ortam 40 dBA, sınır 75 dBA. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 675
+    },
+    {
+      "tip": "p",
+      "metin": "Hepsini. Çünkü dördünde de “geçti” yazıyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2 ve 4. Çünkü ikisinde de ölçülen değer var.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 4. Çünkü ölçülen değer, ortam sesi ve sınır birlikte yazıyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 1. Çünkü test yöntemi yazıyor.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "“Geçti” bir sonuçtur. Sonuca nasıl ulaşıldığını göstermez."
+        ],
+        [
+          "B neden eksik?",
+          "2. satırda ortam sesi yazmıyor. Ses, ortam sesinden en az 15 dBA yüksek mi, bilinemez."
+        ],
+        [
+          "D neden eksik?",
+          "Panelden verilen uyarı, dedektörün dumanı algıladığını göstermez."
+        ],
+        [
+          "C neden doğru?",
+          "81 dBA, hem 75 dBA sınırından hem de ortam sesinin 15 dBA üstünden (40 + 15 = 55) yüksektir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Her test satırında dört soru sor: Hangi cihaz? Nasıl denendi? Ne ölçüldü? Sınır neydi? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-belge-var-ayrinti-yok",
+      "metin": "Sen YGU olsaydın? Belge var, ayrıntı yok"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir otelde periyodik kontrole başlıyorsun. Yönetim sana alarm sisteminin muayene belgesini veriyor. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Belge güncel, sonucu “uygun” ve binanın tamamını kapsıyor.",
+          "Belgeden okudun."
+        ],
+        [
+          "2",
+          "Bütün cihazların karşısında yalnız “geçti” yazıyor. Yöntem ve ölçüm yok.",
+          "Belgeden okudun."
+        ],
+        [
+          "3",
+          "Panelde arıza veya devre dışı uyarısı yok.",
+          "Bugün kendin gördün."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazar, belgedeki eksikten söz etmem.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir dedektöre duman verir, sonucu kendim görürüm.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun değil” yazar, periyodik kontrolü durdururum.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazar, belgede yer almayan bilgileri açıklamaya ekler ve ayrıntılı kaydı isterim.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "D"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Raporu okuyan kişi, sirenlerin ve akünün ölçüldüğünü sanabilir."
+        ],
+        [
+          "B neden yanlış?",
+          "Periyodik kontrol, ölçüm yapmadan gözlemle ve kayıt incelemesiyle yürütülür. Testi yetkili kişiler yapar."
+        ],
+        [
+          "C neden yanlış?",
+          "Formun istediği güncel ve uygun belge var. Yöntemin yazılmaması tek başına ön şartı ortadan kaldırmaz."
+        ],
+        [
+          "D neden doğru?",
+          "Hem formdaki ölçüte uyar hem de belgenin sınırını açıkça gösterir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Belgeyi okurken kendine şunu sor: “Bu sonucu, testi görmeyen birine açıklayabilir miyim?”"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Ancak o zaman sonuç doğrulanabilir.",
+      "vurgu": "“Geçti” yazısı tek başına yetmez. Neyin, nasıl denendiği de yazılmalıdır."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kayıttaki satırı sahadaki cihazla eşleştir.",
+        "Test yöntemini, ölçülen değeri ve kabul sınırını ara.",
+        "Sirende ortam sesinin de yazılıp yazılmadığına bak.",
+        "Belge ne derse desin panelin bugünkü durumunu kontrol et.",
+        "Belgede olmayan bilgiyi açıklamaya yaz, tahminle tamamlama."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "ABD Enerji Bakanlığı, Kurumsal Değerlendirmeler Ofisi: Savannah River Tesisi, Tuzlu Atık İşleme Binası yangından korunma programı değerlendirmesi, Ağustos 2019 (energy.gov), s. 6–10 ve 14–15."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 74, 75, 81 ve 84."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 4, 6, 75, 78, 82 ve 85. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Ön Şartlar 4-c, Algılama ve Uyarı Sistemleri 1–3."
+    }
+  ],
+  "not": "Bu vaka, yayımlanmış bir resmî değerlendirme raporuna dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 28.12.2026."
+}

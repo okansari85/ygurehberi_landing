@@ -1,0 +1,1065 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Otelin alarm sistemi çalışıyordu. Yangının çıktığı dolapta dedektör yoktu."
+    },
+    {
+      "tip": "p",
+      "metin": "18 Aralık 2017’de İskoçya’daki Cameron House Oteli’nde, danışmanın yanındaki küçük bir dolapta yangın çıktı. Alarm sistemi düzenli olarak denenmiş ve bakımı yapılmıştı. Görevliler ön uyarı üzerine geldiğinde dumanı gördü. İki konuk hayatını kaybetti."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/022-1.webp",
+      "aciklama": "Solda dedektörü bulunan danışma bölümü, sağda yangının çıktığı dedektörsüz dolap. Temsilî teknik çizimdir; otelin gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 633
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Bakım raporuna bakan kişi",
+          "metin": "Bütün dedektörlerin çalıştığını görür, binanın tamamen korunduğunu düşünür."
+        },
+        {
+          "baslik": "Kapsama bakan uzman",
+          "metin": "Önce şunu sorar: Hangi bölümde hiç dedektör yok?"
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Alarm testi başarılıysa binanın her yeri izleniyor demek midir?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilgiler, İskoçya’da iki konuğun ölümünü araştıran mahkemenin 11 Ocak 2023 tarihli resmî kararından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "18 Aralık 2017, Cameron House Oteli (Loch Lomond, İskoçya)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "04.00 dolayı – Şömine külü dolaba kondu",
+          "metin": "Kül plastik bir torbadaydı. Dolapta çıra ve başka yanıcı eşya da vardı."
+        },
+        {
+          "baslik": "06.39 – Alarm sistemi ön uyarı verdi",
+          "metin": "Görevliler dumanı gördü, ardından bütün otelde alarm çaldı."
+        },
+        {
+          "baslik": "06.41 – İtfaiye arandı, otel boşaltıldı",
+          "metin": "O gece 96 odada 214 konuk kalıyordu."
+        },
+        {
+          "baslik": "06.51 – İlk itfaiye aracı geldi",
+          "metin": "Yangın, eski binanın duvar ve tavan boşluklarından hızla yayıldı."
+        },
+        {
+          "baslik": "08.00’den sonra – İki konuğun eksik olduğu anlaşıldı",
+          "metin": "Konuk listesi binada kalmıştı; yoklama uzun sürdü."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangın nasıl başladı?",
+      "metin": "Mahkeme, kül torbasındaki korların torbayı ve dolaptaki yanıcı eşyayı tutuşturduğu sonucuna vardı. Elektrik arızasını neden olarak görmedi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu çalışmanın konusu",
+      "metin": "Karar, ölümleri tek bir eksikle açıklamıyor. Biz bu vakada yalnız alarm sisteminin kapsamını ele alıyoruz."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: boş kalan yer"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm testi, takılı dedektörleri dener. Dedektör bulunmayan bir bölümü ise hiç göstermez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sorulması gereken",
+        "Cevap nerede bulunur?"
+      ],
+      "satirlar": [
+        [
+          "Hangi bölümlerde dedektör olmalı?",
+          "Onaylı algılama projesinde ve yönetmelikte"
+        ],
+        [
+          "Hangi bölümlerde gerçekten var?",
+          "Sahada, kapı kapı gezerek"
+        ],
+        [
+          "Takılı dedektörler çalışıyor mu?",
+          "Alarm testi raporunda"
+        ],
+        [
+          "Bir bölümde neden dedektör yok?",
+          "Proje açıklamasında veya uzmanın gerekçesinde"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Oteldeki durum"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Kararda ne yazıyor?"
+      ],
+      "satirlar": [
+        [
+          "Alarm sistemi",
+          "Her cihazın yerini ayrı gösteren (adresli) bir sistemdi."
+        ],
+        [
+          "Bakım",
+          "Karara göre sistem düzgün biçimde bakım görmüş ve denenmişti."
+        ],
+        [
+          "Dört ay önceki denetim",
+          "İtfaiye, algılama ve uyarı sistemini yeterli bulmuştu."
+        ],
+        [
+          "Danışma dolabı",
+          "İçinde dedektör yoktu."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Projeye aykırı mıydı?",
+      "metin": "Kararda algılama projesinin dolap için ne istediği yazmıyor. Bu yüzden “projeye aykırıydı” diyemeyiz."
+    },
+    {
+      "tip": "not",
+      "etiket": "Testin göremediği soru",
+      "metin": "Test raporunda 200 dedektör varsa 200’ü de çalışıyor olabilir. Asıl soru şudur: 201’inci nerede olmalıydı? (Sayılar örnektir.)"
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dolapta dedektör olmadığını biliyoruz. Ama karar, dedektör olsaydı sonucun değişeceğini söylemiyor."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kararda yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Sistem bakımlıydı ve çalıştı.",
+        "Dolapta dedektör yoktu.",
+        "Dolapta yanıcı eşya vardı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapalı dolaptaki duman dışarıya geç çıkar.",
+        "Test, yalnız takılı cihazı dener."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kapsam ayrıca kontrol edilir.",
+        "Dolabın bugün nasıl kullanıldığına bakılır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kararda bulunmayan veya kesinleşmeyen bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Yangının tam olarak saat kaçta başladığı",
+        "Dolapta dedektör olsaydı kaç dakika kazanılacağı",
+        "Algılama projesinin dolap için bir gerekçe içerip içermediği"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Uzman ne dedi?",
+      "metin": "Dinlenen mimar, yangın çıkma olasılığı düşük küçük dolaplara normalde dedektör konmadığını, komşu odadaki dedektöre bakıldığını söyledi. Türkiye’deki kural farklıdır (bkz. 08)."
+    },
+    {
+      "tip": "not",
+      "etiket": "Mahkeme hangi önlemleri saydı?",
+      "metin": "Mahkeme, alınması makul olan önlemler arasında yazılı kül boşaltma kuralını ve yağmurlama sistemini saydı. Dolaba dedektör konmasını bu önlemler arasında saymadı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Çalışmanın sınırı",
+      "metin": "Bu çalışma karardaki bilgileri eğitim amacıyla aktarır; hiçbir kişiye veya kuruluşa kusur yüklemez."
+    },
+    {
+      "tip": "h2",
+      "id": "dedektor-nereyi-gorur",
+      "metin": "Dedektör nereyi görür?"
+    },
+    {
+      "tip": "p",
+      "metin": "Duman dedektörü, duman kendisine ulaşınca uyarı verir. Arada duvar ve kapalı kapı varsa bu süre uzar."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/022-2.webp",
+      "aciklama": "İki durum: 1 açık alandaki yangının dumanı dedektöre ulaşıyor; 2 kapalı dolaptaki yangının dumanı dolabın içinde birikiyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 487
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yangının yeri",
+        "Ne olur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Açık alanda yangın",
+          "Duman tavana yükselir ve dedektöre kısa sürede ulaşır."
+        ],
+        [
+          "2",
+          "Kapalı dolapta yangın",
+          "Duman önce dolabı doldurur. Dedektör, duman kapının çevresinden sızınca uyarı verir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Dolabın içi neden önemlidir?",
+      "metin": "Yangın bir dolapta başlarsa ilk duman da orada birikir. En erken uyarıyı, dumanın biriktiği yerdeki dedektör verir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Otelde ne oldu?",
+      "metin": "Karara göre yangın, dolabın kapısı açılınca danışma bölümüne yayıldı. Dolabın duvarında ve tavanında da boşluklar vardı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Her yere duman dedektörü mü konur?",
+      "metin": "Duman dedektörü mutfak veya kazan dairesi gibi yerlerde yanlış uyarı verebilir. Böyle bir yerde dedektör kaldırılmaz; ortama uygun başka bir tür seçilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Dolaptan duman geliyorsa",
+      "metin": "Kapıyı açıp bakmak tehlikeli olabilir. Dumanlı veya sıcak bir kapı açılmaz; alarm verilir ve 112 aranır."
+    },
+    {
+      "tip": "h2",
+      "id": "kulden-alarma-kadar",
+      "metin": "Külden alarma kadar ne oldu?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kül dolaba konduktan yaklaşık 2 saat 40 dakika sonra alarm sistemi ön uyarı verdi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/022-3.webp",
+      "aciklama": "Zaman çizgisi: 04.00 dolayında kül dolaba kondu, 06.39’da ön uyarı verildi, 06.41’de itfaiye arandı, 06.51’de ilk araç geldi. Yangın ilk iki olay arasında başladı; kesin saati bilinmiyor. Kaynak: mahkeme kararı, 24–28. paragraflar. Çizim ölçekli değildir.",
+      "genislik": 1600,
+      "yukseklik": 286
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Soru",
+        "Oteldeki sistem"
+      ],
+      "satirlar": [
+        [
+          "Ön uyarı nedir?",
+          "Panel önce görevliye haber verir. Görevlinin bakmak için üç dakikası vardır."
+        ],
+        [
+          "Ne zaman tam alarm olur?",
+          "Bu sürede ikinci bir dedektör de duman algılarsa bütün bina uyarılır."
+        ],
+        [
+          "Beklemeden tam alarm",
+          "Birisi yangın butonuna basarsa veya ısı dedektörü çalışırsa süre tanınmaz."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Ön uyarı neden kullanılır?",
+      "metin": "Ön uyarı, yanlış alarm yüzünden herkesin gece uyandırılmasını önler. Ama görevli eğitimli olmalı ve bu üç dakikada ne yapacağını bilmelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Gece vardiyası tatbikat gördü mü?",
+      "metin": "Otelde yılda iki kez tatbikat yapılıyordu, ama hepsi gündüz saatlerindeydi. Mahkeme, gece görevlilerinin de tatbikat görmesini önerdi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu süre nasıl okunmalı?",
+      "metin": "Yangının bu aralığın neresinde başladığı bilinmiyor. Bu yüzden “yangın iki buçuk saat fark edilmedi” denemez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Teknik değerlendirme",
+      "metin": "Dolapta bir dedektör bulunsaydı ilk duman orada algılanabilirdi. Kaç dakika kazanılacağını ise kayıttan çıkaramayız."
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-yerler-unutulur",
+      "metin": "Hangi yerler unutulur?"
+    },
+    {
+      "tip": "p",
+      "metin": "Odalar ve koridorlar kolay görülür. Dedektör çoğunlukla kapalı ve küçük yerlerde unutulur."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/022-4.webp",
+      "aciklama": "Dedektörün unutulduğu dört yer: 1 dolap ve küçük depo, 2 asma tavanın üstü, 3 tesisat şaftı, 4 sonradan bölünen oda. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 578
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yer",
+        "Neden unutulur?",
+        "Hangi soru sorulur?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Dolap ve küçük depo",
+          "Küçük olduğu için önemsiz sanılır.",
+          "İçinde bugün ne saklanıyor?"
+        ],
+        [
+          "2",
+          "Asma tavanın üstü",
+          "Aşağıdan görülmez.",
+          "Kablo veya başka yanıcı var mı?"
+        ],
+        [
+          "3",
+          "Tesisat şaftı",
+          "Kapağı kilitli durur.",
+          "Bütün katları birbirine bağlıyor mu?"
+        ],
+        [
+          "4",
+          "Sonradan bölünen oda",
+          "Dedektör duvarın öbür yanında kalır.",
+          "Bölme ne zaman yapıldı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Oteldeki gizli boşluklar",
+      "metin": "Eski binanın duvar ve tavanlarında, yıllar içindeki değişikliklerden kalan boşluklar vardı. Yangın bu boşluklardan görünmeden ilerledi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Dolabın kullanımı değişebilir",
+      "metin": "Dört ay önceki denetimde dolapta asılı ceketler, yerde yanıcı eşya ve tavanda delikler görülmüştü. Delikler iki gün içinde kapatıldı; ama yangından önce dolapta yeniden yanıcı eşya vardı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Akılda kalması gereken",
+      "metin": "Projede “boş” görünen bir dolap bugün depo olabilir. Kapağı açtır, içine bak, sonra projeyle karşılaştır."
+    },
+    {
+      "tip": "h2",
+      "id": "kapsam-nasil-kontrol-edilir",
+      "metin": "Kapsam nasıl kontrol edilir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektörleri saymak yetmez. Kat planında dedektörsüz kalan kapalı bölümler aranır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Nasıl yapılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Bölümleri say",
+          "Kat planındaki her kapalı bölümü listele: oda, dolap, depo, şaft, asma tavan üstü."
+        ],
+        [
+          "2",
+          "Dedektörü eşleştir",
+          "Her bölümün yanına projedeki dedektör numarasını yaz."
+        ],
+        [
+          "3",
+          "Boş satırı bul",
+          "Numarası olmayan bölüm, sorulacak bölümdür."
+        ],
+        [
+          "4",
+          "Gerekçeyi oku",
+          "Projede bu bölüm için bir açıklama var mı?"
+        ],
+        [
+          "5",
+          "Sahaya bak",
+          "Bölüm bugün neyle dolu? Kullanımı projedekiyle aynı mı?"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek kapsam listesi"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bölüm",
+        "Dedektör",
+        "Sahada görülen"
+      ],
+      "satirlar": [
+        [
+          "101 numaralı oda",
+          "D-12",
+          "Dedektör projedeki yerinde."
+        ],
+        [
+          "1. kat temizlik dolabı",
+          "Yok",
+          "İçinde kâğıt havlu ve elektrik panosu var. Sorulmalı."
+        ],
+        [
+          "1. kat asma tavan üstü",
+          "D-31, D-32",
+          "Kapaktan görüldü."
+        ],
+        [
+          "Kapalı beton boşluk",
+          "Yok",
+          "Girilemiyor, yanıcı madde yok; projede açıklaması var."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Panel neden uyarmaz?",
+      "metin": "Bir dedektör gerekirken takılmamışsa sistem bunu arıza olarak göstermez. Panel, kendisine hiç bağlanmamış bir cihazı bilemez."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu liste nereden geliyor?",
+      "metin": "Listedeki numaralar ve bölümler örnektir; otelle ilgisi yoktur. Liste düzeni bu çalışmanın önerisidir, yönetmelik formu değildir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de kapsama giren binalarda bütün bölümlere algılayıcı konmasını ister. Kapalı boşluklar için istisna dardır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Hangi otelde zorunlu?",
+          "Yapı yüksekliği 6,50 m’yi veya toplam kapalı alanı 1.000 m²’yi aşan konaklama binalarında",
+          "Yükseklik sınırı aynı; alan sınırı 500 m²’ye iniyor."
+        ],
+        [
+          "Hangi bölümlere?",
+          "Binadaki bütün bölümlere, standarda göre yerleştirilir.",
+          "Kural değişmedi; TS EN 54 serisine uygun türde algılayıcı istenir."
+        ],
+        [
+          "Hangi boşluk dışarıda kalır?",
+          "Üç koşul birlikte aranır: Baca gibi çalışmamalı, içinde yanıcı madde olmamalı ve erişilememeli.",
+          "Kural değişmedi."
+        ],
+        [
+          "Başka tür dedektör",
+          "Duman dedektörü uygun değilse ısı, alev veya başka uygun tür kullanılır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Ön uyarı",
+          "Uyarı görevlilere gecikmeden ulaşırsa izin verilir. Tehlikeli madde bulunan endüstri ve depo binalarında izin verilmez.",
+          "Kural değişmedi."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Dedektörler onaylı projedeki yerinde bulunmalı ve hasarlı olmamalıdır. Algılama sisteminin güncel muayene belgesi ön şarttır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, projede dedektör gösterilmeyen bir dolabın neden boş bırakıldığını sormaz. YGU bunu açıklamaya yazabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU dedektöre duman verip test yapmaz. Projedeki her bölümü gezer, dedektörün yerinde olup olmadığına bakar."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Projeyi aç",
+          "metin": "Hangi bölümlerde dedektör gösterilmiş? Gösterilmeyenleri işaretle."
+        },
+        {
+          "baslik": "Kapağı açtır",
+          "metin": "Dolap, şaft ve asma tavan kapağının içinde ne var? Açmayı yönetimden iste."
+        },
+        {
+          "baslik": "Kullanıma bak",
+          "metin": "Bölüm bugün projede yazan amaçla mı kullanılıyor? Yanıcı eşyayı not al."
+        },
+        {
+          "baslik": "Dedektöre bak",
+          "metin": "Yerinde mi? Kapağı takılı veya kırık mı? Önünde raf var mı?"
+        },
+        {
+          "baslik": "Belgeyi oku",
+          "metin": "Muayene belgesi binanın tamamını kapsıyor mu? Eksik katı sor."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Projedeki dedektörün yerinde olup olmadığını yazar.",
+        "Dedektörsüz kalan bölümü gösterir.",
+        "Değişen kullanımı belirtir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dedektörün yerini kendisi tasarlamaz.",
+        "Duman verip test yapmaz.",
+        "“Test başarılı, her yer korunuyor” demez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm testi raporu, takılı cihazların çalıştığını gösterir. Eksik cihazı göstermez."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Onaylı algılama projesi",
+          "Dedektörlerin olması gereken yerleri",
+          "Bugün yerlerinde olduklarını"
+        ],
+        [
+          "Muayene belgesi",
+          "Takılı cihazların denendiğini",
+          "Dedektörsüz bölüm kalmadığını"
+        ],
+        [
+          "Panelin cihaz listesi",
+          "Panele bağlı cihazları",
+          "Hiç bağlanmamış cihazı"
+        ],
+        [
+          "Güncel kat planı",
+          "Bugünkü odaları ve bölmeleri",
+          "Dedektörlerin çalıştığını"
+        ],
+        [
+          "Dolabın fotoğrafı",
+          "O gün içinde ne olduğunu",
+          "Ertesi hafta ne konacağını"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "İki listeyi yan yana koy"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Fark",
+        "Ne anlama gelebilir?"
+      ],
+      "satirlar": [
+        [
+          "Projede var, panelde yok",
+          "Dedektör hiç takılmamış veya sökülmüş olabilir."
+        ],
+        [
+          "Panelde var, projede yok",
+          "Dedektör sonradan eklenmiş olabilir; proje güncellenmelidir."
+        ],
+        [
+          "İkisinde de yok, bölüm var",
+          "Bölüm sonradan yapılmış veya projede atlanmış olabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgenin sınırı",
+      "metin": "Muayene belgesindeki “uygun” sözü, firmanın denediği cihazlar içindir. Belgede cihaz sayısını ara ve projedeki sayıyla karşılaştır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Belgeler birlikte okunur",
+      "metin": "Proje, panel listesi ve saha birbirini tamamlar. Üçü aynı sayıyı vermiyorsa nedenini sor."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Dedektör eksik” cümlesi yeterli değildir. Hangi bölümde, hangi projeye göre eksik olduğu yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Yerinde olmayan dedektör (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "2. kat temizlik dolabında projede D-27 numaralı duman dedektörü görünüyor. Tavanda yalnız boş bir kablo ucu var.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Dolapta kâğıt havlu ve temizlik malzemesi saklanıyor. Panel cihaz listesinde D-27 yok. Durum yönetime bildirildi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektörler onaylı projesine uygun olarak yerinde bulunmalıdır (EK-6, Algılama Projesi, 2-a).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tavanın fotoğrafı, projede işaretli dolap, panel cihaz listesinin kopyası",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Sonradan bölünen oda (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede tek salon görünen bölüm, duvarla ikiye ayrılmış. Projedeki iki dedektör de aynı tarafta kalmış.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Binada otomatik algılama zorunlu, yeni odada ise dedektör yok. Bölme için onaylı bir değişiklik projesi sunulamadı; yönetimden istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Algılama zorunlu olan binada bütün bölümlere algılayıcı konur (Binaların Yangından Korunması Hakkında Yönetmelik, md. 75/5).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "İki odanın fotoğrafı, projede işaretli bölme, istek yazısının tarihi",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede dedektör gösterilmeyen bir dolap için hemen “uygun değil” yazılmaz. Durum açıklamaya yazılır, gerekçesi proje sorumlusundan istenir."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Cameron House Oteli ile ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "kapsami-tamamlamak",
+      "metin": "Sonraki süreç: kapsamı tamamlamak"
+    },
+    {
+      "tip": "p",
+      "metin": "Eksik dedektörü takmak yetmez. Yeni cihaz projeye, panele ve muayene belgesine de girmelidir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Bul",
+          "metin": "Dedektörsüz kalan bölümler listelenir."
+        },
+        {
+          "baslik": "Boşalt",
+          "metin": "Yanıcı eşya hemen kaldırılır."
+        },
+        {
+          "baslik": "Tasarla",
+          "metin": "Proje sorumlusu türü ve yeri belirler."
+        },
+        {
+          "baslik": "Tak",
+          "metin": "Cihaz takılır ve panele tanıtılır."
+        },
+        {
+          "baslik": "Dene",
+          "metin": "Denenir, proje ve belge yenilenir."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Alarm raporumuz tertemiz.”",
+          "Raporda kaç cihaz var, projede kaç cihaz görünüyor?"
+        ],
+        [
+          "“O dolap çok küçük.”",
+          "İçinde bugün yanıcı bir şey var mı?"
+        ],
+        [
+          "“Asma tavanda yalnız kablo var.”",
+          "Kablo yanıcı değil mi, oraya erişilebiliyor mu?"
+        ],
+        [
+          "“Duvarı biz sonradan ördük.”",
+          "Dedektörlerin yeri bu duvara göre yeniden düzenlendi mi?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yangın hiç başlamasaydı",
+      "metin": "Sıcak kül için kapaklı metal kap ve bina dışında bir yer ayrılabilir. Mahkeme, kül boşaltmanın yazılı bir kurala bağlanmasını önerdi."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-bolum",
+      "metin": "Sen YGU olsaydın? Dört bölüm"
+    },
+    {
+      "tip": "p",
+      "metin": "Algılama sistemi zorunlu olan bir oteldesin. Projede ilk üç bölüm için hiçbir açıklama yok. Hangilerini “sorulmalı” diye işaretlersin?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/022-5.webp",
+      "aciklama": "Dört bölüm: 1 Danışma dolabı, içinde karton ve elektrik panosu, dedektör yok; 2 Kapalı beton boşluk, girilemiyor, içinde yanıcı yok, dedektör yok; 3 Asma tavanın üstü, kablolar geçiyor, kapaktan giriliyor, dedektör yok; 4 Otel odası, yatak ve perde, dedektör projedeki yerinde. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 687
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 1. Çünkü içinde elektrik panosu var.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "1 ve 3. Çünkü ikisine de girilebiliyor ve yanabilecek madde var.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "1, 2 ve 3. Çünkü üçünde de dedektör yok.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü otel odasında dedektör var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Asma tavanın üstünde de kablo var ve kapaktan erişiliyor. Boşluk istisnasının koşulları sağlanmıyor."
+        ],
+        [
+          "C neden yanlış?",
+          "2 numaralı boşlukta yanıcı yok ve oraya girilemiyor. Baca gibi de çalışmıyorsa dedektör gerekmeyebilir."
+        ],
+        [
+          "D neden yanlış?",
+          "Odadaki dedektör, dolabın ve tavan boşluğunun içini izlemez."
+        ],
+        [
+          "B neden doğru?",
+          "Dedektörün yokluğuna değil, boşluğun içine ve erişime bakar."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Dedektörsüz bir yer görünce iki soru sor: İçinde ne yanabilir? Oraya girilebiliyor mu? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-120-cihaz",
+      "metin": "Sen YGU olsaydın? 120 cihaz"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir iş merkezinde periyodik kontrol yapıyorsun. Yönetim, alarm firmasının “bütün cihazlar çalışıyor” yazan belgesini veriyor. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Muayene belgesinde 120 cihaz var, hepsi çalışıyor.",
+          "Belgeden okudun."
+        ],
+        [
+          "2",
+          "Onaylı projede 126 cihaz görünüyor.",
+          "Projeden okudun."
+        ],
+        [
+          "3",
+          "Panelde arıza uyarısı yok.",
+          "Bugün kendin gördün."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazarım. Bütün cihazlar çalışıyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Altı cihazın hangileri olduğunu projeden bulur, yerlerine bakarım.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm firması sahte rapor düzenlemiş derim.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Panelde arıza olmadığı için farkı önemsemem.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "B"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Belge yalnız 120 cihaz için bilgi verir. Projedeki 6 cihaz hakkında bir şey söylemez."
+        ],
+        [
+          "C neden yanlış?",
+          "Fark, sökülen cihazdan veya yenilenmeyen projeden de kaynaklanabilir. Kanıt olmadan suçlama yazılmaz."
+        ],
+        [
+          "D neden yanlış?",
+          "Panel, kendisine bağlı olmayan cihazı arıza olarak göstermez."
+        ],
+        [
+          "B neden doğru?",
+          "Sayı farkını belirli yerlere çevirir; sonuç sahada görülür."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir test raporunda önce sonuca değil sayıya bak: “Kaç cihaz olmalıydı, kaçı denendi?”"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Dedektörsüz kalan bölüm test raporunda görünmez. Onu ancak projeyle sahayı karşılaştıran bulur.",
+      "vurgu": "Çalışan dedektör, yalnız ulaştığı dumanı haber verir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kat planında dedektörsüz kapalı bölümleri ara.",
+        "Projedeki cihaz sayısını muayene belgesiyle karşılaştır.",
+        "Dolap, şaft ve asma tavan kapağının içine baktır.",
+        "Dolabın bugün neyle dolu olduğunu yaz.",
+        "Dedektör konmayan bölümün gerekçesini iste."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "İskoçya, Paisley Şerif Mahkemesi, [2023] FAI 1 sayılı karar, 11.01.2023: 19–36, 40–44, 219–225, 258–300 ve 326–330. paragraflar (scotcourts.gov.uk)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 75 ve 81; Ek-7."
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 76 ve 82; Ek-8. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Ön Şartlar 4-c; Algılama Projesi 2-a."
+    }
+  ],
+  "not": "Bu vaka, yayımlanmış bir mahkeme kararına dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 01.01.2027."
+}

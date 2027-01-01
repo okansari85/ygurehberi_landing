@@ -1,0 +1,1024 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Duman dedektörü uyarı verdi. Çıkış kapılarının kilidi açılmadı."
+    },
+    {
+      "tip": "p",
+      "metin": "22 Mayıs 2025’te ABD’nin Kuzey Karolina eyaletinde bir bakım evi denetlendi. Denetçi, bir duman dedektörüne test dumanı püskürttü ve alarm çalıştı. Buna rağmen hafıza bakımı bölümündeki çıkış kapılarının manyetik kilitleri açılmadı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/017-1.webp",
+      "aciklama": "Dedektör dumanı algılamış, siren çalıyor; çıkış kapısının manyetik kilidi açılmamış, yanındaki acil açma düğmesi de çalışmıyor, iki kişi kapının önünde bekliyor. Temsilî teknik çizimdir; bakım evinin gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 608
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Her gün",
+          "metin": "Kilit, hafıza sorunu yaşayan kişilerin tek başına dışarı çıkıp kaybolmasını önler."
+        },
+        {
+          "baslik": "Yangın sırasında",
+          "metin": "Aynı kilit kendiliğinden açılmazsa içerideki herkesin çıkışını kapatır."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Manyetik kilitli bir çıkış kapısının yangında gerçekten açılacağını nasıl anlarız?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu vakada bir yangın yok. Bilgiler, Kuzey Karolina Sağlık Hizmetleri Denetim Biriminin iki resmî denetim tutanağından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "Birinci tutanak: Lumberton, 22 Mayıs 2025"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Bina – 104 yatak kapasiteli bir bakım evi",
+          "metin": "Hafıza bakımı bölümünde 39 yatak var. Bu bölümün çıkış kapıları manyetik kilitli."
+        },
+        {
+          "baslik": "Deneme – Dedektöre test dumanı püskürtüldü",
+          "metin": "Yangın alarmı devreye girdi, ama çıkış kapılarının kilitleri açılmadı."
+        },
+        {
+          "baslik": "Acil açma – Acil açma düğmesi de kilitleri açmadı",
+          "metin": "Düğme, ilaç odasının dışındaydı."
+        },
+        {
+          "baslik": "Anahtar – Görevlilerin üzerinde anahtar yoktu",
+          "metin": "Kapılarda anahtarla çalışan bir açma düzeneği de bulunuyordu."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "İkinci tutanak: Castle Hayne, 19 Ekim 2016"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "İlk test – Alarm denendi, hiçbir kapı açılmadı",
+          "metin": "Bu binadaki bütün çıkış kapıları manyetik kilitliydi."
+        },
+        {
+          "baslik": "Son kontrol – Kapılar açıldı, sonra yeniden kilitlendi",
+          "metin": "Alarm susturulduğu anda kilitler tekrar devreye girdi."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Denetimden sonra ne yapıldı?",
+      "metin": "İki binada da kilitler onarılana kadar uygulanacak geçici bir koruma planı kabul edildi. Tutanaklarda yangından veya yaralanan bir kişiden söz edilmiyor."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: kilit ve alarm"
+    },
+    {
+      "tip": "p",
+      "metin": "Projede kapının, kilidin ve dedektörün ayrı ayrı görünmesi yetmez. Aralarında bir bağlantı kurulmuş olmalıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sorulması gereken",
+        "Cevap nerede bulunur?"
+      ],
+      "satirlar": [
+        [
+          "Hangi kapılarda elektrikli kilit var?",
+          "Mimari projede ve sahada"
+        ],
+        [
+          "Kilidi hangi uyarı açıyor?",
+          "Algılama projesindeki senaryoda"
+        ],
+        [
+          "Acil açma düğmesi nerede?",
+          "Projede ve kapının yanında"
+        ],
+        [
+          "Elektrik kesilince kapı ne yapıyor?",
+          "Kilidin belgesinde ve deneme kaydında"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kilit genellikle projeden sonra eklenir"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kim?",
+        "Nerede boşluk doğabilir?"
+      ],
+      "satirlar": [
+        [
+          "Güvenlik firması",
+          "Kapıya kilidi ve kart okuyucuyu takar. Yangın alarmı onun işi olmayabilir."
+        ],
+        [
+          "Alarm firması",
+          "Dedektörleri ve paneli kurar. Sonradan takılan kilitten haberi olmayabilir."
+        ],
+        [
+          "Bina yönetimi",
+          "İki işi ayrı ayrı teslim alır. Birlikte denenmediyse aradaki boşluğu göremez."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Doğru soru",
+      "metin": "İki sistem kendi başına çalışabilir. Sorulması gereken şudur: Alarm çaldığında kapının kilidi açılıyor mu?"
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu durum iki bakım evinde de görüldü mü?",
+      "metin": "Bu tablo genel bir örnektir. Tutanaklarda kilitlerin ne zaman takıldığı ve neden açılmadığı yazmıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Kilitlerin açılmadığını biliyoruz. Ama arızanın nerede olduğunu bilmiyoruz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Tutanakta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Alarm devreye girdi.",
+        "Kilitler açılmadı.",
+        "Acil açma düğmesi de çalışmadı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Alarmın çalması, kilide komut gittiğini göstermez.",
+        "Her bağlantı ayrı denenir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Alarm testi, kapıya kadar yürütülür.",
+        "Kapı elle itilerek denenir."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Tutanaklarda bulunmayan bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kilitlerin neden açılmadığı: kablo mu, panel ayarı mı, kilidin kendisi mi?",
+        "Elektrik kesildiğinde kilitlerin açılıp açılmadığı",
+        "Son başarılı denemenin hangi tarihte yapıldığı",
+        "Onarımın ne zaman bittiği ve kapıların yeniden denenip denenmediği"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Aynı binada başka ne görüldü?",
+      "metin": "Lumberton’daki aynı denetimde, koridorlardaki duman kapılarını açık tutan düzeneklerin çoğu da alarmda bırakmadı. Yalnız bir bölümdeki kapılar kapandı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu bilgiler nasıl okunmalı?",
+      "metin": "Tutanaklar denetim gününü anlatır. Tesislerin bugünkü durumunu göstermez ve hiçbir kişiye veya kuruluşa kusur yüklemek için kullanılmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "uyari-kapiya-nasil-ulasir",
+      "metin": "Uyarı kapıya nasıl ulaşır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Duman algılandıktan sonra kapının açılması için üç adımın da çalışması gerekir. Biri çalışmazsa kapı kilitli kalır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/017-2.webp",
+      "aciklama": "Uyarının yolu: 1 dedektör, 2 panel, 3 kilit. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 395
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Ne yapması gerekir?",
+        "Ne aksayabilir?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Dedektör",
+          "Dumanı algılar ve panele haber verir.",
+          "Kapağı takılı veya kirli olabilir."
+        ],
+        [
+          "2",
+          "Panel",
+          "Uyarıyı değerlendirir, sirene ve kilide komut verir.",
+          "Kilit komutu programlanmamış olabilir."
+        ],
+        [
+          "3",
+          "Kilit",
+          "Elektriği kesilir, kapı serbest kalır.",
+          "Bağlantısı yanlış yapılmış olabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Siren çaldıysa test bitmiş sayılır mı?",
+      "metin": "Sirenin çalması ilk iki adımın çalıştığını gösterir. Üçüncü adımı yalnız kapının kendisi gösterir. Bu yüzden deneme sırasında biri panelin, biri kapının yanında durur."
+    },
+    {
+      "tip": "not",
+      "etiket": "Denetçi neden duman kullandı?",
+      "metin": "Lumberton’da dedektöre test dumanı verildi. Böylece deneme gerçek bir uyarıya benzedi ve zincirin son adımındaki sorun görünür oldu."
+    },
+    {
+      "tip": "not",
+      "etiket": "Arızanın yeri biliniyor mu?",
+      "metin": "“Ne aksayabilir?” sütunu genel teknik bilgidir. İki bakım evindeki arızanın nedeni tutanaklarda yazmıyor."
+    },
+    {
+      "tip": "h2",
+      "id": "kilit-kac-yolla-acilmali",
+      "metin": "Kilit kaç yolla açılmalı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Tek bir açma yolu arızalanabilir. Bu yüzden kilitli bir çıkış kapısında üç ayrı yol birlikte aranır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/017-3.webp",
+      "aciklama": "Kilidi açan üç yol: 1 yangın alarmı, 2 acil açma butonu, 3 elektrik kesintisi. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 426
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Yol",
+        "Ne olmalı?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Yangın alarmı",
+          "Alarm verildiğinde kilit kendiliğinden açılır. Kimsenin bir şey yapması gerekmez."
+        ],
+        [
+          "2",
+          "Acil açma butonu",
+          "Kapının yanındaki butona basınca kilit açılır. Yangın dışındaki acil durumlarda da işe yarar."
+        ],
+        [
+          "3",
+          "Elektrik kesintisi",
+          "Elektrik kesildiğinde kilit açık konuma geçer. Kapı elektrik beklemez."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bakım evinde hangi yollar denendi?",
+      "metin": "Lumberton’da birinci ve ikinci yol denendi, ikisi de çalışmadı. Üçüncü yolun denenip denenmediği tutanakta yazmıyor."
+    },
+    {
+      "tip": "not",
+      "etiket": "Görevlide anahtar olması yeterli mi?",
+      "metin": "Anahtar, bu üç yolun yerine geçmez. Lumberton’da görevlilerin hiçbirinin üzerinde anahtar yoktu. Yangında anahtar aranmaz; kapı kendiliğinden açılmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Buton nasıl olmalı?",
+      "metin": "Butonun üzerinde ne işe yaradığı yazmalı, önü boş olmalıdır. Binayı bilmeyen bir kişi de ilk bakışta bulabilmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "alarm-susturulunca",
+      "metin": "Alarm susturulunca ne olmalı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Castle Hayne’deki bakım evinde kapılar alarmla açıldı. Ama alarm susturulunca kapılar yeniden kilitlendi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/017-4.webp",
+      "aciklama": "Yanlış davranış: alarm çalarken kapı açılır, alarm susturulunca kilitlenir. Doğru davranış: alarm susturulunca kapı açık kalır, ancak sistem sıfırlanınca kilitlenir. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 474
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "İşlem",
+        "Anlamı"
+      ],
+      "satirlar": [
+        [
+          "Susturmak",
+          "Yalnız sirenin sesini keser. Yangın sürüyor olabilir, tahliye bitmemiş olabilir."
+        ],
+        [
+          "Sıfırlamak",
+          "Olay bittikten ve bina kontrol edildikten sonra sistemi normal hâline döndürür."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Yazılı talimat neden tehlikeliydi?",
+      "metin": "Panelin yanındaki talimatın ilk adımı “alarmı sustur” idi. Talimata uyan bir görevli, içeridekiler henüz çıkmadan kapıları yeniden kilitlemiş olacaktı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tutanakta yazan ilke",
+      "metin": "Tutanak, duman kapıları için de aynı ilkeyi yazıyor: Düzenekler, alarm tamamen sıfırlanmadan yeniden devreye girmemelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Uygulama önerisi",
+      "metin": "Denemede alarmı susturduktan sonra kapıyı bir kez daha it. Kapı yeniden kilitlendiyse deneme başarılı sayılmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "kilit-calismiyorsa",
+      "metin": "Kilit çalışmıyorsa ne yapılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Onarım günler sürebilir. Bu sürede bina kullanılmaya devam ediyorsa aynı gün bir önlem alınmalıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Adım",
+        "Nasıl yapılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kilidi devre dışı bırak",
+          "Kilidin elektriği kesilir, kapı serbest hâle getirilir."
+        ],
+        [
+          "2",
+          "Kapıya görevli koy",
+          "Hafıza bakımı gibi bölümlerde, sakinlerin tek başına çıkmaması için kapıda görevli bekler."
+        ],
+        [
+          "3",
+          "Talimatı düzelt",
+          "Alarmı susturma sırası, kapıları kilitlemeyecek biçimde yeniden yazılır."
+        ],
+        [
+          "4",
+          "Onarımı kaydet",
+          "Arızanın nedeni, yapılan iş ve tarih yazılır."
+        ],
+        [
+          "5",
+          "Bütün kapıları dene",
+          "Kapılar tek tek alarmla, butonla ve elektrik keserek denenir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Gerçek bir geçici önlem örneği",
+      "metin": "Castle Hayne’de geçici plan şuydu: Alarm ve kapılar onarılana kadar görevliler alarmı susturmayacaktı. Böylece kapılar açık kalacaktı."
+    },
+    {
+      "tip": "not",
+      "etiket": "Kilidi sökmek yeterli mi?",
+      "metin": "Kilidi tamamen kaldırmak da her zaman doğru olmayabilir. Bir hafıza bakımı sakini, tek başına dışarı çıkarsa yaralanabilir. İki tehlike birlikte düşünülür ve boşluk görevliyle kapatılır."
+    },
+    {
+      "tip": "p",
+      "metin": "Tablodaki adımlar çalışmanın teknik önerisidir. Geçici önlemi bina yönetimi alır, yeterliliğini ilgili idare değerlendirir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelikte de kaçış kapısının kilitli tutulmaması esastır. Yeni yönetmelik, elektrikli kilide hangi koşullarda izin verildiğini yazar."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Genel kural",
+          "Kaçış yolu kapıları elle açılmalı ve kilitli tutulmamalıdır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Elektrikli kilit",
+          "Kapı maddesinde ayrı bir koşul yazmaz.",
+          "Yangında kendiliğinden devre dışı kalan kilide, acil açma butonu bulunması ve elektrik kesilince açılması koşuluyla izin verilir."
+        ],
+        [
+          "Alarmla bağlantı",
+          "Güvenlik için kilitli tutulan kapılar, yangında acil durum kontrol sistemi tarafından açılmalıdır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Özel bölümler",
+          "Kilitle ilgili ayrı bir istisna yazmaz.",
+          "Zihinsel engellilerin kaldığı veya nezarethane olan bölümlerde, yetkili personel sürekli görev başındaysa kilide izin verilir."
+        ],
+        [
+          "Periyodik test",
+          "Algılama ve uyarı sistemi, standardına göre test edilir ve bakımı yapılır.",
+          "Muayene yaptırılır, belgesi periyodik kontrolde sunulmak üzere saklanır."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki (EK-6) ölçütler",
+      "metin": "Kapının yanında acil açma butonu bulunmalı, buton kolay erişilir olmalı ve basıldığında kilit kendiliğinden açılmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, alarm susturulunca kapının yeniden kilitlenip kilitlenmediğini sormaz. YGU bunu yönetime sorabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU kilidi sökmez ve paneli programlamaz. Butona basılmasını ister, sonucu kapıda görür ve belgelerle karşılaştırır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Kapıları bul",
+          "metin": "Hangi çıkış kapılarında elektrikli kilit var? Projede görünmeyenleri not al."
+        },
+        {
+          "baslik": "Butonu denet",
+          "metin": "Butona basılınca kilit açılıyor mu? Önü boş mu? Basmayı yönetimden iste."
+        },
+        {
+          "baslik": "Kaydı oku",
+          "metin": "Son alarm testinde kapıların açıldığı yazıyor mu? Yalnız “siren çaldı” yazıyorsa sor."
+        },
+        {
+          "baslik": "Talimatı oku",
+          "metin": "Panelin yanındaki talimat hangi sırayla ilerliyor? “Önce sustur” yazıyorsa not al."
+        },
+        {
+          "baslik": "Görevliye sor",
+          "metin": "Kapı açılmazsa ne yapacağını biliyor mu? Gece görevlisini de unutma."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kilitli kapıların listesini çıkarır.",
+        "Butonun sonucunu gözle görür.",
+        "Belgedeki eksiği açıklamaya yazar."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dedektöre duman verip alarmı denemez.",
+        "Kilidin kablosunu sökmez.",
+        "Kapının kilitsiz bırakılmasına karar vermez."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm raporu ile kapı raporu ayrı ayrı “uygun” olabilir. İkisinin birlikte denendiğini gösteren kayıt ayrıca aranır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Alarm testi raporu",
+          "Dedektörlerin ve sirenlerin çalıştığını",
+          "Kapı kilitlerinin açıldığını"
+        ],
+        [
+          "Kilidin ürün belgesi",
+          "Elektrik kesilince açık konuma geçtiğini",
+          "Kilidin sahada doğru bağlandığını"
+        ],
+        [
+          "Kilit bakım formu",
+          "Kartla ve düğmeyle açıldığını",
+          "Alarmla açıldığını"
+        ],
+        [
+          "Tatbikat raporu",
+          "Kaçışın o gün nasıl yürüdüğünü",
+          "Kapıların o gün kilitli olup olmadığını"
+        ],
+        [
+          "Birlikte deneme kaydı",
+          "Alarm verilince hangi kapıların açıldığını",
+          "Bir sonraki denemeye kadar arıza çıkmadığını"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Birlikte deneme kaydında ne yazmalı?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Satır",
+        "Ne yazılır?"
+      ],
+      "satirlar": [
+        [
+          "Kapı",
+          "Her kapının numarası ve yeri"
+        ],
+        [
+          "Başlatan cihaz",
+          "Hangi dedektör veya buton ile alarm verildi?"
+        ],
+        [
+          "Üç sonuç",
+          "Alarmla, acil açma butonuyla ve elektrik kesilince kapı açıldı mı?"
+        ],
+        [
+          "Susturma sonrası",
+          "Alarm susturulunca kapı açık kaldı mı?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Zayıf kayıt örneği",
+      "metin": "“Kapılar kontrol edildi” cümlesi, kaç kapının hangi yolla denendiğini göstermez. On kapılı bir binada on satır olmalıdır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tatbikatın saati",
+      "metin": "Kapıların kilitli tutulduğu saatler de önemlidir. Tatbikat, kapıların zaten açık olduğu gündüz saatinde yapıldıysa kilidin yangında açıldığını göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Kapı kilitli” cümlesi yeterli değildir. Kilidin hangi yolla açılmadığı ve kimleri etkilediği de yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Butonla açılmayan kapı (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Zemin kattaki K-02 numaralı çıkış kapısında manyetik kilit var. Görevli acil açma butonuna bastı, kilit açılmadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu kapı, 24 kişinin kaldığı bölümün iki çıkışından biridir. Yönetime aynı gün bilgi verildi; kapının başında görevli bekletildiği görüldü.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Butona basıldığında kilit kendiliğinden devre dışı kalmalıdır (EK-6, Kaçış Yolu Kapıları, 4-b).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Butonun ve kilidin fotoğrafı, denemenin saati, kat planında işaretli kapı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Birlikte deneme kaydı yok (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Butona basılınca kilit açıldı. Alarm verildiğinde de açıldığını gösteren bir kayıt sunulamadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Buton için uygun; alarmla açılma için kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm raporunda yalnız dedektör ve siren sonuçları var. Kapıların da yer aldığı bir deneme kaydı yönetimden istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangında kendiliğinden devre dışı kalan kilit sistemi (EK-6, Kaçış Yolu Kapıları, 4. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarm raporunun kopyası, istek yazısının tarihi",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte iki sonuç ayrı yazılır. Butonun çalışması, alarm bağlantısının da çalıştığını göstermez."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; tutanaklardaki bakım evleriyle ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "kapiyi-geri-kazanmak",
+      "metin": "Sonraki süreç: kapıyı geri kazanmak"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapı önce güvenli hâle getirilir, sonra onarılır. Dosya, bütün kapılar yeniden denendikten sonra kapanır."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Serbest bırak",
+          "metin": "Kilit devre dışı kalır, kapıya görevli konur."
+        },
+        {
+          "baslik": "Nedenini bul",
+          "metin": "Panel, kablo ve kilit ayrı ayrı incelenir."
+        },
+        {
+          "baslik": "Onar",
+          "metin": "Arızalı bağlantı düzeltilir."
+        },
+        {
+          "baslik": "Yeniden dene",
+          "metin": "Kapı üç yolla da denenir."
+        },
+        {
+          "baslik": "Kaydet",
+          "metin": "Sonuç her kapı için ayrı yazılır."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Kapıların kartı herkeste var.”",
+          "Yangında kartını yanına almayan kişi nasıl çıkacak?"
+        ],
+        [
+          "“Alarm geçen ay denendi.”",
+          "O gün kapılar da itilerek denendi mi?"
+        ],
+        [
+          "“Kilidi güvenlik için taktık.”",
+          "Alarm verildiğinde açılacağını kim denedi?"
+        ],
+        [
+          "“Gece görevlisi kapıyı açar.”",
+          "Görevli başka bir kattayken kapıyı kim açacak?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sorun baştan nasıl önlenir?",
+      "metin": "Yeni bir kilit takılmadan önce tek bir soru sorulmalıdır: “Bu kapı yangında kendiliğinden nasıl açılacak?” Cevabı yazılı olmayan kilit takılmamalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-kilitli-kapi",
+      "metin": "Sen YGU olsaydın? Dört kilitli kapı"
+    },
+    {
+      "tip": "p",
+      "metin": "Dört çıkış kapısında da manyetik kilit var. Bilgiler, bugün gördüklerinden ve sunulan kayıtlardan geliyor. Hangi kapılar için “uygun değil” yazarsın?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/017-5.webp",
+      "aciklama": "Manyetik kilitli dört kapı: 1 alarmda açılıyor, buton yok; 2 alarmda açılıyor, buton çalışıyor; 3 alarmda açılıyor, buton saksının arkasında; 4 alarmda açılmıyor, buton çalışıyor. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 718
+    },
+    {
+      "tip": "p",
+      "metin": "Yalnız 4. Çünkü alarmda açılmıyor.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "1 ve 4. Çünkü birinde buton yok, birinde alarm bağlantısı çalışmıyor.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "1, 3 ve 4. Çünkü üçünde de açma yollarından biri kullanılamıyor.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Hiçbiri. Çünkü her kapının en az bir açma yolu var.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Buton, yangın dışındaki acil durumlarda da gereklidir. 1 numaralı kapıda buton yok, 3 numaralı kapıda butona ulaşılamıyor."
+        ],
+        [
+          "B neden eksik?",
+          "3 numarada buton var, ama saksının arkasında. Kolay erişilemeyen buton ölçütü karşılamaz."
+        ],
+        [
+          "D neden yanlış?",
+          "Açma yolları birbirinin yedeğidir. Biri arızalanınca öbürü kapıyı açmalıdır."
+        ],
+        [
+          "C neden doğru?",
+          "Butonun varlığını, yerini ve alarmla açılmayı birlikte değerlendirir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Kilitli kapıda üç soru sor: Alarmla açılıyor mu? Buton var mı? Butona ulaşılıyor mu? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-susturulan-alarm",
+      "metin": "Sen YGU olsaydın? Susturulan alarm"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir öğrenci yurdunda periyodik kontrol yapıyorsun. Kapılardaki manyetik kilitlerle ilgili üç bilgi edindin. Raporuna ne yazarsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Butona basıldı, çıkış kapısının kilidi açıldı.",
+          "Bugün kendin gördün."
+        ],
+        [
+          "2",
+          "Kayda göre alarm verilince bütün kapılar açılmış.",
+          "Belgeden okudun."
+        ],
+        [
+          "3",
+          "Panelin yanındaki talimatın ilk adımı: “Alarmı sustur.” Susturunca kapıların ne yaptığı yazmıyor.",
+          "Bugün kendin gördün."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kapılar için “uygun değil” yazarım; talimat yanlış.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "“Uygun” yazar, talimattan söz etmem.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Ölçütler için “uygun” yazar, susturma sonrası durumu açıklamada sorarım.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Alarmı kendim çalıştırır, susturup kapıları denerim.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden yanlış?",
+          "Talimatın kapıları kilitlediğini gösteren bir bilgi yok. Tahmine dayanarak eksiklik yazılmaz."
+        ],
+        [
+          "B neden eksik?",
+          "Castle Hayne’deki sorun tam olarak bu ayrıntıdan çıktı. Bilinmeyen nokta yönetime sorulmalıdır."
+        ],
+        [
+          "D neden yanlış?",
+          "Alarm testini yetkili kişiler yapar. Habersiz bir alarm, binada paniğe yol açabilir."
+        ],
+        [
+          "C neden doğru?",
+          "Formdaki ölçütlere uyar ve cevapsız kalan soruyu görünür hâle getirir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir güvenlik düzeni için yalnız “çalışıyor mu?” diye sorma. “Ne zamana kadar çalışıyor?” diye de sor."
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Bunu ancak kapıda yapılan deneme gösterir.",
+      "vurgu": "Alarmın çalması yetmez. Kapının da açılması gerekir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Alarm ile kilidin birlikte denendiğini gösteren kaydı iste.",
+        "Acil açma butonunun kapının yanında ve erişilir olduğunu kontrol et.",
+        "Alarm susturulunca kapının açık kalıp kalmadığını sor.",
+        "Anahtarı veya kartı yangında çıkış yolu sayma.",
+        "Kilidi kaldırırken içeridekilerin günlük güvenliğini de düşün."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Kuzey Karolina Sağlık Hizmetleri Denetim Birimi (NC DHSR), Rivers Edge of Lumberton denetim tutanağı, 22.05.2025 (info.ncdhhs.gov)."
+    },
+    {
+      "metin": "Kuzey Karolina Sağlık Hizmetleri Denetim Birimi (NC DHSR), Castle Creek Memory Care tutanağı, 19.10.2016 (info.ncdhhs.gov)."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 47, 81, 82 ve 84. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 30, 47, 83 ve 85. Yürürlük tarihi: 01.01.2028."
+    },
+    {
+      "metin": "Periyodik Kontrol Formu (EK-6), hazırlık metni: Kaçış Yolu Kapıları, 3. ve 4. ölçütler."
+    }
+  ],
+  "not": "Bu vaka, resmî denetim tutanaklarına dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 28.12.2026."
+}

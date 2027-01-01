@@ -38,14 +38,14 @@
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vakalar-hero.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-dizel-pompa.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-grand-kartal-yangin.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-gayrettepe-yangin.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-aladag-yurt.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-davutpasa.webp</image:loc></image:image>
-    <image:image><image:loc>https://ygurehberi.com/img/vaka-pompa-test.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-yetmeyen-su-basinci.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yangin-alarm.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yangin-kapisi.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-sprinkler.webp</image:loc></image:image>
@@ -55,6 +55,16 @@
     <image:image><image:loc>https://ygurehberi.com/img/vaka-yagmurlama-basligi.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-tavan-arkasi.webp</image:loc></image:image>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-dumanli-merdiven.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-alarm-test-raporu.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-manyetik-kilitli-kapi.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-eksik-kapi-listesi.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-eklenen-basliklar.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kimyasal-tank.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kesik-yangin-hatti.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-dedektorsuz-dolap.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-itfaiye-asansor-anahtari.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-tam-kapanmayan-kapi.webp</image:loc></image:image>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-alarm-paneli-bolge.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren/yangin-pompasi-proje-saha-farki</loc>
@@ -80,6 +90,11 @@
     <loc>https://ygurehberi.com/vakalarla-ogren/davutpasa-patlamasi</loc>
     <lastmod>2026-12-25</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-davutpasa.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/hortumda-su-vardi-basinc-neden-yetmedi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-yetmeyen-su-basinci.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/vakalarla-ogren/onayli-yangin-alarm-projesi-yoksa</loc>
@@ -125,6 +140,56 @@
     <loc>https://ygurehberi.com/vakalarla-ogren/merdiven-vardi-neden-kullanilamadi</loc>
     <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://ygurehberi.com/img/vaka-dumanli-merdiven.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/raporda-gecti-yaziyor-peki-ne-denendi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-alarm-test-raporu.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/alarm-calisti-kapi-neden-acilmadi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-manyetik-kilitli-kapi.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/107-yangin-kapisi-var-rapor-hangilerini-atladi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-eksik-kapi-listesi.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/basliklar-eklendi-hesap-yenilendi-mi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-eklenen-basliklar.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/tahliye-karari-ne-zaman-kaldirilir</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kimyasal-tank.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/su-basildi-hortuma-neden-ulasmadi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-kesik-yangin-hatti.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/alarm-bakimliydi-dolapta-dedektor-var-miydi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-dedektorsuz-dolap.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/itfaiye-geldi-asansor-anahtari-neden-calismadi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-itfaiye-asansor-anahtari.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/kapi-kapandi-peki-dumani-tutacak-mi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-tam-kapanmayan-kapi.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/vakalarla-ogren/alarm-caldi-peki-yangin-nerede</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://ygurehberi.com/img/vaka-alarm-paneli-bolge.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://ygurehberi.com/calisma-alanlari</loc>
@@ -229,7 +294,7 @@
   </url>
   <url>
     <loc>https://ygurehberi.com/teknik-makaleler</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
 
   </url>
   <url>
@@ -1480,6 +1545,11 @@
   <url>
     <loc>https://ygurehberi.com/teknik-makaleler/kilavuz-ile-yonetmelik-celisirse-hangisi-uygulanir</loc>
     <lastmod>2026-10-31</lastmod>
+
+  </url>
+  <url>
+    <loc>https://ygurehberi.com/teknik-makaleler/otoparklarda-elektrikli-arac-sarji-ve-yangin-guvenligi</loc>
+    <lastmod>2027-01-01</lastmod>
 
   </url>
   <url>

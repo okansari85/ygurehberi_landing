@@ -1,0 +1,1635 @@
+{
+  "kod": "YGR-006",
+  "yol": "otoparklarda-elektrikli-arac-sarji-ve-yangin-guvenligi",
+  "baslik": "Otoparklarda Elektrikli Araç Şarjı ve Yangın Güvenliği",
+  "ozet": "Elektrikli araç şarjı, Bina Yangın Yönetmeliği (BYY) ile Türkiye’de ilk kez bina yangın mevzuatının konusu oldu. Yönetmelik 27 Kasım 2026 tarihli ve 33443 sayılı Resmî Gazete’de yayımlandı, 1 Ocak 2028’de yürürlüğe girecek. O tarihe kadar 2007 tarihli Binaların Yangından Korunması Hakkında Yönetmelik (BYKHY) uygulanır.",
+  "etiketler": [
+    "Bina Sistemleri"
+  ],
+  "yayin": "2027-01-01",
+  "bloklar": [
+    {
+      "tip": "p",
+      "metin": "Yeni kuralların merkezinde otoparkları düzenleyen 60. madde var. Madde şarjı yasaklamıyor. Şarj sistemlerinin sayısını ve yerini sınırlıyor, fazlasını itfaiyenin değerlendirmesine bağlıyor ve bazı durumlarda kurulumu tümüyle kapatıyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu yaklaşımın teknik bir gerekçesi var. Araştırmalar, bataryalı araçların içten yanmalılardan daha seyrek yandığını gösteriyor. Ancak batarya ısıl kaçağa girdiğinde yanıcı ve zehirli gaz çıkışı, alev jeti ve yeniden tutuşma görülebiliyor. Kapalı otoparkta bu özellikler hem tahliyeyi hem müdahaleyi zorlaştırır."
+    },
+    {
+      "tip": "p",
+      "metin": "Makale üç aşamayı ele alır: şarj alanının tasarımı, yangın anında müdahale ve olay sonrasında hasarlı aracın ve bataryanın taşınması. Ekte FireTech’in süren araştırması tanıtılır."
+    },
+    {
+      "tip": "p",
+      "metin": "Metinde şarj yeri aracın park gözünü, şarj ünitesi cihazı, şarj sistemi ise cihazı besleme hattı ve koruma donanımıyla birlikte anlatır."
+    },
+    {
+      "tip": "h2",
+      "id": "karar-akisi",
+      "metin": "Karar akışı"
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1600,
+      "yukseklik": 904,
+      "aciklama": "Şekil 1. Otoparkta şarj kurulumu için karar akışı",
+      "src": "/img/makale/ygr-006-1.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Müstakil konutlar dışında ev tipi priz, akışın hiçbir kolunda seçenek değildir (md. 60/6)."
+    },
+    {
+      "tip": "h2",
+      "id": "kurulum-yasaklari-ve-istisnalar",
+      "metin": "Kurulum yasakları ve istisnalar"
+    },
+    {
+      "tip": "p",
+      "metin": "BYY iki durumda şarjı yasaklar: araç asansörlü kapalı otoparkta ve müstakil konutlar dışında ev tipi prizden. Mevcut yapılarda bu kurallara uyulması esastır; uyulamıyorsa mahallî itfaiyenin görüşüne göre işlem yapılır (md. 141/4)."
+    },
+    {
+      "tip": "h3",
+      "metin": "Araç asansörlü kapalı otoparklarda şarj yasağı"
+    },
+    {
+      "tip": "p",
+      "metin": "Araçların asansörle alındığı kapalı otoparklarda elektrikli araç şarj sistemi kurulamaz (md. 60/5). Bu fıkrada oran veya itfaiye onayıyla kurulum yolu öngörülmemiştir; mevcut yapılar için md. 141/4’e bakılır."
+    },
+    {
+      "tip": "p",
+      "metin": "Maddede gerekçe yer almaz, ancak müdahale açısından risk açıktır. Rampası olmayan otoparkta yanan araç dışarı çekilemez, itfaiye ekipmanı kata araçla ulaşamaz ve asansör yangında devre dışı kalabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Yasak, şarj sistemine yöneliktir. Madde 60, elektrikli aracın bu otoparklara park etmesini yasaklamaz. Kapalı otoparka giriş yasağı LPG’li ve CNG’li araçlar içindir; LPG’li araçlar için alışveriş merkezlerinde koşullu istisna vardır (md. 60/10)."
+    },
+    {
+      "tip": "h3",
+      "metin": "Ev tipi prizden şarj ve müstakil konut istisnası"
+    },
+    {
+      "tip": "p",
+      "metin": "Müstakil konutlar dışında, şarj kablosuyla ev tipi prizden araç şarj edilemez (md. 60/6). Kabloda kontrol ünitesi ve güvenlik protokolü bulunması sonucu değiştirmez."
+    },
+    {
+      "tip": "p",
+      "metin": "Buna göre araçla birlikte verilen, üzerinde kontrol kutusu olan taşınabilir şarj kabloları da apartman ve site otoparkında prizle kullanılamaz. Hüküm kapalı otoparkla sınırlı değildir."
+    },
+    {
+      "tip": "p",
+      "metin": "Teknik açıdan temel sorun elektrik tesisatıdır. Ev tipi priz ve hattı, saatlerce süren yüksek akım için tasarlanmamıştır. Gevşek bağlantı veya yetersiz kesit, prizde ve kabloda aşırı ısınmaya yol açabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Müstakil konut yasağın dışındadır, ancak risk aynıdır. Burada da ayrı hat, uygun kaçak akım koruması ve yetkili elektrikçi kontrolü önerilir. En güvenli çözüm sabit şarj ünitesidir; uzatma kablosu kullanılmamalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "sarj-sistemlerinin-otoparka-dagitilmasi",
+      "metin": "Şarj sistemlerinin otoparka dağıtılması"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapalı otoparkta kurulabilecek şarj sistemi sayısı, katın dışarıyla bağlantısına göre belirlenir (md. 60/3):"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kat",
+        "Üst sınır",
+        "100 araçlık katta"
+      ],
+      "satirlar": [
+        [
+          "Doğrudan dışarıya giriş ve çıkışı olan kat",
+          "Kat kapasitesinin %20’si",
+          "20"
+        ],
+        [
+          "Diğer katlar",
+          "Kat kapasitesinin %10’u",
+          "10"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Oran, binanın toplamına değil, her katın kendi kapasitesine uygulanır. Örneğin 100’er araçlık iki bodrum kattan yalnızca birincisi doğrudan dışarı açılıyorsa sınır 20 + 10 = 30 şarj sistemidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Bir kattaki fiziki koşullar kuruluma engelse, o katın payı toplam oran korunarak diğer katlara aktarılabilir. Örnekteki binada ikinci bodrum uygun değilse 30 sistemin tamamı birinci bodrumda planlanabilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Otoparkın açık mı kapalı mı olduğu baştan belirlenmelidir. Bir katın açık sayılması için en az iki farklı dış cephedeki açık alanların toplamı, o katın toplam park alanının %5’ini aşmalıdır (md. 60/1). Bu şartı sağlamayan otopark kapalı kabul edilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Açıklıklar iki cephedeyse bu cepheler karşılıklı olmalı ve her açıklık, gerekli toplam açıklığın yarısından büyük olmalıdır. Kurangleze bakan açıklıklarda boşluk genişliği en az kat yüksekliği kadar olur, eklenen her kat için bunun yarısı kadar artırılır (md. 60/2)."
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1600,
+      "yukseklik": 657,
+      "aciklama": "Şekil 2. Açık ve kapalı otopark ayrımı ile kuranglez ölçüsü (md. 60/1 ve 60/2)",
+      "src": "/img/makale/ygr-006-2.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Sistemler ayrıca Elektrik İç Tesisleri Yönetmeliği’ne ve ilgili standarda uygun kurulmalıdır. BYY, şarj sistemini yalnızca cihaz olarak görmez; besleme hattını, koruma, kontrol ve ölçüm donanımını ve acil enerji kesmeyi de tanıma dâhil eder (md. 4)."
+    },
+    {
+      "tip": "p",
+      "metin": "Kapalı otoparktaki elektrik panoları ve dağıtım kutuları su baskınından etkilenmeyecek biçimde yerleştirilir (md. 60/7)."
+    },
+    {
+      "tip": "h2",
+      "id": "asgari-zorunluluk-ust-sinir-ve-elektrik-gucu",
+      "metin": "Asgari zorunluluk, üst sınır ve elektrik gücü"
+    },
+    {
+      "tip": "p",
+      "metin": "Üç ayrı soru sık sık birbirine karıştırılır:"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Soru",
+        "Dayanak",
+        "Yanıt"
+      ],
+      "satirlar": [
+        [
+          "Kaç yer hazırlamak zorundayım?",
+          "Otopark Yönetmeliği, 2021 değişikliği",
+          "Yeni yapılacak bir binanın en az 20 araçlık otopark yapması zorunluysa, bu yerlerin en az %5’i şarj ünitesiyle birlikte elektrikli araçlara ayrılır. Sonuç 1’den az çıksa bile en az 1 yer ayrılır. Örneğin 60 araçlık zorunlu otoparkta 3 yer gerekir. Yeni yapılacak bölge otoparkı, genel otopark ve AVM otoparkında oran en az %10’dur. Örneğin 400 araçlık AVM otoparkında 40 yer gerekir."
+        ],
+        [
+          "En çok kaç sistem kurabilirim?",
+          "BYY md. 60/3",
+          "Kapalı otoparkta, doğrudan dışarı açılan katta kapasitenin en çok %20’si, diğer katlarda en çok %10’u kadar sistem kurulabilir. Daha fazlası için itfaiyenin uygun görüşü gerekir."
+        ],
+        [
+          "Aynı anda kaç araç şarj olabilir?",
+          "Elektrik projesi",
+          "Bu sayı, binanın şarj için ayırabildiği elektrik gücüne bağlıdır. Hesabı elektrik mühendisi yapar."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "30.000 m²’den büyük AVM’de en az bir, 70.000 m²’den büyük AVM’de en az iki ünite hızlı şarj özelliğinde olmalıdır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Örnek.",
+      "metin": "28 şarj ünitesinin her biri 11 kW ise hepsi aynı anda 308 kW çeker. Yapı şarja yalnız 110 kW ayırabiliyorsa aynı anda 10 araç tam güçle şarj olur. Yük yönetimi bu gücü paylaştırabilir, ancak yetkili elektrik mühendisinin projesinin yerini tutmaz. Yani BYY’nin izin verdiği sayı, elektrik altyapısının yeterli olduğunu göstermez."
+    },
+    {
+      "tip": "h2",
+      "id": "ornek-uygulama-uc-bodrumlu-site-otoparki",
+      "metin": "Örnek uygulama: üç bodrumlu site otoparkı"
+    },
+    {
+      "tip": "p",
+      "metin": "220 araçlık bir sitede yalnızca birinci bodrum doğrudan dışarı açılıyor. Malikler 40 şarj sistemi istiyor."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kat",
+        "Kapasite",
+        "Oran",
+        "Şarj sınırı"
+      ],
+      "satirlar": [
+        [
+          "1. bodrum",
+          "60",
+          "%20",
+          "12"
+        ],
+        [
+          "2. bodrum",
+          "80",
+          "%10",
+          "8"
+        ],
+        [
+          "3. bodrum",
+          "80",
+          "%10",
+          "8"
+        ],
+        [
+          "Toplam",
+          "220",
+          "",
+          "28"
+        ]
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1600,
+      "yukseklik": 792,
+      "aciklama": "Şekil 3. Örnek otoparkta şarj sistemlerinin katlara dağılımı, kesit görünüşü",
+      "src": "/img/makale/ygr-006-3.webp"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Başvurusuz kurulabilecek sayı 28’dir. Kalan 12 sistem için ihtiyaç karar defterine işlenir ve itfaiyeye başvurulur.",
+        "Üçüncü bodrum fiziki olarak uygun değilse 8 sistemlik pay üst katlara aktarılabilir. Toplam yine 28 kalır.",
+        "İlave 12 sistem için birinci bodrum önerilir. Dışarıya yakınlık hem müdahaleyi hem yanan aracın çıkarılmasını kolaylaştırır."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Hesap kesirli çıkarsa aşağı yuvarlamak güvenli yorumdur. Yönetmelik yuvarlama kuralı vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "ilave-sarj-sistemi-yonetim-karari-ve-basvuru",
+      "metin": "İlave şarj sistemi: yönetim kararı ve başvuru"
+    },
+    {
+      "tip": "p",
+      "metin": "Oranlar ihtiyacı karşılamıyorsa sınır, itfaiyenin yazılı uygun görüşüyle aşılabilir (md. 60/3):"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Bina sahibi veya yöneticisi, şarja erişimin yetersiz olduğunu ve ilave sistem ihtiyacını belirler.",
+        "Bu tespit karar defterine işlenir.",
+        "Mahallî itfaiye teşkilatına yazılı başvuru yapılır.",
+        "İtfaiye otoparkı değerlendirir.",
+        "Uygun bulursa ilave sistemlerin katlardaki yerleşimini yazılı olarak bildirir.",
+        "Kurulum bu yerleşime göre yapılır."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Madde, ilave sistem için bir üst oran veya itfaiyenin cevap süresini belirtmiyor. Karar yeter sayısına da değinmiyor; bu konu Kat Mülkiyeti Kanunu’nun (KMK) alanındadır."
+    },
+    {
+      "tip": "p",
+      "metin": "Apartman ve sitelerde aranan çoğunluk, ünitenin kime hizmet edeceğine göre değişir:"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Ortak kullanım için ünite: Bakanlığın 23.07.2024 tarihli görüşü, KMK md. 42 uyarınca kat maliklerinin sayı ve arsa payı çoğunluğunu yeterli görür.",
+        "Ortak otoparkta kişiye özel ünite: Konu tartışmalıdır. 2024 tarihli bir değerlendirme, KMK md. 19/2 uyarınca maliklerin beşte dördünün onayını arar. Bakanlık görüşünü esas alan yorumlar ise sayı ve arsa payı çoğunluğunu yeterli görür. Sonradan itiraz veya dava yaşamamak için maliklerin beşte dördünün yazılı onayını almak daha güvenlidir.",
+        "Bağımsız bölümün eklentisi olan park yeri: Mevcut elektrik tesisatı değişmiyor, ortak alanlar ve diğer bölümler etkilenmiyorsa kurul kararı gerekmediği kabul edilir."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Onay almadan yapılan kurulum dava konusu olabilir. Yargıtay 5. Hukuk Dairesi (03.03.2025, 2024/9886 E., 2025/2810 K.), aracını şarj etmek için ana binanın duvarını delip kablo geçiren malike karşı açılan davada kabul kararını onadı. Davada kablonun kaldırılması ve duvarın eski hâline getirilmesi istenmişti. Kararda şarj ünitesi için hangi çoğunluğun gerektiği belirtilmemiştir."
+    },
+    {
+      "tip": "p",
+      "metin": "Site ve apartmanların ortak otoparkında şarj ünitesi için gereken elektrik tesisatı, 11 Mart 2025’ten beri yapı ruhsatına tabi değildir (Planlı Alanlar İmar Yönetmeliği md. 59). Bu muafiyet izinsiz kurulum anlamına gelmez. Aynı fıkra; taşıyıcı sistemin etkilenmemesini, KMK uyarınca muvafakat alınmasını, uygulama projesinin fenni mesuliyet taahhütnamesiyle idareye sunulmasını ve idareden izin alınmasını şart koşar."
+    },
+    {
+      "tip": "p",
+      "metin": "Kat malikleri kurulu kararı itfaiyenin uygun görüşünün yerine geçmez. İtfaiyenin görüşü de kurul kararını gereksiz kılmaz."
+    },
+    {
+      "tip": "h2",
+      "id": "itfaiyenin-degerlendirme-kriterleri",
+      "metin": "İtfaiyenin değerlendirme kriterleri"
+    },
+    {
+      "tip": "p",
+      "metin": "İtfaiye dört başlığa bakar. Yönetmelik, başlıkları sayar, ayrıntılı ölçüt vermez. Sağ sütun, başvuru dosyası için önerimizdir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kriter",
+        "Dosyada gösterilmesi önerilen"
+      ],
+      "satirlar": [
+        [
+          "Araç trafiği ve manevra güvenliği",
+          "Şarj yerlerini, şerit genişliklerini ve dönüşleri gösteren kat planı"
+        ],
+        [
+          "Kaçış yolları",
+          "Şarj yerlerinin çıkışlara, yangın güvenlik hollerine ve merdivenlere uzaklığı"
+        ],
+        [
+          "Yangın güvenlik sistemlerinin kullanılabilirliği",
+          "Yağmurlama, algılama, yangın dolabı ve duman tahliyesinin kapsamı, son bakım raporları"
+        ],
+        [
+          "Enerji kesme noktalarının konumu",
+          "Butonların ve panoların yeri, tek hat şeması, kesme senaryosu"
+        ]
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "guvenli-sarj-alani-yerlesimi",
+      "metin": "Güvenli şarj alanı yerleşimi"
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 848,
+      "aciklama": "Şekil 4. Önerilen şarj alanı yerleşimi, plan görünüşü",
+      "src": "/img/makale/ygr-006-4.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Şekil, BYY’nin istediği tedbirleri uluslararası rehberlerdeki iyi uygulamalarla birleştiren bir öneridir. Tablodaki ölçüler üç kaynaktan alındı: Birleşik Krallık Sıfır Emisyonlu Araçlar Ofisi (OZEV) ile Arup, Avrupa Komisyonu Sürdürülebilir Ulaştırma Forumu (STF) ve Avustralya’daki Yeni Güney Galler İtfaiyesi (FRNSW):"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Tedbir",
+        "Uluslararası örnek",
+        "Kaynak"
+      ],
+      "satirlar": [
+        [
+          "Enerji kesme",
+          "Her katta elle çalışan bir kesici bulunur, itfaiye girişine veya alarm paneline yakın konur; City of London örneğinde yangın algılanınca şarj otomatik kesilir ve sistem yalnızca elle yeniden açılır",
+          "Birleşik Krallık, OZEV/Arup"
+        ],
+        [
+          "Ünite çevresi",
+          "900–1.200 mm net boşluk (City of London örneği)",
+          "OZEV/Arup"
+        ],
+        [
+          "Çarpma koruması",
+          "BS 6180 veya PAS 68’e uygun bariyer",
+          "OZEV/Arup"
+        ],
+        [
+          "Taşıyıcı sistem",
+          "Yağmurlama gibi ek önlem yoksa en az 60 dakika yangın dayanımı değerlendirilmeli",
+          "OZEV/Arup"
+        ],
+        [
+          "Yan yana araç sayısı",
+          "En çok 3 araç yan yana park eder, gruplar birbirinden ayrılır (Slovakya)",
+          "AB, STF rehberi"
+        ],
+        [
+          "Yağmurlama tasarımı",
+          "Orta Tehlike-2 (OH2) sınıfına göre tasarlanır: 144 m² alana dakikada 5 mm su verilir (ıslak sistem)",
+          "AB, STF rehberi"
+        ],
+        [
+          "Bakım",
+          "Yılda bir gözle kontrol, 5 yılda bir bağımsız muayene",
+          "AB, STF rehberi"
+        ],
+        [
+          "Müdahale bilgisi",
+          "Kamera, itfaiyeye otomatik bildirim, olay öncesi müdahale planı",
+          "Avustralya, FRNSW"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu değerler Türkiye’de bağlayıcı değildir. AB rehberi, hasarlı, yangına maruz kalmış, suya batmış veya geri çağrılmış elektrikli araçların hiçbir otopark yapısına alınmamasını da öneriyor. Bu kuralı site iç yönergesine eklemek yerinde olur."
+    },
+    {
+      "tip": "h2",
+      "id": "yanginin-yayilmasini-onleme",
+      "metin": "Yangının yayılmasını önleme"
+    },
+    {
+      "tip": "p",
+      "metin": "Kapalı veya katlı açık otoparklarda, şarj alanında çıkan yangının diğer alanlara yayılmasını önleyecek tedbir alınması zorunludur (md. 60/4). Madde, tedbirin türünü belirtmez, seçimi projeciye bırakır."
+    },
+    {
+      "tip": "p",
+      "metin": "Yönetmeliğin diğer hükümleri bir taban oluşturur. Otopark, yangın kompartımanı olarak tasarlanması gereken alanlar arasındadır (md. 24/2). Toplam alanı 300 m²’yi aşan kapalı ve katlı açık otoparklarda otomatik yağmurlama sistemi kurulur (md. 98/2-c). BYKHY’de bu eşik 600 m² idi."
+    },
+    {
+      "tip": "p",
+      "metin": "Otoparkın taşıyıcı ve ayırıcı elemanları için de süreler tanımlıdır:"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Kapalı otopark için kural",
+        "Dayanak"
+      ],
+      "satirlar": [
+        [
+          "Yangına dayanım, bodrum",
+          "Bodrum derinliği 10 m’den azsa 60 dakika, fazlaysa 90 dakika",
+          "EK-3"
+        ],
+        [
+          "Yangına dayanım, zemin ve üstü",
+          "Bina yüksekliğine göre 30–120 dakika",
+          "EK-3"
+        ],
+        [
+          "Kompartıman alanı",
+          "Üst sınır yok",
+          "EK-4"
+        ],
+        [
+          "Tek yönlü kaçış uzaklığı",
+          "En çok 15 m; yapının bütününde yağmurlama varsa 25 m",
+          "EK-6"
+        ],
+        [
+          "Birden fazla yönlü kaçış uzaklığı",
+          "En çok 45 m; yapının bütününde yağmurlama varsa 60 m",
+          "EK-6"
+        ],
+        [
+          "Bodrum otoparkındaki asansör önü",
+          "Korunumlu hol veya koridor; yalnız tek bir ticari bölümün katlarına hizmet eden asansör hariç",
+          "md. 62/7"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kompartıman alanının sınırsız olması önemlidir: Büyük bir otopark tek kompartıman kalabilir. Şarj alanını ayıracak tedbir bu yüzden md. 60/4 kapsamında ayrıca tasarlanmalıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Tasarım TS EN 12845’e göre yapılır (md. 98/4). Otoparkta ayrıca yeri ve sayısı TS ISO/TS 11602-1’e göre belirlenen tekerlekli söndürücü bulundurulur (md. 101/2)."
+    },
+    {
+      "tip": "p",
+      "metin": "Yağmurlamanın katkısı tam ölçekli deneylerde ölçüldü. İsveç Araştırma Enstitüleri (RISE) ile ABD Ulusal Yangından Korunma Birliği’nin (NFPA) araştırma vakfının ortak çalışmasında yağmurlamasız elektrikli araç yangını yaklaşık 7,5 MW’a ulaştı. Aracın çevresindeki sıcaklık yağmurlamasız deneyde 150–250 °C, yağmurlamalı deneylerde en çok 40 °C dolayındaydı. Araç içi ise iki durumda da 900 °C’ye yakındı. Yani yağmurlama, aracı söndürmekten çok yangının yandaki araca geçmesini zorlaştırır."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu tabanın üzerine şu önlemler önerilir:"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Şarj yerlerini kaçış merdivenlerinden, asansör hollerinden ve teknik hacimlerden uzağa yerleştirmek.",
+        "Şarj yerlerini tek sırada yığmak yerine küçük gruplara ayırmak, grupları yangına dayanıklı duvar veya boşlukla bölmek.",
+        "Kablo ve tesisat geçişlerini yangın durdurucuyla kapatmak.",
+        "Yağmurlama tasarımının şarj alanı için yeterliliğini hidrolik hesapla yeniden doğrulamak.",
+        "Şarj ünitelerini araç çarpmasına karşı korumak."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "sondurme-sistemleri",
+      "metin": "Söndürme sistemleri"
+    },
+    {
+      "tip": "p",
+      "metin": "Otoparkta söndürme sisteminin gerçekçi hedefi bataryayı söndürmek değil, yangını tek araçta tutmaktır. Fransız risk enstitüsü Ineris’in incelemesi de yağmurlama ve su sisini en çok bu iş için uygun buluyor. Bu sistemler itfaiye gelene kadar zaman kazandırır."
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 692,
+      "aciklama": "Şekil 5. Sabit su sisteminin etkisi, yandan şematik görünüş",
+      "src": "/img/makale/ygr-006-5.webp"
+    },
+    {
+      "tip": "h3",
+      "metin": "BYY’ye göre otoparkta gereken sistemler"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sistem",
+        "Kapalı veya katlı açık otoparkta koşul",
+        "Madde"
+      ],
+      "satirlar": [
+        [
+          "Otomatik yağmurlama",
+          "Toplam alan 300 m²’den büyükse kurulur.",
+          "98/2-c"
+        ],
+        [
+          "Yangın dolabı",
+          "Toplam alan 300 m²’den büyükse kurulur. İki dolap arasındaki uzaklık en çok 30 m olur. Binada yağmurlama, katlarda da itfaiye su alma ağzı varsa 45 m’ye çıkabilir.",
+          "96"
+        ],
+        [
+          "İtfaiye su alma ağzı",
+          "Toplam alan 300 m²’den büyükse kurulur. Ağızda debi 400 L/dak, basınç en az 400 kPa olarak tasarlanır.",
+          "96"
+        ],
+        [
+          "Su deposu",
+          "Otopark orta tehlike sınıfındadır; depo, sistemi 60 dakika besleyecek hacimde olur.",
+          "94"
+        ],
+        [
+          "Yangın pompası",
+          "Tek pompa kullanılıyorsa aynı kapasitede bir yedek pompa bulunur. Birden fazla pompa varsa toplam kapasitenin en az %50’si yedeklenir.",
+          "95"
+        ],
+        [
+          "Tekerlekli söndürücü",
+          "Her otoparkta bulundurulur. Yeri ve sayısı TS ISO/TS 11602-1 standardına göre belirlenir.",
+          "101/2"
+        ],
+        [
+          "Elektrik ana panosu",
+          "Panoya TS EN 15004 serisine uygun söndürme sistemi kurulur.",
+          "100"
+        ],
+        [
+          "İtfaiye su verme bağlantısı",
+          "Sulu söndürme sistemi varsa yapılır. Bağlantının çapı en az 100 mm’dir ve 2 adet 65 mm rakoru bulunur. İtfaiye aracı bağlantı ağzına en çok 18 m uzakta durabilmelidir.",
+          "99"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu sistemler birbirinin yerine geçmez. Periyodik muayeneleri yaptırılır ve kayıtları saklanır (md. 102)."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Su deposu için ön hesap.",
+      "metin": "BYY EK-1, otoparkı Orta Tehlike-2 sınıfında sayar. Yağmurlama, yangın dolabı ve hidrant birlikte bulunuyorsa yönetmelik iki ön hesap yolu verir (md. 94):"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Yol",
+        "Hesap",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "EK-9 (A) hazır tablo",
+          "Islak sistem, başlıklar arası yükseklik en çok 15 m",
+          "En az 105 m³"
+        ],
+        [
+          "EK-9 (B) ve (C) debi hesabı",
+          "(5 mm/dak × 144 m²) + 100 dolap + 400 hidrant = 1.220 L/dak, 60 dakika",
+          "73,2 m³"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Hidrolik hesap yapılırsa onun sonucu esas alınır. İki yol arasındaki fark büyük olduğu için şarj alanı bulunan otoparkta hidrolik hesap öneririz. OZEV/Arup belgesindeki City of London örneğinde daha yüksek bir ölçüt, 230 m² üzerinde 8 mm/dak kullanılmıştır; yalnız yağmurlama için 60 dakikada 110,4 m³ eder. Mevcut depo, şarj alanı eklenmeden önce yeniden hesaplanmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Yağmurlama mı, su sisi mi?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Özellik",
+        "Yağmurlama",
+        "Yüksek basınçlı su sisi"
+      ],
+      "satirlar": [
+        [
+          "Etki",
+          "İri damla; yüzeyi ıslatır ve soğutur",
+          "İnce damla; gazı soğutur, buharlaşarak ısı alır"
+        ],
+        [
+          "Su ihtiyacı",
+          "Daha yüksek",
+          "Genellikle daha düşük"
+        ],
+        [
+          "Tasarım",
+          "TS EN 12845; yerleşik kurallar",
+          "Üreticiye özgü; yangın deneyiyle kanıtlanmalı"
+        ],
+        [
+          "Batarya içine etkisi",
+          "Sınırlı",
+          "Sınırlı"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Danimarka Yangın ve Güvenlik Teknolojileri Enstitüsü’nün (DBI) üç deneyinde su sisi, yangının 60 cm uzaktaki araçlara geçmesini 30 dakika boyunca önledi. Deneyi, sistemi satan firmalar yaptırdı ve tek model araç kullanıldı. İki deneyde kabinde biriken gazın patlaması deney yapısının arka duvarını söktü. Yani su sisi yayılmayı sınırlasa da gaz patlaması riskini kaldırmaz."
+    },
+    {
+      "tip": "p",
+      "metin": "Önerimiz, standart çözüm olarak yağmurlamadır. Su sisi, su deposuna yer bulunamayan mevcut binalarda deney belgesi ve itfaiye görüşüyle değerlendirilebilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Söndürücü maddelerin bataryaya etkisi"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Madde veya yöntem",
+        "Batarya üzerindeki sonuç",
+        "Nerede işe yarar"
+      ],
+      "satirlar": [
+        [
+          "Su",
+          "En iyi soğutma; kapalı kutuya girmesi zor",
+          "Araç yangını, komşu araçların soğutulması"
+        ],
+        [
+          "Katkılı su",
+          "Küçük ölçekte soğutmayı artırır; ABD’deki Yangın Güvenliği Araştırma Enstitüsü (FSRI) araç yangınında gerekli görmüyor",
+          "Tercihe bağlı"
+        ],
+        [
+          "Kuru kimyevi toz",
+          "Alevi kısa süreli bastırır, soğutmaz",
+          "Batarya tutuşmamış küçük yangın"
+        ],
+        [
+          "Karbondioksit",
+          "Soğutması zayıf, yeniden tutuşma sık; kapalı alanda boğulma tehlikesi",
+          "Enerjisi kesilmiş elektrik panosu"
+        ],
+        [
+          "Temiz gazlar",
+          "Düşük soğutma, yüksek sıcaklıkta zehirli ürün",
+          "Kapalı elektrik odası"
+        ],
+        [
+          "Aerosol",
+          "Yetersiz soğutma",
+          "Kapalı küçük pano"
+        ],
+        [
+          "Köpük",
+          "Soğutması sudan zayıf",
+          "Sıvı yakıt döküntüsü"
+        ],
+        [
+          "Yangın battaniyesi",
+          "Isıl kaçağı durdurmaz, gaz biriktirebilir",
+          "Açık alanda, eğitimli ekip"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Batarya sütunu Ineris incelemesine dayanır. ABD Ulusal İş Güvenliği ve Sağlığı Enstitüsü’nün (NIOSH) batarya paketi deneyleri de tozun alevi geçici söndürdüğünü, ardından yeniden tutuşma olduğunu gösterdi. Sürekli soğutma sağlayan su sisi paketi söndürebildi; ancak bu deneylerde batarya araç içinde değildi."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Taşınabilir söndürücü, batarya yangını için değildir.",
+      "metin": "Eğitimli kişi onu yalnız başlangıçtaki küçük yangında, kaçış yolu arkasındayken kullanabilir. Araç altından duman veya tıslama geliyorsa kullanılmaz, otopark boşaltılır."
+    },
+    {
+      "tip": "h2",
+      "id": "algilama-ve-erken-uyari",
+      "metin": "Algılama ve erken uyarı"
+    },
+    {
+      "tip": "p",
+      "metin": "Otomatik algılama ve uyarı sisteminin gerekli olduğu kapalı veya katlı açık otoparklarda, şarj için uygun tipte algılama ve erken uyarı sistemi kurulur (md. 60/4-b). Ne zaman gerekli olduğunu EK-8 belirler. Yüksekliği 6,50 m’yi veya inşaat alanı 300 m²’yi aşan kapalı veya katlı açık otoparkta otomatik algılama gerekir. Ölçütler binanın tamamına değil, otoparkın kendisine uygulanır."
+    },
+    {
+      "tip": "p",
+      "metin": "Dolayısıyla yeni binaların çoğunda algılama zaten zorunlu olacaktır. Tasarımda asıl soru, sistemin ne kadar erken uyaracağıdır. Batarya olaylarında gaz ve duman alevden önce gelebildiği için yalnızca ısı algılamasına dayanmamak yerinde olur. Alarmın şarjı otomatik kesmesi ve duman tahliyesini başlatması da önerilir."
+    },
+    {
+      "tip": "p",
+      "metin": "Algılama sistemi TS EN 54 serisine uygun olmalıdır (md. 75). Duman algılayıcı uygun veya yeterli değilse sıcaklık, alev ya da başka uygun tip kullanılır (md. 76/4). Yağmurlama başlığı açıldığında akış anahtarı yangın alarmını da devreye sokar (md. 76/7 ve 79)."
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1600,
+      "yukseklik": 830,
+      "aciklama": "Şekil 6. Algılama, alarm, şarj kesme ve duman tahliyesi zinciri",
+      "src": "/img/makale/ygr-006-6.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Sistem kurulduktan sonra da çalışır tutulmalıdır. Standartlardaki periyodik muayeneler yaptırılır. Belgeler saklanır ve periyodik kontrolde sunulur. Bu kontrolü itfaiye, itfaiyenin gerekli gördüğü durumda ise yangın güvenlik uzmanı yapar (md. 85). Sistem 112 Acil Çağrı Merkezi’ne bağlıysa haberleşmeden yönetici, yönetici yoksa yapı sahibi sorumludur (md. 77)."
+    },
+    {
+      "tip": "h2",
+      "id": "acil-elektrik-kesme-butonu",
+      "metin": "Acil elektrik kesme butonu"
+    },
+    {
+      "tip": "p",
+      "metin": "Şarj sistemlerini besleyen enerjiyi hızla kesecek bir acil kesme butonu bulundurulmalıdır (md. 60/4). Madde, butonun yerini ve sayısını belirtmez. Uygulamada şunlar önerilir:"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Butonu şarj alanının içine değil, yangın sırasında da ulaşılabilecek otopark girişine veya kat çıkışına koymak.",
+        "Fosforlu levhayla işaretlemek ve itfaiye planında göstermek.",
+        "Yanlışlıkla basmaya karşı kapaklı, elle kurulan tip seçmek.",
+        "Butonun yalnızca şarj devrelerini kestiğini test etmek; duman tahliyesi, yangın pompası ve acil aydınlatma çalışmaya devam etmelidir."
+      ]
+    },
+    {
+      "tip": "p",
+      "vurgu": "Buton bataryadaki enerjiyi boşaltmaz,",
+      "metin": "yalnız şebeke beslemesini keser. Ayrıntı “Müdahale ekibi için tehlikeler ve önlemler” bölümündedir."
+    },
+    {
+      "tip": "h2",
+      "id": "duman-tahliyesi-ve-mekanik-havalandirma",
+      "metin": "Duman tahliyesi ve mekanik havalandırma"
+    },
+    {
+      "tip": "p",
+      "metin": "BYY, mekanik duman tahliyesi zorunluluğunu daha küçük otoparklara yayar ve hesap yöntemini değiştirir:"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "BYKHY (2007)",
+        "BYY (2026)"
+      ],
+      "satirlar": [
+        [
+          "Mekanik duman tahliyesi eşiği",
+          "2.000 m² üstü kapalı otopark",
+          "1.000 m² üstü kapalı otopark (md. 60/8)"
+        ],
+        [
+          "Kapasite",
+          "Saatte en az 10 hava değişimi",
+          "Taban alanının her m²’si için 300 L/dak"
+        ],
+        [
+          "Araç asansörlü kapalı otopark",
+          "Doğal veya mekanik havalandırma zorunlu",
+          "Mekanik havalandırma zorunlu (md. 60/9)"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Duman tahliyesi, binanın diğer bölümlerine hizmet eden sistemlerden bağımsız olmalıdır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Örnek hesap.",
+      "metin": "1.500 m² kapalı otopark için debi 1.500 × 300 = 450.000 L/dak, yani 27.000 m³/h olur. Tavan yüksekliği 3 m ise bu, saatte 6 hava değişimine karşılık gelir. BYKHY ölçütü aynı hacimde 45.000 m³/h verir. Yeni birim debi, 1,8 m’nin üzerindeki her tavan yüksekliğinde eski ölçütten düşüktür. Bu nedenle şarj alanı bulunan otoparklarda 300 L/dak değeri hedef değil, alt sınır olarak görülmelidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Duman tahliyesi ile havalandırma aynı şey değildir. Havalandırma günlük egzoz ve gazı seyreltir, duman tahliyesi yangında dumanı dışarı atar. Her iki işlevi aynı fanlar görecekse sistem yangın senaryosuna göre boyutlandırılmalıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Tasarımda iki hüküm daha önemlidir. Duman kontrol sistemi uzaktan elle veya algılama sistemiyle otomatik çalıştırılabilir (md. 88/9). Besleme kabloları en az 60 dakika yangına dayanıklı olmalıdır (md. 84/1-e)."
+    },
+    {
+      "tip": "h2",
+      "id": "yangin-aninda-ne-yapilmali",
+      "metin": "Yangın anında ne yapılmalı"
+    },
+    {
+      "tip": "p",
+      "metin": "Bina sakininin görevi yangını söndürmek değil, haber vermek ve uzaklaşmaktır. Aşağıdaki sıra yönetmelik hükmü değil, acil durum planı için önerimizdir:"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Yangın ihbar butonuna basın ve otoparkı boşaltın.",
+        "112’yi arayın; yananın elektrikli araç olduğunu, katı ve şarjda olup olmadığını söyleyin.",
+        "Yolunuzun üzerindeyse ve dumana girmeden ulaşabiliyorsanız acil kesme butonuna basın.",
+        "Aracı hareket ettirmeyin, fişi çekmek için yanına gitmeyin.",
+        "İtfaiyeyi girişte karşılayın; şarj alanı planını ve kesme noktalarını gösterin."
+      ]
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1600,
+      "yukseklik": 602,
+      "aciklama": "Şekil 7. Bina sakini için yangın anında beş adım",
+      "src": "/img/makale/ygr-006-7.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "FSRI, altısı elektrikli, üçü içten yanmalı motorlu dokuz aracı yakarak inceledi. Kurumun yayımladığı önerilere göre müdahale açısından üç sonuç öne çıkıyor:"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Kabin yangını suyla etkili biçimde söndürülebilir, ancak bataryaya bol su dökmek araç yapısı yüzünden etkisiz kalır.",
+        "Batarya yanıyorsa yangın battaniyesi patlama tehlikesi doğurabilir. Kapalı alanda parlama riski özellikle yüksektir.",
+        "İlk yangın kontrol altına alındıktan sonra batarya yeniden tutuşabilir."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bu nedenle battaniye, eğitimsiz kişiler için otoparka asılacak bir çözüm olarak görülmemelidir. Söndürülen araç da izlenmeden bırakılmamalıdır."
+    },
+    {
+      "tip": "h2",
+      "id": "mudahale-ekibi-icin-tehlikeler-ve-onlemler",
+      "metin": "Müdahale ekibi için tehlikeler ve önlemler"
+    },
+    {
+      "tip": "p",
+      "metin": "Elektrikli araç yangınında alev görünen tehlikedir; asıl fark zehirli gaz, yüksek gerilim ve bataryada kalan enerjidir. ABD Ulusal Ulaştırma Güvenliği Kurulu’nun (NTSB) incelediği dört olayın üçünde batarya kazada hasar görmüştü. Bu üçünün hepsi söndürüldükten sonra yeniden tutuştu."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Tehlike",
+        "Önlem"
+      ],
+      "satirlar": [
+        [
+          "Hidrojen florür, metal partikülleri ve diğer zehirli ürünler",
+          "Tam koruyucu giysi ve temiz hava solunum cihazı, rüzgârı arkaya alarak yaklaşma, olay yerinde arındırma"
+        ],
+        [
+          "Yüksek gerilim",
+          "Turuncu kablolara dokunmama, kesme noktası için üreticinin acil müdahale rehberine bakma"
+        ],
+        [
+          "Bataryada kalan enerji",
+          "12 V’un kesilmesi batarya içindeki enerjiyi yok etmez; ABD İtfaiye İdaresi (USFA), hasarlı araçlarda neredeyse bir yıl sonra bile enerji kaldığını aktarıyor"
+        ],
+        [
+          "Sessiz hareket",
+          "Tekerlekleri takozlama, park freni, P konumu"
+        ],
+        [
+          "Yanıcı gaz birikmesi",
+          "Kapalı alanda duman tahliyesini sürdürme, battaniyeyi kapalı alanda kullanmama"
+        ],
+        [
+          "Yeniden tutuşma",
+          "Termal kamerayla kontrol, hazır hortum hattı, izleme"
+        ],
+        [
+          "Kirli söndürme suyu",
+          "Kanala karışmadan toplama"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Tablo; ABD İtfaiye İdaresi (USFA), FSRI ve FRNSW belgelerinden derlendi."
+    },
+    {
+      "tip": "p",
+      "metin": "Su konusunda kaynaklar tam örtüşmez. USFA, batarya yangınlarında çok büyük su ihtiyacına dikkat çeker; Alabama’daki bir olayda 36.000 galondan (yaklaşık 136 m³) fazla su kullanıldı. FSRI’nin 2026 bulgusuna göre ise araca ve bataryaya bol su dökmek, araç yapısı yüzünden etkisizdir. FSRI, önce kabin yangınının söndürülmesini, bu yetmezse suyun çevreyi korumak için kullanılmasını önerir. Deneylerde araçlar yaklaşık 90 dakikada yanıp bitti. Çevreyi koruyarak bataryanın kontrollü yanmasına izin verme kararı olay yeri amirinindir; kapalı otoparkta bu seçenek yapıyı riske atar."
+    },
+    {
+      "tip": "h3",
+      "metin": "İtfaiyenin özel ekipmanları"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Ekipman",
+        "Artısı",
+        "Sınırı"
+      ],
+      "satirlar": [
+        [
+          "Araç altı nozulu",
+          "Ekibi araçtan uzak tutar",
+          "Bir deneyde su bataryada birikmediği için etkili olmadı"
+        ],
+        [
+          "Batarya delici lans",
+          "Suyu paketin içine verebilir",
+          "Sağlam hücreyi tutuşturabilir; Fransız ve Alman itfaiyeleri önermiyor"
+        ],
+        [
+          "Üretici su girişi",
+          "En etkili yöntemdir ve daha az su gerektirir",
+          "Yalnız bazı modellerde var"
+        ],
+        [
+          "Daldırma konteyneri",
+          "Paket açılmışsa iyi soğutur",
+          "Son çaredir; kirli su oluşur ve hidrojen çıkar"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kaynak: Ineris."
+    },
+    {
+      "tip": "h2",
+      "id": "kaza-yapan-veya-yanan-aracin-kaldirilmasi",
+      "metin": "Kaza yapan veya yanan aracın kaldırılması"
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 472,
+      "aciklama": "Şekil 8. Olay yerinden söküme beş aşama ve sorumluları",
+      "src": "/img/makale/ygr-006-8.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın çıkmamış olsa bile ağır çarpma, alttan darbe veya suya batma bataryayı hasarlı saymak için yeterlidir. Tıslama, patlama sesi, olağan dışı koku, duman veya artan sıcaklık ısıl kaçağın belirtileridir. Bu belirtiler varken araç taşınmaz, itfaiye beklenir."
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Taşıma öncesi soğuma doğrulanır. Batarya termal kamerayla kontrol edilir. AB rehberine göre araç ancak ısıl kaçak sürmüyorsa açık havaya çekilebilir. Birleşik Krallık rehberi 50 °C’nin üzerindeki veya yükselen gövde sıcaklığını tehlike işareti sayar; sabit sıcaklık da tek başına güvence değildir.",
+        "Risk kurtarıcıya bildirilir. Bataryanın hasarlı olduğu ve yeniden tutuşabileceği söylenir. Yazılı devir formu önerilir.",
+        "Düz platform kullanılır. Tahrik tekerlekleri dönerse motor akım üretebilir ve yüksek gerilim sistemine zarar verebilir. Birleşik Krallık rehberi teker üzerinde çekmeyi yalnız çarpışmamış araç için, tehlikeden uzaklaştırma amacıyla ve yürüme hızında kabul eder.",
+        "Sarsıntı azaltılır. Yükleme sırasındaki darbe iç hasarı büyütebilir. Kaldırma noktaları üretici rehberinden alınır.",
+        "Araç yol boyunca izlenir. Sıcaklık yükselirse güvenli yerde durulur ve 112 aranır. FSRI, çekiciye bir söndürme ekibinin eşlik etmesini önerir."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Otopark için bir hazırlık daha gerekir: kurtarıcının girebileceği net yükseklik. Alçak tavanlı bodrumda araç ancak tekerlek altı arabalarıyla (dolly) çıkarılabilir. Bu hizmeti verecek firmayla önceden anlaşmak zaman kazandırır."
+    },
+    {
+      "tip": "h2",
+      "id": "karantina-alani",
+      "metin": "Karantina alanı"
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 756,
+      "aciklama": "Şekil 9. Karantina alanı, plan görünüşü",
+      "src": "/img/makale/ygr-006-9.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Hasarlı araç kapalı otoparka, servise veya diğer araçların yanına değil, açık havadaki karantina alanına bırakılır. Önerilen mesafe kaynaklara göre değişir:"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Kaynak",
+        "Asgari mesafe"
+      ],
+      "satirlar": [
+        [
+          "FSRI (ABD, 2026)",
+          "5 m"
+        ],
+        [
+          "USFA (ABD)",
+          "50 ft, yaklaşık 15 m"
+        ],
+        [
+          "Birleşik Krallık kurtarıcı rehberi",
+          "15 m; sağlanamıyorsa risk değerlendirmesi"
+        ],
+        [
+          "FRNSW (Avustralya)",
+          "15 m"
+        ],
+        [
+          "Queensland İtfaiyesi (Avustralya)",
+          "30 m"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "BYY karantina mesafesi belirlemez. 15 m makul bir başlangıçtır; yer yoksa yangına dayanıklı ayırıcı ve yazılı risk değerlendirmesi gerekir."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "İzleme: Birleşik Krallık rehberi 48 saate kadar izleme önerir. Sıcaklık ortam değerine düşmezse karantina sürer.",
+        "Uzun süreli risk: Yeniden tutuşma 3 haftaya kadar görülebilir. Bu nedenle düzenli ölçüm veya uzaktan algılayıcı gerekir.",
+        "Koruma: Araç yağmurdan korunur, çevresi kapatılır, levha konur.",
+        "Suya daldırma: Bazı rehberler risk değerlendirmesinden sonra su dolu konteyneri kabul eder. Kirlenen su tehlikeli atık olarak ele alınmalı, yüksek gerilim parçalarına dokunulmamalıdır."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hasarli-bataryanin-sokulmesi-ve-tasinmasi",
+      "metin": "Hasarlı bataryanın sökülmesi ve taşınması"
+    },
+    {
+      "tip": "p",
+      "vurgu": "Hasarlı bataryayı site görevlisi, çekici sürücüsü veya araç sahibi sökmez.",
+      "metin": "Söküm, yüksek gerilim eğitimi almış yetkili uzmanın işidir. Birleşik Krallık rehberi, uzun depolamada bataryanın uzmana mümkün olan en erken zamanda söktürülmesini önerir. Adli inceleme varsa önce yetkili makamın izni alınır."
+    },
+    {
+      "tip": "p",
+      "metin": "Sökülen batarya tehlikeli maddedir (UN 3480, Sınıf 9). Taşıma kurallarını, tehlikeli malların karayoluyla uluslararası taşınmasına ilişkin anlaşma (ADR) belirler:"
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 792,
+      "aciklama": "Şekil 10. ADR’ye göre paketleme kararı",
+      "src": "/img/makale/ygr-006-10.webp"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Kritik olmayan hasarlı batarya",
+        "Kritik batarya"
+      ],
+      "satirlar": [
+        [
+          "Ölçüt",
+          "Taşımada tehlikeli tepkime beklenmez",
+          "Hızla parçalanabilir, tutuşabilir, tehlikeli ısı veya gaz çıkarabilir"
+        ],
+        [
+          "Paketleme",
+          "P908 veya LP904",
+          "P911 veya LP906 ya da yetkili makamın belirlediği koşul"
+        ],
+        [
+          "Ambalaj performansı",
+          "Paketleme grubu II",
+          "Paketleme grubu I ve doğrulanmış yangın, gaz, parçalanma dayanımı"
+        ],
+        [
+          "Taşıma evrakı",
+          "Özel hüküm 376 ifadesi",
+          "Ek olarak “taşıma kategorisi 0” ifadesi"
+        ],
+        [
+          "Miktar muafiyeti",
+          "Ayrıca değerlendirilir",
+          "Yok"
+        ],
+        [
+          "Havayolu",
+          "Yasak",
+          "Yasak"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "P908 paketinde şu koşullar aranır:"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Her batarya ayrı, sızdırmaz bir iç ambalaja konur.",
+        "Çevresi yanmaz ve iletken olmayan yalıtımla (örneğin vermikülit) doldurulur, sızıntı riskine karşı emici malzeme eklenir.",
+        "Kısa devreye ve harekete karşı korunur.",
+        "Sızdırmaz kapatılan ambalajda gaz tahliye düzeni bulunur.",
+        "30 kg’ı aşan batarya tek başına paketlenir. Elektrikli araç bataryaları genellikle bu sınırın çok üzerindedir.",
+        "Dışa UN 3480, 9A etiketi ve “DAMAGED/DEFECTIVE LITHIUM-ION BATTERIES” ibaresi konur."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Batarya hâlâ aracın içindeyse ADR özel hüküm 667 uygulanır. ADR 2025’te lityum iyon bataryalı aracın numarası UN 3556’dır. İzlenecek yol, hasarın batarya güvenliğine etkisine bağlıdır:"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Durum",
+        "Yapılacak işlem"
+      ],
+      "satirlar": [
+        [
+          "Hasarın batarya güvenliğine önemli etkisi yok",
+          "Araç, özel hüküm 666 koşullarıyla taşınır"
+        ],
+        [
+          "Önemli etkisi var ve batarya güvenle sökülebiliyor",
+          "Batarya sökülür, özel hüküm 376’ya göre ayrı taşınır"
+        ],
+        [
+          "Önemli etkisi var ama güvenle sökülemiyor",
+          "Araç bütün olarak çekilebilir veya özel hüküm 666 koşullarıyla taşınabilir"
+        ],
+        [
+          "Bataryanın durumu doğrulanamıyor",
+          "Araç bütün olarak çekilebilir veya özel hüküm 666 koşullarıyla taşınabilir"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Özel hüküm “önemli etki”yi tanımlamaz. Kararı kimin verdiği ve neye dayandığı yazılı olmalı, üreticinin veya batarya uzmanının görüşü alınmalıdır (öneri). ADR’nin taşımaya izin vermesi karantina ve çekme önlemlerini gereksiz kılmaz."
+    },
+    {
+      "tip": "p",
+      "metin": "ADR 2027, 1 Ocak 2027’de yürürlüğe girer; ADR 2025 kuralları 30 Haziran 2027’ye kadar kullanılabilir. Yeni özel hüküm 680, P911 veya LP906 ambalajı belirli çevre koşullarına bağlı olarak onaylanmışsa uygulanır. Bu durumda gönderen, koşulları yükleyene ve taşımacıya bildirir ve taşıma evrakına ekler. 1 Ocak 2027’den sonraki taşımada tehlikeli madde güvenlik danışmanı (TMGD) yeni metni esas almalıdır."
+    },
+    {
+      "tip": "p",
+      "metin": "Paketleme bilgileri, Alman Elektrik ve Dijital Sanayi Birliği (ZVEI) ile Bavyera İş Teftişi rehberlerinden alındı."
+    },
+    {
+      "tip": "h2",
+      "id": "turkiye-de-tasima-ve-atik-sureci",
+      "metin": "Türkiye’de taşıma ve atık süreci"
+    },
+    {
+      "tip": "p",
+      "metin": "Tehlikeli Maddelerin Karayoluyla Taşınması Hakkında Yönetmelik ADR’yi esas alır. Buna göre:"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Gönderen, doğru sınıflandırmayı yapar, taşıma evrakını hazırlar ve faaliyet belgeli taşımacıyla çalışır (md. 18).",
+        "Paketleyen, sertifikalı ambalaj kullanır, işaret ve etiketi koyar (md. 19).",
+        "Taşımacı, tehlikeli madde taşıma eğitimi belgesi (SRC5) olan sürücü görevlendirir (md. 22).",
+        "Kapsamdaki işletmeler TMGD ile çalışır (md. 8).",
+        "Bildirime tabi kazalar için kaza raporu 30 gün içinde e-Devlet’ten verilir (md. 27)."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yönetmelik, olay yerinden acil kurtarma amaçlı çekmeyi ayrıca açıklamıyor. Bu taşımanın koşulları TMGD ve Ulaştırma ve Altyapı Bakanlığı ile netleştirilmelidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Ömrünü tamamlayan batarya, üreticinin toplama sistemine veya lisanslı geri kazanım tesisine gider. Bataryalar ve Atık Bataryalar Hakkında Yönetmelik Taslağı görüşe açılmıştı; işlemden önce son durumu kontrol edilmelidir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevcut-binalar-icin-takvim",
+      "metin": "Mevcut binalar için takvim"
+    },
+    {
+      "tip": "p",
+      "metin": "Şarj kuralları yalnızca yeni binaları ilgilendirmez. Şarj sistemi kurulmuş veya kurulacak mevcut yapılarda da 60. maddenin 3, 4, 5 ve 6. fıkralarına uyulması esastır (md. 141/4). Uyulamıyorsa mahallî itfaiyenin görüşüne göre işlem yapılır."
+    },
+    {
+      "tip": "p",
+      "metin": "BYKHY’ye uygun tedbirleri alınmış mevcut yapıdan, 141. maddenin 3, 4 ve 5. fıkraları dışında ilave tedbir istenmez (md. 141/1). Bu nedenle 60. maddenin 7, 8 ve 9. fıkralarındaki pano, duman tahliyesi ve havalandırma kuralları böyle yapılara kendiliğinden uygulanmaz. Yapı sahibi isterse BYY’nin tamamına uyabilir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Tarih",
+        "Sonuç"
+      ],
+      "satirlar": [
+        [
+          "27 Kasım 2026",
+          "BYY yayımlandı"
+        ],
+        [
+          "1 Ocak 2028",
+          "BYY yürürlüğe girer, BYKHY kalkar"
+        ],
+        [
+          "1 Ocak 2029",
+          "Mevcut yapılarda şarj tedbirleri için bir yıllık süre dolar (geçici md. 4)"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yürürlükten önce usulüne uygun ruhsat başvurusu yapılmış projeler, talep edilirse BYKHY’ye göre sonuçlandırılabilir."
+    },
+    {
+      "tip": "h2",
+      "id": "yoneticiler-icin-kontrol-listesi",
+      "metin": "Yöneticiler için kontrol listesi"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "☐ Otoparkın açık mı kapalı mı olduğunu ve kat kapasitelerini belirleyin.",
+        "☐ Mevcut şarj sistemlerini %20 ve %10 sınırlarıyla karşılaştırın.",
+        "☐ Ev tipi prizden şarjı sonlandırın.",
+        "☐ Araç asansörü varsa şarj sistemi kurmayın, kurulu olanı itfaiyeyle görüşün.",
+        "☐ Acil kesme butonunu, algılamayı ve yangın yayılımı tedbirini kontrol edin.",
+        "☐ İlave ihtiyaç varsa karar defterine işleyip itfaiyeye yazılı başvurun.",
+        "☐ Yıllık tatbikata elektrikli araç yangını senaryosu ekleyin (öneri).",
+        "☐ Hasarlı elektrikli aracın otoparka alınmamasını iç yönergeye yazın (öneri).",
+        "☐ Düz platformlu kurtarıcıyla önceden anlaşın ve giriş yüksekliğini ölçün (öneri).",
+        "☐ Açık havada karantina yeri belirleyin (öneri).",
+        "☐ Yağmurlama, su deposu ve pompa kapasitesini şarj alanına göre yeniden hesaplatın.",
+        "☐ Şarj için yeterli elektrik gücü bulunduğunu ve elektrik panolarının su baskınından korunduğunu doğrulatın (pano koruması yeni yapılarda zorunlu, BYKHY’ye uygun mevcut yapılarda öneri; md. 60/7 ve 141/1)."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "diger-ulkelerdeki-yaklasim",
+      "metin": "Diğer ülkelerdeki yaklaşım"
+    },
+    {
+      "tip": "p",
+      "metin": "Uluslararası kurallar ortak bir çizgide buluşur: otomatik söndürme, erken algılama ve uzaktan enerji kesme. BYY’deki gibi kat başına oran sınırı ise bu makalede kaynak gösterilen yabancı rehberlerde yaygın değildir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Ülke",
+        "Öne çıkan kural veya öneri"
+      ],
+      "satirlar": [
+        [
+          "ABD",
+          "NFPA 88A (2023), tüm otopark yapılarında yağmurlama ister"
+        ],
+        [
+          "Birleşik Krallık",
+          "Risk değerlendirmesi, kat bazında kesici, en az 60 dakika yapısal dayanım önerilir"
+        ],
+        [
+          "Fransa",
+          "Her kattaki yangın kompartımanı 3.000 m²’den, yağmurlama varsa 6.000 m²’den küçük olur"
+        ],
+        [
+          "İspanya",
+          "22 kW’ın üzerindeki şarjda sıcaklık kontrolü ve duman tahliyesi"
+        ],
+        [
+          "Hollanda",
+          "Elektrikli araç park alanında yağmurlama veya su sisi önerilir"
+        ],
+        [
+          "Lüksemburg",
+          "Kapalı otoparkta yalnız AB uygunluk belgeli araç şarj edilir"
+        ],
+        [
+          "Avustralya",
+          "İç mekânda yağmurlama, alarmla otomatik şarj kesme"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Kaynak: AB, STF rehberi; Birleşik Krallık için OZEV/Arup, Avustralya için FRNSW belgesi."
+    },
+    {
+      "tip": "h2",
+      "id": "sonuc",
+      "metin": "Sonuç"
+    },
+    {
+      "tip": "p",
+      "metin": "BYY, otoparkta şarjı serbest veya yasak bir konu olmaktan çıkarıp projelendirilen bir yangın riski hâline getiriyor. Oranlar başlangıç noktasıdır; güvenliği belirleyen, şarj alanının yeri, erken algılama, yangını tek araçta tutan söndürme sistemi, erişilebilir enerji kesme ve çalışan duman tahliyesidir. Yangından sonraki kaldırma, karantina ve taşıma da aynı planın parçasıdır. Yönetimlerin 2028’i beklemeden envanter çıkarması, itfaiyeyle görüşmeyi de yatırım planını da kolaylaştırır."
+    },
+    {
+      "tip": "h2",
+      "id": "ek-firetech-arastirmasi-firetech-ev-fire-safety",
+      "metin": "Ek: FireTech araştırması (FIRETECH EV FIRE SAFETY)"
+    },
+    {
+      "tip": "p",
+      "metin": "BYY, şarj alanında yangının yayılmasını önleyecek tedbir ister, ama hangi tedbirin ne kadar yeterli olduğunu söylemez (md. 60/4). FireTech, bu boşluğu sayısal verilerle doldurmak için FIRETECH EV FIRE SAFETY çalışmasını yürütüyor."
+    },
+    {
+      "tip": "p",
+      "metin": "Amaç bariyer satmak veya her otoparka aynı mesafeyi önermek değildir. Hangi şarj alanında hangi tedbirin, neden ve hangi koşulda yeterli olabileceğini teknik kanıtla göstermektir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Yöntem"
+    },
+    {
+      "tip": "p",
+      "metin": "Çalışma, yangın ve duman hareketini hesaplayan Fire Dynamics Simulator (FDS) yazılımına dayanıyor. Önce tedbirsiz durum modelleniyor, çünkü bir tedbirin etkisi ancak bu referansla kıyaslanarak ölçülebilir."
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 558,
+      "aciklama": "Şekil 11. FIRETECH EV FIRE SAFETY, ilk araştırma senaryoları",
+      "src": "/img/makale/ygr-006-11.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Yangın gücü, ortam ve ölçüm noktaları mümkün olduğunca sabit tutuluyor. Referans yangını için Almanya’daki SUVEREN projesinin modern binek araç eğrisi kullanılıyor. Bu tasarım yangını, tek aracı temsil eder ve en çok 7 MW’a ulaşır. 12,1 MW’lık daha ağır senaryonun girdileri de hazır; 16 MW’lık üst sınır senaryosu planlanıyor."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Senaryo",
+        "Tepe güç",
+        "Dayanak"
+      ],
+      "satirlar": [
+        [
+          "Referans",
+          "7 MW",
+          "SUVEREN tasarım yangını"
+        ],
+        [
+          "Ağır",
+          "12,1 MW",
+          "Altı elektrikli araç deneyinde ölçülen 4,4–12,1 MW aralığının üst ucu"
+        ],
+        [
+          "Üst sınır (planlanan)",
+          "16 MW",
+          "Olasılıksal modelin %98’lik dilimi: 16,0–16,6 MW"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Aynı model, bugünkü araçlar için ortanca tepe gücü yaklaşık 10 MW olarak veriyor. Bu yüzden 7 MW tek başına iyimser kalır. Üç senaryo da tek aracı temsil eder; birden çok aracın birlikte yanması ayrıca incelenmelidir."
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 622,
+      "aciklama": "Şekil 12. Modele girilen yangın gücü; deney ölçümü veya simülasyon sonucu değildir",
+      "src": "/img/makale/ygr-006-12.webp"
+    },
+    {
+      "tip": "p",
+      "metin": "Eğrilerin altındaki toplam enerji 7 MW’ta yaklaşık 10,3 GJ, 12,1 MW’ta 17,8 GJ’dir. Elektrikli araç deneylerinde ise 4,7–9 GJ ölçüldü. 12,1 MW eğrisi bu nedenle süre bakımından fazla ihtiyatlıdır; sönme evresi kısaltılmış bir eğriyle de karşılaştırılması gerekir."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Düzen",
+        "7 MW",
+        "12,1 MW",
+        "16 MW",
+        "İncelenen fark"
+      ],
+      "satirlar": [
+        [
+          "Bariyersiz",
+          "Tamamlandı",
+          "Girdi hazır",
+          "Planlandı",
+          "Başlangıç düzeyi"
+        ],
+        [
+          "1,00 m bariyer",
+          "Tamamlandı",
+          "Girdi hazır",
+          "Planlandı",
+          "Bariyersiz duruma göre değişim"
+        ],
+        [
+          "1,50 m bariyer",
+          "Tamamlandı",
+          "Girdi hazır",
+          "Planlandı",
+          "Ek 50 cm’nin katkısı"
+        ],
+        [
+          "2,30 m tam ayırıcı",
+          "Sürüyor",
+          "Planlandı",
+          "Planlandı",
+          "Üst açıklığın kapanması"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "“Girdi hazır”, model dosyasının bulunduğunu gösterir; sonuç alındığı anlamına gelmez. “Sürüyor”, hesabın henüz bitmediğini belirtir. Her bariyerli model, aynı yangın gücündeki bariyersiz modelle kıyaslanır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Bariyerin etkisi nasıl ölçülecek?"
+    },
+    {
+      "tip": "gorsel",
+      "genislik": 1344,
+      "yukseklik": 702,
+      "aciklama": "Şekil 13. 150 cm bariyerli modelin ölçüm noktaları, yandan görünüş",
+      "src": "/img/makale/ygr-006-13.webp"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Isı akısı (kW/m²): Beş noktada izlenir. Üç farklı yükseklik, bariyerin yalnız alt bölgeyi mi koruduğunu gösterir.",
+        "Süre ve enerji (kJ/m²): Tepe değer, tepe zamanı ve toplam maruziyet birlikte verilir. Kısa bir tepe ile uzun süren ısı böylece ayrılır.",
+        "Sıcaklık (°C): Tavan altında beş noktada ölçülür; biri bu kesitin dışındadır. Komşu taraf korunurken kaynak tarafının ısınıp ısınmadığına bakılır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Yanıt aranan sorular"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "60 cm açıklıkta komşu araç ne kadar ısıl ışınıma maruz kalır, açıklık artınca ne değişir?",
+        "100 cm ve 150 cm bariyer arasında ne kadar fark var, tam yükseklikte ayırıcı gerekli mi?",
+        "Bariyer tavan sıcaklığını artırır mı, sıcak gazın yayılmasını nasıl etkiler?",
+        "Yağmurlama ile bariyer birlikte ne sağlar?",
+        "Alçak tavan koruma performansını nasıl değiştirir?"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Değerlendirme yalnız ısı akısına bakmayacak. Maruziyet süresi, tutuşma potansiyeli, tavan sıcaklığı ve duman yayılımı birlikte incelenecek."
+    },
+    {
+      "tip": "h3",
+      "metin": "Çalışmanın durumu (Aralık 2026)"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Aşama",
+        "Kapsam",
+        "Çıktı/Durum"
+      ],
+      "satirlar": [
+        [
+          "Tamamlanan",
+          "Kaynak taraması ve veri tabanı",
+          "Uluslararası literatür sentezi, 248 kayıtlık teknik veri tabanı"
+        ],
+        [
+          "Tamamlanan",
+          "Analitik ön hesap altyapısı",
+          "Isıl ışınım hesap modelleri ve ısı akısını süreyle birlikte değerlendiren tutuşma hesabı (akı–zaman çarpımı, FTP)"
+        ],
+        [
+          "Tamamlanan",
+          "Sayısal model kurulumu",
+          "Sekiz Fire Dynamics Simulator (FDS) girdisi ve 60 saniyelik doğrulama test koşumu"
+        ],
+        [
+          "Tamamlanan",
+          "7 MW koşumları",
+          "Bariyersiz, 1,00 m ve 1,50 m bariyerli: 45 dakikalık (2.700 s) koşumlar ve zaman serisi kayıtları tamamlandı"
+        ],
+        [
+          "Devam eden",
+          "2,30 m tam ayırıcı koşumu (7 MW)",
+          "28.12.2026’da başladı; tamamlandığında diğer üç koşumla kıyaslanacak"
+        ],
+        [
+          "Sıradaki",
+          "İleri senaryolar ve geçerleme",
+          "Ağ duyarlılık analizi (20, 10 ve 5 cm), 12,1 MW koşumları, 16 MW üst sınır senaryosu, yağmurlama ve birleşik koruma modelleri, deneysel geçerleme, teknik kabul yöntemi"
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "vurgu": "Henüz bir sonuç açıklanmıyor.",
+      "metin": "Mevcut model, yangını eşdeğer bir propan kaynağıyla temsil ediyor. Bataryanın ısıl kaçağını ve komşu aracın kendiliğinden tutuşmasını doğrudan hesaplamıyor. Işınım payı 0,21 olarak varsayıldı; sonuçların ağ boyutuna duyarlılığı henüz incelenmedi. Bu aşamada güvenli mesafe veya yeterli bariyer yüksekliği ilan edilemez. Bulgular, deney verileriyle karşılaştırılmadan tasarım dayanağı olarak kullanılmamalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Hedef"
+    },
+    {
+      "tip": "p",
+      "metin": "Uzun vadeli hedef, FIRETECH EV FIRE ANALYSIS adıyla bir mühendislik yazılımıdır. Kullanıcı; yapı türünü, tavan yüksekliğini, şarj ünitesi sayısını, araç açıklığını ve mevcut koruma sistemlerini girecek. Yazılım; yayılım, ısıl ışınım, söndürme, duman kontrolü ve mevzuat başlıklarında ön değerlendirme hazırlayacak. Yazılım henüz konsept aşamasındadır; yetkili uzmanın, projenin veya itfaiye görüşünün yerini almayacaktır."
+    },
+    {
+      "tip": "p",
+      "vurgu": "Örnek kullanım (temsili).",
+      "metin": "Bir otel, kapalı otoparkına 12 şarj ünitesi eklemek istiyor. Araçlar arası 60 cm, tavan 2,50 m ve yağmurlama var. Yazılım şu adımları izleyecek:"
+    },
+    {
+      "tip": "liste",
+      "numarali": true,
+      "maddeler": [
+        "Planı, ölçüleri ve yağmurlama projesini kaydeder, eksik belgeyi ister.",
+        "Sahayı hazır modelle karşılaştırır. Buradaki tavan 2,30 m’lik modele uymadığı için sahaya özel model gerektiğini bildirir.",
+        "Mevcut yerleşimi, bariyerleri ve artan araç açıklığını ayrı seçenekler olarak kurar.",
+        "Komşu aracın ısıya maruziyetini ve tavan sıcaklığını kıyaslar.",
+        "Varsayımları, dayanakları ve belirsizlikleri mühendis raporuna yazar."
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Bugün bu otel için bariyer yüksekliği önerilemez. Sistemin değeri, yanıt veremediği durumu açıkça söylemesinde de yatıyor."
+    }
+  ],
+  "kaynakBaslik": "Kaynaklar",
+  "kaynaklar": [
+    {
+      "metin": "Bina Yangın Yönetmeliği, aranabilir metin"
+    },
+    {
+      "metin": "Bina Yangın Yönetmeliği, Resmî Gazete 27.11.2026/33443 (asıl metin)"
+    },
+    {
+      "metin": "Yangin.com.tr, eski ve yeni yönetmelik karşılaştırması"
+    },
+    {
+      "metin": "Alomaliye, otoparkta şarj için ne yapılmalı"
+    },
+    {
+      "metin": "HGC Hukuk, araç şarjı ve güneş enerjisi"
+    },
+    {
+      "metin": "Fire Technology, kapalı ortamda bataryalı araç yangınları"
+    },
+    {
+      "metin": "RISE ve NFPA araştırma vakfı, otoparkta araç yangını deneyleri (sunum)"
+    },
+    {
+      "metin": "Otowatt, sitelerde ortak alana şarj istasyonu"
+    },
+    {
+      "metin": "Hürriyet, otoparka bireysel şarj ünitesi (2024)"
+    },
+    {
+      "metin": "Av. Veli Biçkin, şarj istasyonu düzenlemesi"
+    },
+    {
+      "metin": "Av. Hamide Yavuz, elektrikli araç şarj üniteleri (Yargıtay 5. Hukuk Dairesi kararını aktaran yazı)"
+    },
+    {
+      "metin": "Otopark Yönetmeliği değişikliği, Resmî Gazete 25.03.2021/31434"
+    },
+    {
+      "metin": "Enerji Uzmanları Derneği, kat mülkiyetinde şarj istasyonu"
+    },
+    {
+      "metin": "Tehlikeli Maddelerin Karayoluyla Taşınması Hakkında Yönetmelik"
+    },
+    {
+      "metin": "OZEV/Arup, kapalı otoparklarda elektrikli araç yangın güvenliği (Birleşik Krallık, 2023)"
+    },
+    {
+      "metin": "Avrupa Komisyonu STF, kapalı park alanlarında yangın güvenliği rehberi (AB, 2025)"
+    },
+    {
+      "metin": "NTSB, elektrikli araç batarya yangınları basın duyurusu (ABD, 2021)"
+    },
+    {
+      "metin": "USFA, elektrikli araç yangın ve kurtarma operasyonları (ABD)"
+    },
+    {
+      "metin": "FSRI, batarya yangınına müdahale önerileri (ABD, 2026)"
+    },
+    {
+      "metin": "GOV.UK, kurtarıcılar için elektrikli araç rehberi (Birleşik Krallık)"
+    },
+    {
+      "metin": "FRNSW, yapılarda elektrikli araç ve şarj (Avustralya)"
+    },
+    {
+      "metin": "ZVEI, lityum iyon batarya sevkıyatı (Almanya, 2025)"
+    },
+    {
+      "metin": "Bavyera İş Teftişi, özel hüküm 376 (Almanya)"
+    },
+    {
+      "metin": "ADR özel hüküm 667: Avustralya Ulusal Taşımacılık Komisyonu incelemesi ve 2025 değişiklikleri; resmî metin için UNECE"
+    },
+    {
+      "metin": "Ineris, lityum iyon batarya yangınlarının söndürülmesi (Fransa)"
+    },
+    {
+      "metin": "CFPA Europe, DBI su sisi deneyi (Danimarka, 2023)"
+    },
+    {
+      "metin": "NIOSH, batarya paketi söndürme deneyleri (ABD)"
+    },
+    {
+      "metin": "SUVEREN, otoparklar için yangından korunma rehberi (Almanya, 2023)"
+    },
+    {
+      "metin": "FireTech, FIRETECH EV FIRE SAFETY çalışma notları (yayımlanmamış, 2026)"
+    },
+    {
+      "metin": "Fire Technology, elektrikli araç yangınlarının ısıl tehlikesi (2026, özet)"
+    },
+    {
+      "metin": "Fire Safety Journal, binek araçlar için olasılıksal tasarım yangınları (2026)"
+    },
+    {
+      "metin": "Kang ve ark., bataryalı araçların tam ölçekli yangın deneyi (özet)"
+    }
+  ],
+  "sonNotlar": [
+    {
+      "tip": "not",
+      "etiket": "Dayanak",
+      "metin": "Makaledeki BYY hükümleri, 27.11.2026 tarihli ve 33443 sayılı Resmî Gazete’de yayımlanan asıl metne dayanır. Resmî işlemlerde Resmî Gazete’deki asıl metin esas alınmalıdır. “Öneri” olarak belirtilen tedbirler yönetmelik hükmü değildir."
+    }
+  ]
+}

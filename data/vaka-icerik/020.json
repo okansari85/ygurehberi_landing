@@ -1,0 +1,1011 @@
+{
+  "bloklar": [
+    {
+      "tip": "giris",
+      "metin": "Tanktaki madde tepkimeye girdi. İnsanlar evlerine ne zaman dönebildi?"
+    },
+    {
+      "tip": "p",
+      "metin": "20 Ekim 2026’da ABD’nin Toledo kentinde, yaklaşık 21.000 litrelik bir kimyasal tanktan buhar sızmaya başladı. Patlama tehlikesi nedeniyle 1,6 kilometrelik alan boşaltıldı. Tahliye, art arda yapılan ölçümlere göre üç adımda kaldırıldı."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/020-1.webp",
+      "aciklama": "Buhar sızan kimyasal tank, tankı havadan ölçen dron, güvenli uzaklıkta bekleyen iki itfaiyeci ve ilerideki evler. Temsilî teknik çizimdir; tesisin gerçek planını göstermez.",
+      "genislik": 1600,
+      "yukseklik": 633
+    },
+    {
+      "tip": "altlar",
+      "numarali": false,
+      "liste": [
+        {
+          "baslik": "Tahliye kararı",
+          "metin": "Tehlike belli olduğunda hızla verilir. Beklemek insanları tehlikeye atar."
+        },
+        {
+          "baslik": "Dönüş kararı",
+          "metin": "Aceleye getirilmez. Tehlikenin bittiği ölçümle gösterilir."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu vakanın sorusu",
+      "metin": "Boşaltılan bir alana dönmenin güvenli olduğunu hangi ölçümler gösterir?"
+    },
+    {
+      "tip": "h2",
+      "id": "olay",
+      "metin": "Olay"
+    },
+    {
+      "tip": "p",
+      "metin": "Bilgiler, Toledo Belediyesinin ve ABD Çevre Koruma Ajansının (EPA) resmî açıklamalarından alındı."
+    },
+    {
+      "tip": "h3",
+      "metin": "20–27 Ekim 2026, Toledo, Ohio (ABD)"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "20 Ekim 21.30 – Tanktan sızıntı olduğu bildirildi",
+          "metin": "Tankta, plastik ve boya üretiminde kullanılan glisidil metakrilat (GMA) vardı."
+        },
+        {
+          "baslik": "22.48 – 1,6 kilometrelik alan boşaltıldı",
+          "metin": "Gerekçe patlama tehlikesiydi. Bu alanda yaklaşık 1.000 kişi vardı."
+        },
+        {
+          "baslik": "21 Ekim 04.24 – 4,8 kilometreye “içeride kalın” uyarısı verildi",
+          "metin": "Karar, buharın yayılımını gösteren ilk hesaba dayanıyordu."
+        },
+        {
+          "baslik": "17.00 – Tahliye alanı 0,8 kilometreye indirildi",
+          "metin": "Hava kalitesi iyileşmiş, tankın sıcaklığı düşmüştü. İçeride kalma uyarısı kaldırıldı."
+        },
+        {
+          "baslik": "22 Ekim 10.30 – Alan 0,4 kilometreye indirildi",
+          "metin": "Aynı akşam 18.00’de tanktan sızıntı durdu."
+        },
+        {
+          "baslik": "23 Ekim 12.00 – Tahliye tamamen kaldırıldı",
+          "metin": "İtfaiye, sızıntının bittiğini doğrulamıştı."
+        }
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İnsanlar nasıl etkilendi?",
+      "metin": "Yaklaşık 60 kişi baş ağrısı, nefes darlığı ve göz yaşarması gibi şikâyetlerle hastanelerde tedavi gördü. Hayati tehlikesi olan bir kişi bildirilmedi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden oldu?",
+      "metin": "Belediye başkanı, aktarma sırasında tankın ısıtılmasının tepkimeyi başlattığını açıkladı. Nedenle ilgili resmî inceleme sürüyordu; yayımlanmış bir inceleme raporu bulamadık."
+    },
+    {
+      "tip": "h2",
+      "id": "proje-saha-farki",
+      "metin": "Proje–saha farkı: acil durum planı"
+    },
+    {
+      "tip": "p",
+      "metin": "Tehlikeli madde bulunan bir tesiste plan, yalnız nasıl çıkılacağını değil, nasıl geri dönüleceğini de yazmalıdır."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Sorulması gereken",
+        "Cevap nerede bulunur?"
+      ],
+      "satirlar": [
+        [
+          "Tankta bugün hangi madde var, ne kadar?",
+          "Günlük stok kaydında ve tankın etiketinde"
+        ],
+        [
+          "Madde ısınırsa ne olur?",
+          "Güvenlik bilgi formunda"
+        ],
+        [
+          "Kim ölçer, neyle ölçer?",
+          "Acil durum planında"
+        ],
+        [
+          "Geri dönüşe kim karar verir?",
+          "Acil durum planında ve olay yerinde"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Planda sık atlanan üç konu"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Eksik ne olabilir?"
+      ],
+      "satirlar": [
+        [
+          "Ölçüm yeri",
+          "“Çevrede ölçüm yapılır” yazar, hangi noktalarda yapılacağı yazmaz."
+        ],
+        [
+          "Sınır değer",
+          "Hangi değerin altında dönüleceği belirtilmez."
+        ],
+        [
+          "Komşular",
+          "Plan tesisin duvarında biter. Çevredeki evler ve okullar yer almaz."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "İlk soru: İçinde ne var?",
+      "metin": "Tankın üzerindeki etiket ile içindeki madde farklı olabilir. Toledo’da ilk ihbar “bilinmeyen bir madde” olarak yapıldı. Doğru ölçüm için önce maddenin ne olduğu bilinmelidir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu eksikler Toledo’da var mıydı?",
+      "metin": "Toledo’daki tesisin acil durum planı yayımlanmadı. Bu sayfadaki tablolar her tesiste sorulabilecek soruları gösterir."
+    },
+    {
+      "tip": "h2",
+      "id": "kayit-ne-soyluyor",
+      "metin": "Kayıt ne söylüyor, ne söylemiyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Alanın ne zaman ve neden küçültüldüğünü biliyoruz. Ama kararların dayandığı kesin sınır değerleri bilmiyoruz."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtta yazanlar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Hava kalitesi iyileşti.",
+        "Tankın sıcaklığı düştü.",
+        "Sızıntının bittiği doğrulandı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Teknik değerlendirme"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Üç bilgi birbirini destekler.",
+        "Tek bir ölçüm yeterli olmazdı."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Eğitim çıkarımı"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Dönüş koşulu önceden yazılır.",
+        "Ölçümler tekrarlanır."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "Kayıtlarda bulamadığımız bilgiler"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Hangi sıcaklığın altında alanın küçültülmesine karar verildiği",
+        "Tankın üzerindeki sıcaklıkların hangi birimle yazıldığı",
+        "Havadaki maddenin her noktadaki değerleri",
+        "Tepkimeyi başlatan işlemin ayrıntıları"
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Ölçümler kesin miydi?",
+      "metin": "Belediye, ölçümleri yayımlarken şunu da yazdı: Veriler ön sonuçtur, bütün kontrolleri tamamlanmamıştır. Bir sonucu yayımlarken sınırını da söylemek iyi bir örnektir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden kesin bir neden yazmıyoruz?",
+      "metin": "İnceleme bitmeden bir çalışanı veya kuruluşu suçlamak doğru değildir. Bu çalışma, nedeni değil karar verme biçimini ele alır."
+    },
+    {
+      "tip": "h2",
+      "id": "alan-neden-iki-buyuklukteydi",
+      "metin": "Alan neden iki büyüklükteydi?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yakındakiler evlerinden çıkarıldı, daha uzaktakilerden içeride kalmaları istendi. İki önlem farklı tehlikelere karşıdır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/020-2.webp",
+      "aciklama": "Tankın çevresinde iç içe dört alan: 4,8 km “içeride kalın” uyarısı, 1,6 km en geniş tahliye alanı, 0,8 km ilk küçültme, 0,4 km ikinci küçültme. Temsilî teknik çizim; ölçekli harita değildir.",
+      "genislik": 1600,
+      "yukseklik": 675
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Önlem",
+        "Ne zaman seçilir?"
+      ],
+      "satirlar": [
+        [
+          "Tahliye",
+          "Patlama veya yoğun buhar tehlikesi varsa uygulanır. Binada kalmak yeterli koruma sağlamaz."
+        ],
+        [
+          "İçeride kalma",
+          "Buhar uzaktaysa veya geçiciyse uygulanır. Sokağa çıkmak daha çok solumaya yol açabilir."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Daire neden değişir?",
+      "metin": "Rüzgâr yön değiştirirse tehlikeli alan da değişir. Bu yüzden harita üzerindeki daire bir başlangıçtır; ölçümler geldikçe yeniden çizilir."
+    },
+    {
+      "tip": "not",
+      "etiket": "Basında yer alan bir ayrıntı",
+      "metin": "Toledo’da önce 0,8 kilometredeki yaklaşık 300 kişinin çıkması istendi, sonra alan 1,6 kilometreye büyütüldü. Belirsizlik varken alanı geniş tutmak daha güvenlidir."
+    },
+    {
+      "tip": "h2",
+      "id": "alan-uc-adimda-kuculdu",
+      "metin": "Alan üç adımda küçüldü"
+    },
+    {
+      "tip": "p",
+      "metin": "Tahliye bir anda kaldırılmadı. Her adımda yeni ölçümlere bakıldı, alan ondan sonra küçültüldü."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/020-3.webp",
+      "aciklama": "Tahliye alanı 21 Ekim 17.00’de 1,6 km’den 0,8 km’ye, 22 Ekim 10.30’da 0,4 km’ye indi, 23 Ekim 12.00’de kaldırıldı; sızıntı 22 Ekim 18.00’de durdu. Tahliye yarıçapı. Kaynak: Toledo Belediyesi. Mil değerleri kilometreye çevrildi ve yuvarlandı.",
+      "genislik": 1600,
+      "yukseklik": 499
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Tarih",
+        "Ne değişti?",
+        "Gerekçe"
+      ],
+      "satirlar": [
+        [
+          "21 Ekim, 17.00",
+          "1,6 km’den 0,8 km’ye",
+          "Hava iyileşti, tank soğudu."
+        ],
+        [
+          "22 Ekim, 10.30",
+          "0,8 km’den 0,4 km’ye",
+          "Hava iyileşti, tank soğudu."
+        ],
+        [
+          "23 Ekim, 12.00",
+          "Alan tamamen açıldı",
+          "Sızıntının bittiği doğrulandı."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Sızıntı durunca neden hemen açılmadı?",
+      "metin": "Sızıntı 22 Ekim saat 18.00’de durdu. Tahliye ise 18 saat sonra kaldırıldı. Bu sürede ekipler tanka yaklaşıp inceledi ve ölçümler sürdü."
+    },
+    {
+      "tip": "not",
+      "etiket": "Dönüşten sonra ne yapıldı?",
+      "metin": "Tahliye kalktıktan sonra da ölçüm bitmedi. EPA’nın ölçüm aracı mahallelerde dolaştı, 26 Ekim gecesine kadar hava izlendi."
+    },
+    {
+      "tip": "not",
+      "etiket": "Tek bir değer bile izlendi",
+      "metin": "24 Ekim’de sanayi bölgesinde çok düşük bir değer ölçüldü. Değer sınırların altındaydı, yine de aynı yerde bir saat daha ölçüm yapıldı."
+    },
+    {
+      "tip": "h2",
+      "id": "tek-olcum-neden-yetmez",
+      "metin": "Tek ölçüm neden yetmez?"
+    },
+    {
+      "tip": "p",
+      "metin": "İtfaiye, tankın kapaklarındaki sıcaklığı saatlerce kaydetti. Sıcaklık düşerken iki kez yeniden yükseldi."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/020-4.webp",
+      "aciklama": "Tankın 3 ve 1 numaralı kapaklarında ölçülen sıcaklıklar; kesikli çizgi, alanın küçültüldüğü 17.00’yi gösteriyor. 21–22 Ekim. Kaynak: Toledo İtfaiyesinin dronla sıcaklık ölçüm kaydı. Kayıtta birim yazmıyor.",
+      "genislik": 1600,
+      "yukseklik": 468
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "3 numaralı kapak 12.10’da 216, 14.18’de 180’di. Bir saat sonra yeniden 216 oldu.",
+        "Akşam 165’e indi, gece 23.00’te yeniden 179’a çıktı.",
+        "Aynı anda 1 numaralı kapak çok daha düşük değerler gösterdi."
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Bu kayıttan ne öğreniyoruz?",
+      "metin": "Yalnız 14.18’deki değere bakan biri “tank soğuyor” diyebilirdi. Oysa sıcaklık bir saat içinde yükseldi. Karar için art arda ölçümlerin yönüne bakılır."
+    },
+    {
+      "tip": "not",
+      "etiket": "Küçük bir eksik, büyük bir soru",
+      "metin": "Kayıtta sıcaklıkların Fahrenhayt mı, Santigrat mı olduğu yazmıyor. ABD’de genellikle Fahrenhayt kullanılır, ama tahminle çeviri yapmadık. Birim yazılmayan bir ölçüm, başkası için eksik bir ölçümdür."
+    },
+    {
+      "tip": "not",
+      "etiket": "Uzaktan ölçümün sınırı",
+      "metin": "Dron veya termal kamera, ekibi tehlikeden uzak tutar. Ama yalnız dış yüzeyi gösterir; tankın içi daha sıcak olabilir."
+    },
+    {
+      "tip": "h2",
+      "id": "iceride-kalin-denirse",
+      "metin": "“İçeride kalın” denirse ne yapılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Bu uyarı, evin kısa süreli bir sığınak olarak kullanılmasını ister. Uyarı kaldırılınca ise ev havalandırılır."
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/020-5.webp",
+      "aciklama": "Dışarıda buhar varken evde yapılacaklar: 1 kapıyı, pencereyi kapat, 2 havalandırmayı durdur, 3 içeride bekle. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 456
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Uyarı sürerken",
+        "Nasıl yapılır?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Kapıyı, pencereyi kapat",
+          "Dışarıdan gelen hava azaltılır. Kapı altı ıslak bezle tıkanabilir."
+        ],
+        [
+          "2",
+          "Havalandırmayı durdur",
+          "Dışarıdan hava alan klima ve fanlar kapatılır."
+        ],
+        [
+          "3",
+          "İçeride bekle",
+          "Resmî açıklama izlenir. Telefon yalnız gerektiğinde kullanılır."
+        ]
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Uyarı kalkınca",
+        "Toledo Belediyesinin önerisi"
+      ],
+      "satirlar": [
+        [
+          "Havalandır",
+          "Karşılıklı pencereler açılarak hava akımı oluşturulur."
+        ],
+        [
+          "Temizle",
+          "Yüzeyler eldivenle, ılık su ve bulaşık deterjanıyla silinir."
+        ],
+        [
+          "Açıkta kalanı at",
+          "Üstü açık kalmış yiyecek ve su tüketilmez."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kendini kötü hissedersen",
+      "metin": "Nefes darlığı, göğüste sıkışma veya bayılma varsa 112’yi ara. Evin içinde şikâyetler başlarsa temiz havaya çık ve görevlilere haber ver."
+    },
+    {
+      "tip": "p",
+      "metin": "Bu sayfa genel güvenlik bilgisidir. Olay yerindeki yetkililerin talimatı her zaman önce gelir."
+    },
+    {
+      "tip": "h2",
+      "id": "mevzuattaki-karsiligi",
+      "metin": "Mevzuattaki karşılığı"
+    },
+    {
+      "tip": "p",
+      "metin": "İki yönetmelik de olay yerinde kimin karar vereceğini yazar. Alanın hangi ölçümle açılacağı ise yazmaz."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Konu",
+        "Bugün yürürlükte: Binaların Yangından Korunması Hakkında Yönetmelik",
+        "1 Ocak 2028’de yürürlüğe girecek: Bina Yangın Yönetmeliği"
+      ],
+      "satirlar": [
+        [
+          "Olay yerinde yetki",
+          "İtfaiye amirinin can ve mal güvenliği için verdiği talimatlar aynen yerine getirilir.",
+          "Kural değişmedi."
+        ],
+        [
+          "Binanın boşaltılması",
+          "Yanan binanın genel boşaltılmasına itfaiye amirinin veya en büyük mülki amirin emriyle başlanır.",
+          "Kural değişmedi."
+        ],
+        [
+          "Acil durum ekipleri",
+          "Konut dışı bir yapıda 50’den fazla kişi varsa söndürme, kurtarma, koruma ve ilk yardım ekipleri kurulur.",
+          "Eşik değişmedi. Kurtarma ekibinin görevleri arasına kişilerin güvenli bölgeye tahliyesi açıkça yazıldı."
+        ],
+        [
+          "İç düzenleme",
+          "Ekipler, görevler, malzemeler ve planlar yazılı hâle getirilir.",
+          "Kural değişmedi."
+        ],
+        [
+          "Çevre güvenliği",
+          "Tehlikeli maddenin miktarına ve sınıfına göre çevre güvenliği sağlanır.",
+          "Kural değişmedi."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Periyodik kontrol formundaki ölçütler",
+      "metin": "Tehlikeli maddeler için ayrı bir bölüm (EK-6/B) var. Burada depolanan miktar, açık tutulan ulaşım yolları ve dışarı açılan kapılar gibi konular sorulur. Yüksek tehlikeli yapıları YGU-3 ve YGU-K birlikte kontrol eder."
+    },
+    {
+      "tip": "not",
+      "etiket": "Formun sormadığı bilgi",
+      "metin": "Form, acil durum planında geri dönüş ölçümünün yazılı olup olmadığını sormaz. YGU bunu işletmeye sorabilir. Bu öneri çalışmanın yorumudur, yönetmelik hükmü değildir. Tehlikeli madde tesislerinde başka mevzuat da uygulanır."
+    },
+    {
+      "tip": "p",
+      "metin": "Periyodik kontrolün süresi, formu ve başlangıcı Bakanlığın yayımlayacağı usul ve esaslarla kesinleşecek. EK-6 ve EK-7 adları hazırlık metnindeki adlardır."
+    },
+    {
+      "tip": "h2",
+      "id": "ygu-ne-yapar",
+      "metin": "YGU ne yapar?"
+    },
+    {
+      "tip": "p",
+      "metin": "YGU olay sırasında alanı açmaz veya kapatmaz. Olaydan önce planın uygulanabilir olup olmadığını kontrol eder."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Maddeyi öğren",
+          "metin": "Tesiste hangi tehlikeli maddeler var, nerede? Stok kaydı ile sahayı karşılaştır."
+        },
+        {
+          "baslik": "Planı oku",
+          "metin": "Tahliye ve dönüş kararını kimin vereceği yazıyor mu? İsim değil, görev adı ara."
+        },
+        {
+          "baslik": "Ölçümü sor",
+          "metin": "Kim, neyle, hangi noktada ölçecek? Cihazın kalibrasyon tarihine bak."
+        },
+        {
+          "baslik": "Yolu gör",
+          "metin": "İtfaiye aracı tanka yaklaşabiliyor mu? Yolun üzerindeki araçları not al."
+        },
+        {
+          "baslik": "Komşuyu sor",
+          "metin": "Çevredeki binalara nasıl haber verilecek? Telefon listesinin tarihine bak."
+        }
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapar"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Stok kaydı ile saha farkını yazar.",
+        "Planda olmayan bilgiyi gösterir.",
+        "Kapalı ulaşım yolunu fotoğraflar."
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "YGU yapmaz"
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tahliye kararını vermez, kaldırmaz.",
+        "Gaz ölçümü yapmaz.",
+        "“Tehlike geçti” açıklaması yapmaz."
+      ]
+    },
+    {
+      "tip": "h2",
+      "id": "hangi-belge-neyi-kanitlar",
+      "metin": "Hangi belge neyi kanıtlar?"
+    },
+    {
+      "tip": "p",
+      "metin": "Acil durum planının dolapta bulunması, uygulanacağını kanıtlamaz. Her belge başka bir soruyu cevaplar."
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Belge",
+        "Neyi gösterir?",
+        "Neyi göstermez?"
+      ],
+      "satirlar": [
+        [
+          "Güvenlik bilgi formu",
+          "Maddenin tehlikesini ve depolama koşulunu",
+          "Tankta o maddenin bulunduğunu"
+        ],
+        [
+          "Stok kaydı",
+          "Kayda geçen miktarı",
+          "Bugün sahadaki gerçek miktarı"
+        ],
+        [
+          "Acil durum planı",
+          "Görevlerin nasıl dağıtıldığını",
+          "Görevlilerin planı bildiğini"
+        ],
+        [
+          "Tatbikat raporu",
+          "Tahliyenin ne kadar sürdüğünü",
+          "Geri dönüş kararının denendiğini"
+        ],
+        [
+          "Ölçüm kaydı",
+          "O yerdeki, o andaki değeri",
+          "Bir saat sonraki değeri"
+        ]
+      ]
+    },
+    {
+      "tip": "h3",
+      "metin": "İyi bir ölçüm kaydında altı bilgi bulunur"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Bilgi",
+        "Ne yazılır?"
+      ],
+      "satirlar": [
+        [
+          "Yer ve saat",
+          "Ölçüm noktası, tarih, saat"
+        ],
+        [
+          "Değer ve birim",
+          "“180” değil, birimiyle birlikte yazılan değer"
+        ],
+        [
+          "Cihaz",
+          "Cihazın adı ve son kalibrasyon tarihi"
+        ],
+        [
+          "Sınır",
+          "Değerin hangi sınırla karşılaştırıldığı"
+        ],
+        [
+          "Hava durumu",
+          "Rüzgârın yönü ve hızı"
+        ],
+        [
+          "Ölçen kişi",
+          "Görev adı ve imza"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Tatbikatın unutulan bölümü",
+      "metin": "Tatbikatların çoğu, herkes dışarı çıkınca biter. Oysa “Geri dönebilirsiniz” demek de bir görevdir. Tatbikatın son adımı olarak bu karar da denenebilir."
+    },
+    {
+      "tip": "h2",
+      "id": "rapora-nasil-girer",
+      "metin": "Rapora nasıl girer?"
+    },
+    {
+      "tip": "p",
+      "metin": "“Acil durum planı var” cümlesi yeterli değildir. Planda hangi bilginin olduğu ve olmadığı yazılmalıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 1: Tank yoluna park edilen araçlar (Uygun değil)"
+    },
+    {
+      "tip": "p",
+      "metin": "Kimyasal tank alanına giden tek yol üzerinde üç araç park etmiş. Kalan genişlikten itfaiye aracı geçemiyor.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygun değil",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Tanktaki bir sızıntıda ekip alana araçla ulaşamaz. Yönetime bilgi verildi, araçlar aynı gün kaldırıldı; yolun boş kaldığı ayrıca izlenmelidir.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Binaya ulaşım yolları açık olmalı, bu yollara park yapılmamalıdır (EK-6/B, Depolama Hacimleri, 2. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Yolun iki yönden fotoğrafı, vaziyet planında işaretli tank alanı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "h3",
+      "metin": "Örnek 2: Miktarı bilinmeyen depo (Kontrol edilemedi)"
+    },
+    {
+      "tip": "p",
+      "metin": "Yanıcı sıvı deposunda etiketsiz dört varil var. Stok kaydında bu varillere ait bir satır bulunamadı.",
+      "vurgu": "Tespit:"
+    },
+    {
+      "tip": "p",
+      "metin": "Kontrol edilemedi",
+      "vurgu": "Durum:"
+    },
+    {
+      "tip": "p",
+      "metin": "Varillerin içeriği bilinmediği için depolanan miktarın uygunluğu değerlendirilemedi. İçeriğin belirlenmesi ve etiketlenmesi yönetimden istendi.",
+      "vurgu": "Açıklama:"
+    },
+    {
+      "tip": "p",
+      "metin": "Günlük ihtiyaç kadar madde bulundurulmasına izin verilir (EK-6/B, Depolama Hacimleri, 1. ölçüt).",
+      "vurgu": "Dayanak:"
+    },
+    {
+      "tip": "p",
+      "metin": "Varillerin fotoğrafı, stok kaydının kopyası, istek yazısı",
+      "vurgu": "Kanıt:"
+    },
+    {
+      "tip": "p",
+      "metin": "İkinci örnekte YGU varili açmaz, koklamaz. İçeriği belirlemek, eğitimli ve donanımlı kişilerin işidir."
+    },
+    {
+      "tip": "p",
+      "metin": "Örnekler eğitim amacıyla hazırlanmıştır; Toledo’daki tesisle ilgisi yoktur."
+    },
+    {
+      "tip": "h2",
+      "id": "guvenli-donus",
+      "metin": "Sonraki süreç: güvenli dönüş"
+    },
+    {
+      "tip": "p",
+      "metin": "Dönüş kararı olay sırasında düşünülmez. Kimin, neye bakarak karar vereceği önceden yazılır ve denenir."
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Durdu mu?",
+          "metin": "Sızıntının veya yangının bittiği doğrulanır."
+        },
+        {
+          "baslik": "Ölç",
+          "metin": "Belirlenen noktalarda ölçüm yapılır."
+        },
+        {
+          "baslik": "Tekrarla",
+          "metin": "Ölçüm aralıklarla yinelenir."
+        },
+        {
+          "baslik": "Karar ver",
+          "metin": "Yetkili kişi alanı aşama aşama açar."
+        },
+        {
+          "baslik": "İzle",
+          "metin": "Dönüşten sonra da ölçüm sürer."
+        }
+      ]
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Verilen cevap",
+        "Sorulacak soru"
+      ],
+      "satirlar": [
+        [
+          "“Koku kalmadı, girebiliriz.”",
+          "Bu madde her zaman koklanarak anlaşılır mı?"
+        ],
+        [
+          "“Tank soğudu.”",
+          "Son üç ölçüm de aynı yönü gösteriyor mu?"
+        ],
+        [
+          "“Planımız var.”",
+          "Planda dönüş kararını veren kişi yazıyor mu?"
+        ],
+        [
+          "“Ölçüm cihazımız var.”",
+          "Cihaz bu maddeyi ölçebiliyor mu?"
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Neden aşama aşama?",
+      "metin": "Toledo’da alan 1,6 kilometreden 0,8’e, sonra 0,4’e indirildi. En uzaktakiler önce döndü. Aşamalı dönüş, bir hata olursa daha az kişiyi etkiler."
+    },
+    {
+      "tip": "h3",
+      "metin": "Türkiye’de öngörülen süreç"
+    },
+    {
+      "tip": "adimlar",
+      "liste": [
+        {
+          "baslik": "Yangın Güvenlik Raporu (EK-7)",
+          "metin": ""
+        },
+        {
+          "baslik": "İlgili idare süre verir",
+          "metin": ""
+        },
+        {
+          "baslik": "Yapı sahibi veya yönetici eksiği giderir",
+          "metin": ""
+        },
+        {
+          "baslik": "İtfaiye uygunluk kontrolü yapar",
+          "metin": ""
+        }
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Süreyi YGU değil, ilgili idare verir. Son kararı da YGU vermez."
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-dort-gerekce",
+      "metin": "Sen YGU olsaydın? Dört gerekçe"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir tesisin acil durum planında, boşaltılan alana dönmek için dört ayrı gerekçe yazıyor. Hangisi en güvenilir gerekçedir?"
+    },
+    {
+      "tip": "gorsel",
+      "src": "/img/vaka/020-6.webp",
+      "aciklama": "Dört gerekçe: 1 Tek ölçüm, sıcaklık bir kez ölçüldü, düşük çıktı; 2 Gözle bakış, duman artık görünmüyor, ölçüm yapılmadı; 3 Art arda ölçüm, sızıntı durdu, 6 ölçümde sonuç sınırın altında; 4 Saat dolması, uzman “24 saat sürer” dedi, 24 saat geçti. Temsilî teknik çizim.",
+      "genislik": 1600,
+      "yukseklik": 687
+    },
+    {
+      "tip": "p",
+      "metin": "1. Çünkü ölçüm yapılmış ve değer düşük.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "2. Çünkü duman kalmadıysa tehlike de kalmamıştır.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "3. Çünkü kaynak durmuş ve ölçümler birbirini doğrulamış.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "4. Çünkü uzmanın söylediği süre dolmuş.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "Toledo’da sıcaklık düştükten sonra iki kez yeniden yükseldi. Tek değer yönü göstermez."
+        ],
+        [
+          "B neden yanlış?",
+          "Pek çok gaz ve buhar görünmez. Göz, ölçüm cihazının yerini tutmaz."
+        ],
+        [
+          "D neden eksik?",
+          "Süre bir tahmindir. Dolduğunda ölçümle doğrulanmalıdır."
+        ],
+        [
+          "C neden doğru?",
+          "Kaynağın durduğunu, sınır değeri ve tekrarı birlikte arar."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Dönüş için üç soru sor: Kaynak durdu mu? Değer sınırın altında mı? Ölçüm tekrarlandı mı? (Uygulama kurgusaldır.)"
+    },
+    {
+      "tip": "h2",
+      "id": "sen-ygu-olsaydin-planin-son-sayfasi",
+      "metin": "Sen YGU olsaydın? Planın son sayfası"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir boya fabrikasında periyodik kontrol yapıyorsun. Güvenlik müdürü sana 40 sayfalık acil durum planını veriyor. Ne yaparsın?"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "",
+        "Bilgi",
+        "Nasıl öğrendin?"
+      ],
+      "satirlar": [
+        [
+          "1",
+          "Planda toplanma yeri, ekipler ve telefonlar yazıyor.",
+          "Plandan okudun."
+        ],
+        [
+          "2",
+          "Alana dönüşle ilgili tek cümle var: “Tehlike geçince üretime devam edilir.”",
+          "Plandan okudun."
+        ],
+        [
+          "3",
+          "Güvenlik müdürü bugün binada; dönüş kararını kimin vereceğini sorabilirsin.",
+          "Bugün kendin gördün."
+        ]
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Plan bulunduğu için başka bir şey yazmam.",
+      "vurgu": "A)"
+    },
+    {
+      "tip": "p",
+      "metin": "Plana kendim bir sınır değer yazarım.",
+      "vurgu": "B)"
+    },
+    {
+      "tip": "p",
+      "metin": "Dönüş kararının kime ait olduğunu sorar, eksik bilgiyi açıklamaya yazarım.",
+      "vurgu": "C)"
+    },
+    {
+      "tip": "p",
+      "metin": "Plan eksik olduğu için üretimi durdururum.",
+      "vurgu": "D)"
+    },
+    {
+      "tip": "not",
+      "etiket": "En doğru seçenek",
+      "metin": "C"
+    },
+    {
+      "tip": "tablo",
+      "basliklar": [
+        "Seçenek",
+        "Değerlendirme"
+      ],
+      "satirlar": [
+        [
+          "A neden eksik?",
+          "“Tehlike geçince” sözü, kimin neye bakarak karar vereceğini anlatmaz."
+        ],
+        [
+          "B neden yanlış?",
+          "Sınır değeri, maddeye göre yetkili kişiler belirler. YGU planı yazmaz."
+        ],
+        [
+          "D neden yanlış?",
+          "Üretimi durdurma yetkisi YGU’da değildir."
+        ],
+        [
+          "C neden doğru?",
+          "Eksik bilgiyi görünür hâle getirir ve işletmenin planı tamamlamasını sağlar."
+        ]
+      ]
+    },
+    {
+      "tip": "not",
+      "etiket": "Kazandığın beceri",
+      "metin": "Bir planı okurken şunu sor: “Bu cümleyi okuyan kişi ne yapacağını biliyor mu?”"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulama kurgusaldır ve çalışmanın yorumunu yansıtır. Bir yapının periyodik kontrole girip girmediği, EK-1’deki kullanım sınıfına ve sınırlara göre belirlenir."
+    },
+    {
+      "tip": "h2",
+      "id": "vakadan-cikarilacak-ders",
+      "metin": "Vakadan çıkarılacak ders"
+    },
+    {
+      "tip": "p",
+      "metin": "Ölçümle biter. Dönüş koşulu olaydan önce yazılmalıdır.",
+      "vurgu": "Tahliye tehlikeyle başlar."
+    },
+    {
+      "tip": "liste",
+      "numarali": false,
+      "maddeler": [
+        "Tesiste hangi maddenin bulunduğunu sahada doğrula.",
+        "Tek değere değil, ölçümlerin yönüne bak.",
+        "Ölçümün yanında birim, saat ve sınır ara.",
+        "Dönüş kararını kimin vereceği planda yazıyor mu, bak.",
+        "Alan açıldıktan sonra da izlemenin sürüp sürmediğini sor."
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "metin": "Toledo Belediyesi açıklamaları, 23 ve 28.10.2026; Toledo İtfaiyesi tank sıcaklık kaydı, 21–22.10.2026 (toledo.oh.gov)."
+    },
+    {
+      "metin": "ABD Çevre Koruma Ajansı (EPA), Toledo Glycidyl Methacrylate Release olay sayfası, 21–30.10.2026 (response.epa.gov)."
+    },
+    {
+      "metin": "Etkilenen kişi sayıları ve neden açıklaması: Associated Press ve yerel basın haberleri, 23–29.10.2026."
+    },
+    {
+      "metin": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 7, 103, 126–128, 136, 137. Bina Yangın Yönetmeliği, RG 27.11.2026/33443, md. 7, 105, 128–130, 139, 140 (yürürlük: 01.01.2028). EK-6/B, hazırlık metni."
+    }
+  ],
+  "not": "Bu vaka, resmî açıklamalara ve haberlere dayanarak eğitim amacıyla hazırlanmıştır; kişi veya kuruluşlara kusur yüklemez. Çizimler temsilîdir. Kaynaklara son erişim: 28.12.2026."
+}
